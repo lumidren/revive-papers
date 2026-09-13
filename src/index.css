@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #1b451e;
+    --primary-foreground: #faf8f5;
+    --accent: #e4d6ba;
+    --background: #fafaf9;
+    --foreground: #1e130e;
+    --card: #fcfcfb;
+    --border: #ddd7c9;
+    --muted: #eeebe4;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    overflow-x: hidden;
+  }
+
+  /* When Arabic language is active */
+  [dir="rtl"] {
+    font-family: 'Cairo', 'Inter', sans-serif;
+  }
+
+  [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] .font-serif {
+    font-family: 'Cairo', 'Playfair Display', serif;
+    font-weight: 700;
+  }
+}
+
+/* Tactile Paper Textures */
+.bg-paper-texture {
+  background-color: #fbf9f5;
+  background-image: radial-gradient(rgba(180, 160, 130, 0.15) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.bg-kraft-texture {
+  background-color: #ede2cf;
+  background-image: radial-gradient(rgba(120, 90, 50, 0.12) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+.bg-rice-straw-texture {
+  background-color: #f7f3e8;
+  background-image: 
+    linear-gradient(90deg, rgba(160, 140, 100, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(130, 105, 60, 0.1) 1.5px, transparent 0);
+  background-size: 40px 40px, 18px 18px;
+}
+
+.bg-banana-fiber-texture {
+  background-color: #faf5eb;
+  background-image: 
+    linear-gradient(45deg, rgba(140, 110, 70, 0.04) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(140, 110, 70, 0.04) 25%, transparent 25%);
+  background-size: 60px 60px;
+}
+
+.bg-seed-paper-texture {
+  background-color: #f8f6f0;
+  background-image: 
+    radial-gradient(#5a7a50 1.2px, transparent 1.2px),
+    radial-gradient(#7c6742 1px, transparent 1px);
+  background-size: 32px 32px, 48px 48px;
+  background-position: 0 0, 16px 16px;
+}
+
+/* Organic Deckle Edge simulation */
+.deckle-edge {
+  box-shadow: 
+    0 1px 3px rgba(0,0,0,0.05),
+    inset 0 0 12px rgba(210, 195, 175, 0.4);
+  border: 1px dashed rgba(180, 160, 130, 0.4);
+}
+
+/* Realistic Letterpress Deboss effect */
+.effect-deboss {
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.25), inset -1px -1px 3px rgba(255, 255, 255, 0.5);
+  filter: contrast(105%);
+}
+
+/* Metallic Foil Stamp Sheen */
+.effect-gold-foil {
+  background: linear-gradient(135deg, #d4af37 0%, #f9e8a2 35%, #aa771c 70%, #f5d77f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 1px 2px rgba(170, 119, 28, 0.3);
+}
+
+.foil-card-sheen {
+  position: relative;
+  overflow: hidden;
+}
+.foil-card-sheen::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.25) 50%,
+    transparent 65%
+  );
+  transform: rotate(30deg);
+  pointer-events: none;
+  transition: transform 0.75s ease;
+}
+.foil-card-sheen:hover::after {
+  transform: rotate(30deg) translate(30%, 30%);
+}
+
+/* Custom Minimal Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4ede2;
+}
+::-webkit-scrollbar-thumb {
+  background: #c8bba6;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1b451e;
+}
