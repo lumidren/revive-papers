@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Leaf, MessageSquare } from 'lucide-react';
+import { Leaf, MessageSquare, Instagram } from 'lucide-react';
 
 export const Footer = () => {
   const { t, lang } = useLanguage();
@@ -24,15 +24,29 @@ export const Footer = () => {
             </div>
           </div>
 
-          <a
-            href="https://wa.me/201202386180"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-xs text-accent hover:underline font-mono"
-          >
-            <MessageSquare className="w-4 h-4" />
-            <span dir="ltr">+20 120 238 6180</span>
-          </a>
+          <div className="flex items-center gap-4">
+            <a
+              href="https://www.instagram.com/revive_papers/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs text-accent hover:underline font-mono"
+            >
+              <Instagram className="w-4 h-4" />
+              <span>@revive_papers</span>
+            </a>
+
+            <span className="text-primary-foreground/40">•</span>
+
+            <a
+              href="https://wa.me/201202386180"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs text-accent hover:underline font-mono"
+            >
+              <MessageSquare className="w-4 h-4" />
+              <span dir="ltr">+20 120 238 6180</span>
+            </a>
+          </div>
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-primary-foreground/60">

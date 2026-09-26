@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Leaf, Globe, MessageSquare, Menu, X } from 'lucide-react';
+import { Leaf, Globe, MessageSquare, Menu, X, Instagram } from 'lucide-react';
 
 export const Navbar = () => {
   const { lang, toggleLanguage, t, isRTL } = useLanguage();
@@ -12,6 +12,7 @@ export const Navbar = () => {
     { href: '#impact', label: t.nav.impact },
     { href: '#custom', label: t.nav.custom },
     { href: '#portfolio', label: t.nav.portfolio },
+    { href: '#faq', label: t.nav.faq },
     { href: '#contact', label: t.nav.contact },
   ];
 
@@ -50,6 +51,19 @@ export const Navbar = () => {
 
           {/* Right Action Icons & Controls */}
           <div className="flex items-center gap-2 sm:gap-3">
+            
+            {/* Instagram Link */}
+            <a
+              href="https://www.instagram.com/revive_papers/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2 rounded-lg border border-border text-foreground/80 hover:text-pink-600 hover:bg-muted transition-colors flex items-center justify-center"
+              aria-label="Revive Papers on Instagram"
+              title="Instagram @revive_papers"
+            >
+              <Instagram className="w-4 h-4" />
+            </a>
+
             {/* Language Switcher */}
             <button
               onClick={toggleLanguage}
@@ -97,7 +111,16 @@ export const Navbar = () => {
               {link.label}
             </a>
           ))}
-          <div className="pt-2">
+          <div className="pt-2 flex flex-col gap-2">
+            <a
+              href="https://www.instagram.com/revive_papers/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl border border-border text-foreground hover:bg-muted text-xs font-bold"
+            >
+              <Instagram className="w-4 h-4 text-pink-600" />
+              <span>Instagram: @revive_papers</span>
+            </a>
             <a
               href="https://wa.me/201202386180"
               target="_blank"

@@ -7,6 +7,7 @@ import { Products } from './components/Products';
 import { Impact } from './components/Impact';
 import { CustomBranding } from './components/CustomBranding';
 import { Portfolio } from './components/Portfolio';
+import { FAQ } from './components/FAQ';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
@@ -23,6 +24,7 @@ const AppContent = () => {
         <Impact />
         <CustomBranding />
         <Portfolio />
+        <FAQ />
         <Contact />
       </main>
 

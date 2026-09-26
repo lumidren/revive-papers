@@ -5,7 +5,9 @@ export const CONTENT = {
       tagline: 'From the Earth to the Earth',
       subtag: 'Sustainable Handcrafted Paper & Packaging — Egypt',
       phone: '+20 120 238 6180',
-      whatsappUrl: 'https://wa.me/201202386180'
+      whatsappUrl: 'https://wa.me/201202386180',
+      instagramUrl: 'https://www.instagram.com/revive_papers/',
+      instagramHandle: '@revive_papers'
     },
     nav: {
       about: 'About',
@@ -13,6 +15,7 @@ export const CONTENT = {
       impact: 'Impact',
       custom: 'Custom Branding',
       portfolio: 'Portfolio',
+      faq: 'FAQ',
       contact: 'Contact',
       whatsappCta: 'Order via WhatsApp'
     },
@@ -56,7 +59,12 @@ export const CONTENT = {
       title: 'Handcrafted Egyptian Agro-Paper Products',
       description: 'Zero virgin wood. Made from 100% upcycled Egyptian agricultural waste for visionary brands.',
       minOrderLabel: 'Min. Order',
+      dimensionsLabel: 'Dimensions',
       orderBtn: 'Order on WhatsApp',
+      filterAll: 'All Products',
+      filterPackaging: 'Packaging & Bags',
+      filterStationery: 'Stationery & Gifts',
+      bundleCta: 'Need a custom packaging bundle for your brand? Request a Multi-Product Quote 🌿',
       customInquiryBtn: 'Need custom sizes or branding? Ask on WhatsApp 🌿'
     },
     impact: {
@@ -94,15 +102,21 @@ export const CONTENT = {
       finishes: [
         {
           title: 'Blind Letterpress Deboss',
-          desc: 'Deep carved impressions without ink, highlighting the natural fiber grain.'
+          desc: 'Deep carved impressions without ink, highlighting the natural fiber grain of Egyptian raw paper.',
+          image: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=600&q=80',
+          badge: 'Tactile Shadow'
         },
         {
           title: 'Metallic Gold Hot Foil',
-          desc: 'Radiant gold stamping that creates striking contrast against raw kraft paper.'
+          desc: 'Radiant gold stamping that creates striking luxury contrast against raw organic kraft paper.',
+          image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80',
+          badge: 'Lustrous Sheen'
         },
         {
           title: 'Botanical Soy-Based Inks',
-          desc: '100% non-toxic vegetable inks that allow the paper to safely decompose.'
+          desc: '100% non-toxic vegetable inks that allow the paper to safely decompose back into nature.',
+          image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=600&q=80',
+          badge: 'Eco Friendly'
         }
       ],
       ctaTitle: 'Want to see your logo on our paper?',
@@ -134,6 +148,33 @@ export const CONTENT = {
         }
       ]
     },
+    faq: {
+      eyebrow: 'Frequently Asked Questions',
+      title: 'Everything You Need to Know',
+      description: 'Quick answers about production, delivery in Egypt, payment options, and custom proofs.',
+      items: [
+        {
+          q: 'What are your turnaround times for orders in Egypt?',
+          a: 'For plain/standard stock products, delivery takes 2–3 business days. For custom printed or debossed packaging with your brand logo, production and dispatch take 5–7 business days nationwide.'
+        },
+        {
+          q: 'Where do you deliver and what are shipping costs?',
+          a: 'We ship across all Egyptian governorates (Greater Cairo, Giza, Alexandria, Delta, Red Sea, South Sinai, and Upper Egypt) via trusted courier. Delivery fees range from 45 to 85 EGP depending on city and package volume.'
+        },
+        {
+          q: 'What payment methods do you accept?',
+          a: 'We accept InstaPay, Vodafone Cash, Bank Transfer (CIB / NBE), and Deposit + Cash on Delivery (COD) for confirmed bulk production runs.'
+        },
+        {
+          q: 'Can I see a sample or digital proof before mass production?',
+          a: 'Yes! Send us your logo vector (AI, PDF, or high-res PNG) on WhatsApp and we will send you a free digital layout proof. You can also request a physical Material Swatch Kit to touch and feel all paper weights.'
+        },
+        {
+          q: 'Can I order custom dimensions or unique die-cut shapes?',
+          a: 'Absolutely. We produce custom die-lines and bespoke packaging dimensions for wholesale enterprise clients starting from 500 units.'
+        }
+      ]
+    },
     contact: {
       eyebrow: 'Get In Touch',
       title: 'Order or Inquire Directly on WhatsApp',
@@ -142,11 +183,14 @@ export const CONTENT = {
       location: 'Cairo & South Sinai, Egypt',
       hours: 'Sunday – Thursday: 9:00 AM – 6:00 PM (CLT)',
       ctaBtn: 'Chat with Us on WhatsApp',
-      swatchNote: 'Free physical material swatch kits available for verified companies & designers.'
+      swatchNote: 'Free physical material swatch kits available for verified companies & designers.',
+      paymentsTitle: 'Accepted Payment Methods in Egypt:',
+      payments: ['InstaPay', 'Vodafone Cash', 'Bank Transfer', 'Cash on Delivery']
     },
     footer: {
       rights: 'Revive Papers Egypt. From the Earth to the Earth. All rights reserved.',
-      tagline: '100% Upcycled Agricultural Waste Paper • Cairo, Egypt'
+      tagline: '100% Upcycled Agricultural Waste Paper • Cairo, Egypt',
+      followUs: 'Follow our workshop on Instagram:'
     }
   },
   ar: {
@@ -155,7 +199,9 @@ export const CONTENT = {
       tagline: 'من الأرض إلى الأرض',
       subtag: 'ورق وتغليف مستدام مصنوع يدوياً من المخلفات الزراعية في مصر',
       phone: '+20 120 238 6180',
-      whatsappUrl: 'https://wa.me/201202386180'
+      whatsappUrl: 'https://wa.me/201202386180',
+      instagramUrl: 'https://www.instagram.com/revive_papers/',
+      instagramHandle: '@revive_papers'
     },
     nav: {
       about: 'عن ريفايف',
@@ -163,6 +209,7 @@ export const CONTENT = {
       impact: 'الأثر البيئي',
       custom: 'التخصيص والشعارات',
       portfolio: 'أعمالنا',
+      faq: 'الأسئلة الشائعة',
       contact: 'تواصل معنا',
       whatsappCta: 'اطلب عبر واتساب'
     },
@@ -206,7 +253,12 @@ export const CONTENT = {
       title: 'منتجات ورقية وتغليف مصنوعة يدوياً في مصر',
       description: 'صفر قطع أشجار. منتجات مصنوعة ١٠٠٪ من نواتج الحقول المصرية ومصممة للعلامات التجارية الرائدة.',
       minOrderLabel: 'أقل كمية:',
+      dimensionsLabel: 'المقاس:',
       orderBtn: 'طلب عبر واتساب',
+      filterAll: 'جميع المنتجات',
+      filterPackaging: 'التغليف والحقائب',
+      filterStationery: 'القرطاسية والهدايا',
+      bundleCta: 'هل تحتاج باقة تغليف متكاملة لعلامتك؟ اطلب عرض سعر مخصص 🌿',
       customInquiryBtn: 'هل تحتاج إلى مقاسات أو شعار مخصص؟ اسألنا على واتساب 🌿'
     },
     impact: {
@@ -244,15 +296,21 @@ export const CONTENT = {
       finishes: [
         {
           title: 'الحفر الغائر (Blind Deboss)',
-          desc: 'نقش ميكانيكي عميق بدون حبر يبرز ملمس ألياف الورق الخام بأناقة بالغة.'
+          desc: 'نقش ميكانيكي عميق بدون حبر يبرز ملمس ألياف الورق الخام بأناقة بالغة.',
+          image: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=600&q=80',
+          badge: 'عمق وملمس طبيعي'
         },
         {
           title: 'البصمة الذهبية (Gold Foil)',
-          desc: 'رقائق ذهبية تعكس الضوء ببريق مميز فوق لون الكرافت الدافئ.'
+          desc: 'رقائق ذهبية تعكس الضوء ببريق مميز فوق لون الكرافت الدافئ.',
+          image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80',
+          badge: 'لمعان ذهبي فاخر'
         },
         {
           title: 'أحبار الصويا النباتية',
-          desc: 'أحبار نقية خالية من السموم تتيح للورق التحلل في التربة بأمان تام.'
+          desc: 'أحبار نقية خالية من السموم تتيح للورق التحلل في التربة بأمان تام.',
+          image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=600&q=80',
+          badge: 'صديق للبيئة'
         }
       ],
       ctaTitle: 'هل تريد رؤية شعارك على ورقنا؟',
@@ -284,6 +342,33 @@ export const CONTENT = {
         }
       ]
     },
+    faq: {
+      eyebrow: 'الأسئلة الأكثر شيوعاً',
+      title: 'كل ما تود معرفته عن الطلب والتصنيع',
+      description: 'إجابات مباشرة حول مدة التنفيذ، التوصيل في مصر، طرق الدفع وعينات الطباعة.',
+      items: [
+        {
+          q: 'ما هي مدة تجهيز وشحن الطلبات داخل مصر؟',
+          a: 'للمنتجات الجاهزة بدون طباعة، يستغرق التوصيل من ٢ إلى ٣ أيام عمل. أما للطلبيات المخصصة والمطبوعة بشعارك الخاص، فتستغرق فترة التصنيع والتسليم من ٥ إلى ٧ أيام عمل لجميع المحافظات.'
+        },
+        {
+          q: 'ما هي المحافظات المتاح لها التوصيل وتكلفة الشحن؟',
+          a: 'نوفر التوصيل لجميع محافظات جمهورية مصر العربية (القاهرة الكبرى، الجيزة، الإسكندرية، الدلتا، البحر الأحمر، جنوب سيناء، والصعيد) عبر شركات شحن سريعة. تتراوح مصاريف الشحن بين ٤٥ إلى ٨٥ جنيهاً حسب المدينة وحجم الشحنة.'
+        },
+        {
+          q: 'ما هي طرق الدفع المتاحة للطلبات؟',
+          a: 'نقبل الدفع عبر انستاباي (InstaPay)، فودافون كاش (Vodafone Cash)، التحويل البنكي المباشر (CIB / البنك الأهلي)، ودفع عربون مع سداد الباقي عند الاستلام للطلبيات المعتمدة.'
+        },
+        {
+          q: 'هل يمكنني رؤية عينة أو بروفة قبل بدء طباعة الكمية بالكامل؟',
+          a: 'نعم بالتأكيد! أرسل لنا ملف شعارك عبر واتساب (ملف فيكتور أو صورة عالية الدقة) وسنرسل لك بروفة رقمية مجاناً لتأكيد المقاسات والشكل قبل بدء الإنتاج.'
+        },
+        {
+          q: 'هل يمكن تنفيذ مقاسات وقوالب تقطيع خاصة بعلامتي؟',
+          a: 'نعم، نصمم قوالب تقطيع ومقاسات مخصصة بالكامل لطلبيات الجملة للشركات بدءاً من ٥٠٠ قطعة.'
+        }
+      ]
+    },
     contact: {
       eyebrow: 'تواصل معنا',
       title: 'اطلب أو استفسر مباشرة عبر واتساب',
@@ -292,11 +377,14 @@ export const CONTENT = {
       location: 'القاهرة وجنوب سيناء، جمهورية مصر العربية',
       hours: 'الأحد – الخميس: ٩:٠٠ ص – ٦:٠٠ م بتوقيت القاهرة',
       ctaBtn: 'تحدث معنا مباشرة على واتساب',
-      swatchNote: 'نوفر حقائب عينات خامات ملموسة مجاناً للشركات والمصممين في مصر.'
+      swatchNote: 'نوفر حقائب عينات خامات ملموسة مجاناً للشركات والمصممين في مصر.',
+      paymentsTitle: 'طرق الدفع المعتمدة في مصر:',
+      payments: ['انستاباي InstaPay', 'فودافون كاش', 'تحويل بنكي', 'دفع عند الاستلام']
     },
     footer: {
       rights: 'ورق ريفايف مصر. من الأرض إلى الأرض. جميع الحقوق محفوظة.',
-      tagline: 'ورق وتغليف من المخلفات الزراعية ١٠٠٪ • القاهرة، مصر'
+      tagline: 'ورق وتغليف من المخلفات الزراعية ١٠٠٪ • القاهرة، مصر',
+      followUs: 'تابع ورشتنا وأحدث أعمالنا على انستجرام:'
     }
   }
 };

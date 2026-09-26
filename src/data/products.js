@@ -3,11 +3,14 @@ export const PRODUCTS = [
     id: 'rice-straw-tote-bag',
     name: 'Raw Rice Straw Shopping Bag',
     nameAr: 'أكياس تسوق من قش الأرز الطبيعي',
-    category: 'Packaging',
-    categoryAr: 'تغليف وتعبئة',
+    category: 'packaging',
+    categoryName: 'Packaging & Bags',
+    categoryNameAr: 'تغليف وحقائب',
     price: 38.00,
     currency: 'EGP',
     minOrder: 250,
+    dimensions: '26 × 34 × 10 cm',
+    dimensionsAr: '٢٦ × ٣٤ × ١٠ سم',
     fiber: '100% Upcycled Nile Delta Rice Straw',
     fiberAr: '١٠٠٪ قش أرز معاد تدويره من دلتا النيل',
     gsm: '280 GSM',
@@ -21,11 +24,14 @@ export const PRODUCTS = [
     id: 'banana-fiber-luxury-box',
     name: 'Banana Fiber Rigid Luxury Gift Box',
     nameAr: 'علب هدايا فاخرة من ألياف شجر الموز',
-    category: 'Packaging',
-    categoryAr: 'تغليف وتعبئة',
+    category: 'packaging',
+    categoryName: 'Packaging & Bags',
+    categoryNameAr: 'تغليف وحقائب',
     price: 65.00,
     currency: 'EGP',
     minOrder: 100,
+    dimensions: '22 × 22 × 8 cm',
+    dimensionsAr: '٢٢ × ٢٢ × ٨ سم',
     fiber: 'Reclaimed Banana Stem & Bagasse',
     fiberAr: 'ألياف جذوع الموز ومصاص قصب السكر',
     gsm: '450 GSM Rigid Board',
@@ -39,11 +45,14 @@ export const PRODUCTS = [
     id: 'wildflower-seed-business-cards',
     name: 'Plantable Seed Business Cards',
     nameAr: 'كروت أعمال قابلة للزراعة ببذور الزهور',
-    category: 'Stationery',
-    categoryAr: 'مطبوعات وهدايا',
+    category: 'stationery',
+    categoryName: 'Stationery & Gifts',
+    categoryNameAr: 'قرطاسية وهدايا',
     price: 6.50,
     currency: 'EGP',
     minOrder: 200,
+    dimensions: '9 × 5 cm (Standard)',
+    dimensionsAr: '٩ × ٥ سم (المقاس القياسي)',
     fiber: 'Recycled Cotton + Chamomile Seeds',
     fiberAr: 'قطن مصري معاد تدويره + بذور بابونج',
     gsm: '320 GSM',
@@ -57,11 +66,14 @@ export const PRODUCTS = [
     id: 'agricultural-coffee-sleeves',
     name: 'Artisanal Coffee Cup Sleeves',
     nameAr: 'أكمام أكواب القهوة من المخلفات الزراعية',
-    category: 'Packaging',
-    categoryAr: 'تغليف وتعبئة',
+    category: 'packaging',
+    categoryName: 'Packaging & Bags',
+    categoryNameAr: 'تغليف وحقائب',
     price: 2.20,
     currency: 'EGP',
     minOrder: 1000,
+    dimensions: 'Universal (Fits 8, 12 & 16 oz cups)',
+    dimensionsAr: 'مقاس موحد للأكواب ٨، ١٢، و١٦ أونصة',
     fiber: 'Sugarcane Bagasse & Rice Straw',
     fiberAr: 'مصاص القصب وقش الأرز المعالج',
     gsm: '250 GSM Fluted',
@@ -75,11 +87,14 @@ export const PRODUCTS = [
     id: 'apparel-hangtags-cord',
     name: 'Artisanal Apparel Hangtags with Cord',
     nameAr: 'كروت ملابس فاخرة مع خيط قطني خام',
-    category: 'Branding',
-    categoryAr: 'ملصقات وبطاقات',
+    category: 'packaging',
+    categoryName: 'Packaging & Bags',
+    categoryNameAr: 'تغليف وحقائب',
     price: 4.80,
     currency: 'EGP',
     minOrder: 500,
+    dimensions: '5.5 × 11 cm',
+    dimensionsAr: '٥.٥ × ١١ سم',
     fiber: 'Palm Fronds & Rice Straw Fibers',
     fiberAr: 'جريد النخيل وقش الأرز الطبيعي',
     gsm: '380 GSM Heavyweight',
@@ -93,11 +108,14 @@ export const PRODUCTS = [
     id: 'banana-fiber-journal',
     name: 'Hand-Bound Banana Fiber Journal',
     nameAr: 'دفتر يوميات مجلد يدوياً بألياف الموز',
-    category: 'Stationery',
-    categoryAr: 'مطبوعات وهدايا',
+    category: 'stationery',
+    categoryName: 'Stationery & Gifts',
+    categoryNameAr: 'قرطاسية وهدايا',
     price: 290.00,
     currency: 'EGP',
     minOrder: 1,
+    dimensions: 'A5 (15 × 21 cm) • 120 Pages',
+    dimensionsAr: 'مقاس A5 (١٥ × ٢١ سم) • ١٢٠ صفحة',
     fiber: 'Banana Trunk Silk Paper + Recycled Board',
     fiberAr: 'ورق حريري من جذوع الموز + كرتون مقوى',
     gsm: '120 GSM Inner / 400 GSM Cover',
@@ -116,16 +134,29 @@ export const createWhatsAppOrderLink = (product, lang = 'en') => {
   const text = isArabic
     ? `أهلاً ريفايف! 🌿 أود الاستفسار والطلب للمنتج التالي:\n\n` +
       `• المنتج: ${product.nameAr}\n` +
+      `• المقاس: ${product.dimensionsAr}\n` +
       `• الخامة: ${product.fiberAr} (${product.gsm})\n` +
       `• أقل كمية: ${product.minOrder} قطعة\n` +
       `• السعر التقديري: ${product.price} جنيه للقطعة\n\n` +
-      `برجاء إرسال تفاصيل التوصيل وعينات الطباعة أو الخصومات المتاحة.`
+      `برجاء إرسال تفاصيل التوصيل والخصومات وطرق السداد المتاحة (انستاباي / فودافون كاش).`
     : `Hi Revive! 🌿 I would like to inquire about ordering:\n\n` +
       `• Product: ${product.name}\n` +
+      `• Dimensions: ${product.dimensions}\n` +
       `• Material: ${product.fiber} (${product.gsm})\n` +
       `• Minimum Order: ${product.minOrder} units\n` +
       `• Unit Price: EGP ${product.price.toFixed(2)}\n\n` +
-      `Please provide details on delivery time and custom branding options.`;
+      `Please provide delivery details and payment options (InstaPay / Cash on Delivery).`;
+
+  return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+};
+
+export const createBundleOrderLink = (lang = 'en') => {
+  const phone = '201202386180';
+  const isArabic = lang === 'ar';
+
+  const text = isArabic
+    ? `أهلاً ريفايف! 🌿 أود طلب باقة تغليف متكاملة / عرض سعر مخصص لعلامتي التجارية (عدة منتجات معاً مثل أكياس + كروت + علب).\n\nبرجاء التواصل لمناقشة الكميات ونموذج الشعار.`
+    : `Hi Revive! 🌿 I would like to request a custom multi-product packaging bundle quote for my brand (e.g. bags + cards + boxes).\n\nPlease let me know the available package pricing.`;
 
   return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
 };

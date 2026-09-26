@@ -20,11 +20,11 @@ export const Hero = () => {
             <span>{t.hero.badge}</span>
           </div>
 
-          {/* Headline */}
+          {/* Headline with unskewed Arabic styling */}
           <div className="space-y-2">
             <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl font-extrabold text-foreground tracking-tight leading-[1.1]">
               <span className="block">{t.hero.titleLine1}</span>
-              <span className="block text-primary italic font-normal">
+              <span className={`block text-primary ${isRTL ? 'font-bold not-italic' : 'italic font-normal'}`}>
                 {t.hero.titleLine2}
               </span>
             </h1>

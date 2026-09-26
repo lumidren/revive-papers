@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { MessageSquare, MapPin, Clock, Phone, Layers, ArrowRight } from 'lucide-react';
+import { MessageSquare, MapPin, Clock, Phone, Layers, ArrowRight, Instagram, CreditCard } from 'lucide-react';
 
 export const Contact = () => {
   const { t, lang, isRTL } = useLanguage();
@@ -72,31 +72,64 @@ export const Contact = () => {
             </div>
           </div>
 
-          {/* Swatch Kit Order */}
+          {/* Instagram & Swatch Kit Order */}
           <div className="p-6 rounded-3xl bg-accent/20 border border-accent/40 space-y-4 flex flex-col justify-between">
             <div className="space-y-3">
               <div className="w-10 h-10 rounded-2xl bg-accent text-accent-foreground flex items-center justify-center">
-                <Layers className="w-5 h-5" />
+                <Instagram className="w-5 h-5 text-pink-700" />
               </div>
               <h3 className="font-serif text-lg font-bold text-foreground">
-                {lang === 'ar' ? 'حقيبة عينات الخامات' : 'Material Swatch Kit'}
+                Instagram Studio
               </h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                {t.contact.swatchNote}
+                {lang === 'ar' 
+                  ? 'شاهد فيديوهات عملية التصنيع اليدوي ونماذج حية لأحدث علب الهدايا وكروت البذور.'
+                  : 'Follow our daily papermaking process and recent packaging highlights in Egypt.'}
               </p>
+              <a
+                href={t.brand.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-xs font-bold text-primary hover:underline block"
+              >
+                {t.brand.instagramHandle}
+              </a>
             </div>
 
             <a
-              href="https://wa.me/201202386180?text=Hi%20Revive%2C%20I%20would%20like%20to%20request%20a%20physical%20material%20swatch%20kit%20for%20our%20company."
+              href={t.brand.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-3 px-4 rounded-xl border-2 border-primary text-primary text-xs font-bold hover:bg-primary/5 transition-colors flex items-center justify-center gap-2"
+              className="w-full py-3 px-4 rounded-xl bg-pink-700 text-white text-xs font-bold hover:bg-pink-800 transition-colors flex items-center justify-center gap-2 shadow-sm"
             >
-              <span>{lang === 'ar' ? 'طلب العينات عبر واتساب' : 'Request Swatch Kit on WhatsApp'}</span>
-              <ArrowRight className="w-3.5 h-3.5" />
+              <Instagram className="w-4 h-4" />
+              <span>{lang === 'ar' ? 'متابعة الحساب على انستجرام' : 'Visit @revive_papers'}</span>
             </a>
           </div>
 
+        </div>
+
+        {/* Accepted Payment Methods in Egypt */}
+        <div className="p-6 rounded-3xl bg-card border border-border flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <div className="w-9 h-9 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
+              <CreditCard className="w-4 h-4" />
+            </div>
+            <span className="text-xs sm:text-sm font-bold text-foreground">
+              {t.contact.paymentsTitle}
+            </span>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            {t.contact.payments.map((pm, i) => (
+              <span
+                key={i}
+                className="px-3.5 py-1.5 rounded-full text-xs font-medium bg-muted text-foreground border border-border/80"
+              >
+                {pm}
+              </span>
+            ))}
+          </div>
         </div>
 
       </div>

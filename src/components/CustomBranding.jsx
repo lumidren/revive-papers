@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Sparkles, MessageSquare, SunMedium, Layers, CheckCircle2 } from 'lucide-react';
+import { Sparkles, MessageSquare, CheckCircle2 } from 'lucide-react';
 
 export const CustomBranding = () => {
   const { t, lang, isRTL } = useLanguage();
@@ -30,22 +30,43 @@ export const CustomBranding = () => {
           </p>
         </div>
 
-        {/* 3 Finishes Cards */}
+        {/* 3 Visual Finishes Cards with Real Photos */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {t.custom.finishes.map((finish, i) => (
             <div
               key={i}
-              className="p-6 rounded-2xl bg-card border border-border space-y-3 shadow-xs hover:border-primary/40 transition-colors"
+              className="bg-card rounded-3xl border border-border overflow-hidden shadow-paper hover:shadow-paper-lg transition-all flex flex-col justify-between group"
             >
-              <div className="w-8 h-8 rounded-lg bg-primary/10 text-primary font-mono text-xs font-bold flex items-center justify-center">
-                0{i + 1}
+              <div className="relative aspect-[16/10] overflow-hidden bg-muted">
+                <img
+                  src={finish.image}
+                  alt={finish.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+                <span className="absolute top-3 left-3 px-3 py-1 rounded-full text-[10px] font-bold bg-primary text-primary-foreground shadow-sm">
+                  {finish.badge}
+                </span>
+                <span className="absolute top-3 right-3 px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-background/90 text-foreground">
+                  0{i + 1}
+                </span>
               </div>
-              <h3 className="font-serif text-base font-bold text-foreground">
-                {finish.title}
-              </h3>
-              <p className="text-xs text-muted-foreground leading-relaxed">
-                {finish.desc}
-              </p>
+
+              <div className="p-6 space-y-2 flex-1 flex flex-col justify-between">
+                <div>
+                  <h3 className="font-serif text-lg font-bold text-foreground group-hover:text-primary transition-colors">
+                    {finish.title}
+                  </h3>
+                  <p className="text-xs text-muted-foreground leading-relaxed mt-1.5">
+                    {finish.desc}
+                  </p>
+                </div>
+
+                <div className="pt-3 border-t border-border/60 flex items-center gap-1.5 text-[11px] font-semibold text-primary">
+                  <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
+                  <span>{lang === 'ar' ? 'متاح للتنفيذ على جميع المنتجات' : 'Available across all product packaging'}</span>
+                </div>
+              </div>
             </div>
           ))}
         </div>
