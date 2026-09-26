@@ -3,384 +3,129 @@ export const PRODUCTS = [
     id: 'rice-straw-tote-bag',
     name: 'Raw Rice Straw Shopping Bag',
     nameAr: 'أكياس تسوق من قش الأرز الطبيعي',
-    category: 'b2b',
+    category: 'Packaging',
+    categoryAr: 'تغليف وتعبئة',
     price: 38.00,
     currency: 'EGP',
     minOrder: 250,
     fiber: '100% Upcycled Nile Delta Rice Straw',
     fiberAr: '١٠٠٪ قش أرز معاد تدويره من دلتا النيل',
     gsm: '280 GSM',
-    texture: 'Raw Textured Kraft',
-    textureAr: 'ملمس كرافت طبيعي خشن',
-    description: 'Heavyweight luxury shopping bag handcrafted from 100% upcycled rice straw with twisted organic cotton handles. Eliminates toxic burning in the Delta while giving your brand an unforgettable tactile presence.',
-    descriptionAr: 'حقيبة تسوق فاخرة مصنوعة يدوياً من قش الأرز المعاد تدويره بنسبة ١٠٠٪ مع مقابض قطنية عضوية مبرومة. تمنع حرق قش الأرز وتمنح علامتك التجارية حضوراً راقياً وصديقاً للبيئة.',
-    features: [
-      'Reinforced base supports up to 6 kg',
-      'Naturally water-resistant untreated fiber',
-      'Custom silk-screen or blind debossing available',
-      'Biodegradable in soil within 90 days'
-    ],
-    featuresAr: [
-      'قاعدة مقواة تتحمل حتى ٦ كجم',
-      'ألياف طبيعية مقاومة للرطوبة بدون كيماويات',
-      'طباعة حريرية أو نقش غائر بشعارك',
-      'تتحلل عضوياً في التربة خلال ٩٠ يوماً'
-    ],
-    impact: 'Rescues 1.2 kg of rice straw from burning per 10 bags',
-    impactAr: 'إنقاذ ١.٢ كجم من قش الأرز من الحرق لكل ١٠ أكياس',
     image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80',
-    badge: 'Best Seller'
+    description: 'Heavyweight luxury shopping bag handcrafted from upcycled rice straw with twisted organic cotton handles. Eliminates toxic burning in the Delta while giving your brand an unforgettable tactile presence.',
+    descriptionAr: 'حقيبة تسوق فاخرة مصنوعة يدوياً من قش الأرز المعاد تدويره بنسبة ١٠٠٪ مع مقابض قطنية عضوية. تمنع حرق قش الأرز وتمنح علامتك التجارية حضوراً راقياً ومستداماً.',
+    badge: 'Best Seller',
+    badgeAr: 'الأكثر طلباً'
   },
   {
     id: 'banana-fiber-luxury-box',
     name: 'Banana Fiber Rigid Luxury Gift Box',
     nameAr: 'علب هدايا فاخرة من ألياف شجر الموز',
-    category: 'b2b',
+    category: 'Packaging',
+    categoryAr: 'تغليف وتعبئة',
     price: 65.00,
     currency: 'EGP',
     minOrder: 100,
     fiber: 'Reclaimed Banana Stem & Bagasse',
     fiberAr: 'ألياف جذوع الموز ومصاص قصب السكر',
     gsm: '450 GSM Rigid Board',
-    texture: 'Silky Golden Fiber Grain',
-    textureAr: 'ملمس حريري ناعم بتعرجات الألياف الذهبية',
-    description: 'Premium magnetic closure luxury box crafted from post-harvest banana stems that normally block Egyptian irrigation canals. Features stunning golden sheen and tactile fibrous texture.',
-    descriptionAr: 'علبة هدايا فاخرة بإغلاق مغناطيسي مصنوعة من مخلفات شجر الموز التي تسد مجاري الري الزراعية. تتميز بلمعة طبيعية ساحرة وملمس ألياف ذهبي استثنائي.',
-    features: [
-      'Ultra-sturdy 2mm rigid structure',
-      'Supports metallic foil stamping and embossing',
-      'Zero plastic lamination or synthetic adhesives',
-      'Custom interior die-cut inserts available'
-    ],
-    featuresAr: [
-      'هيكل صلب سماكة ٢ مم فائق المتانة',
-      'يدعم البصمة الذهبية والنقش البارز',
-      'خالٍ تماماً من البلاستيك والغراء الصناعي',
-      'إمكانية تصميم قواطع داخلية مخصصة'
-    ],
-    impact: 'Diverts 2.5 kg agricultural biomass per box',
-    impactAr: 'إعادة تدوير ٢.٥ كجم من الكتلة الحيوية الزراعية لكل علبة',
     image: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80',
-    badge: 'Luxury Eco'
+    description: 'Sturdy magnetic closure luxury box crafted from reclaimed banana tree stems. Features a natural golden sheen and premium tactile fibrous grain.',
+    descriptionAr: 'علبة هدايا فاخرة بإغلاق مغناطيسي مصنوعة من مخلفات شجر الموز. تتميز بلمعة طبيعية ساحرة وملمس ألياف ذهبي استثنائي.',
+    badge: 'Luxury Eco',
+    badgeAr: 'فخامة مستدامة'
   },
   {
     id: 'wildflower-seed-business-cards',
     name: 'Plantable Seed Business Cards',
     nameAr: 'كروت أعمال قابلة للزراعة ببذور الزهور',
-    category: 'b2b',
+    category: 'Stationery',
+    categoryAr: 'مطبوعات وهدايا',
     price: 6.50,
     currency: 'EGP',
     minOrder: 200,
-    fiber: 'Recycled Cotton Linters + Chamomile Seeds',
-    fiberAr: 'قطن مصري معاد تدويره + بذور بابونج وريحان',
+    fiber: 'Recycled Cotton + Chamomile Seeds',
+    fiberAr: 'قطن مصري معاد تدويره + بذور بابونج',
     gsm: '320 GSM',
-    texture: 'Deckle Edge Botanical Inclusion',
-    textureAr: 'حواف ريفية مع بذور وزهور مرئية',
-    description: 'Handcrafted business cards embedded with non-invasive Egyptian chamomile and wild basil seeds. Your card turns into fragrant green herbs when planted in soil instead of ending up in the bin.',
-    descriptionAr: 'كروت شخصية مصنوعة يدوياً ومطعمة ببذور البابونج والريحان المصري. عندما يزرعها عميلك في أصيص، تنبت أعشاباً وزهوراً خضراء بدلاً من إلقائها في المهملات.',
-    features: [
-      'Grows real flowers & herbs with 85% germination rate',
-      'Printed with vegetable-based non-toxic soy inks',
-      'Deckle hand-torn edge option available',
-      'A memorable statement for visionary brands'
-    ],
-    featuresAr: [
-      'تنبت نباتات حقيقية بنسبة إنبات تتجاوز ٨٥٪',
-      'طباعة بأحبار صويا نباتية خالية من السموم',
-      'خيار الحواف الممزقة يدوياً (Deckle edge)',
-      'انطباع أول لا يُنسى للشركات الرائدة'
-    ],
-    impact: 'Zero waste — 100% regenerative to nature',
-    impactAr: 'صفر نفايات — تجديد حيوي كامل للتربة',
     image: 'https://images.unsplash.com/photo-1607344645866-009c320c5ab8?auto=format&fit=crop&w=800&q=80',
-    badge: 'Plantable'
+    description: 'Handcrafted business cards embedded with non-invasive Egyptian chamomile and wild basil seeds. Clients can plant the card in soil after use to grow herbs.',
+    descriptionAr: 'كروت شخصية مصنوعة يدوياً ومطعمة ببذور البابونج والريحان. عندما يزرعها عميلك في أصيص، تنبت أعشاباً وزهوراً خضراء بدلاً من التخلص منها.',
+    badge: 'Plantable',
+    badgeAr: 'تنبت بعد زراعتها'
   },
   {
     id: 'agricultural-coffee-sleeves',
     name: 'Artisanal Coffee Cup Sleeves',
     nameAr: 'أكمام أكواب القهوة من المخلفات الزراعية',
-    category: 'b2b',
+    category: 'Packaging',
+    categoryAr: 'تغليف وتعبئة',
     price: 2.20,
     currency: 'EGP',
     minOrder: 1000,
-    fiber: 'Sugarcane Bagasse & Rice Pulp',
+    fiber: 'Sugarcane Bagasse & Rice Straw',
     fiberAr: 'مصاص القصب وقش الأرز المعالج',
     gsm: '250 GSM Fluted',
-    texture: 'Natural Kraft Ribbed',
-    textureAr: 'كرافت طبيعي مضلع عازل للحرارة',
-    description: 'Heat-insulating sleeves designed for specialty roasteries and boutique cafes across Cairo and Alexandria. Zero chlorine bleaching with authentic warm earthy tone.',
-    descriptionAr: 'أكمام عازلة لحرارة القهوة مصممة لكافيهات ومحامص القهوة المختصة في القاهرة والإسكندرية. خالية من الكلور وتتميز بلون ترابي طبيعي أنيق.',
-    features: [
-      'Superior thermal grip insulation',
-      'Fits standard 8oz, 12oz, and 16oz cups',
-      'Crisp debossing with custom cafe monogram',
-      'Completely compostable in municipal compost'
-    ],
-    featuresAr: [
-      'عزل حراري ممتاز ومريح لليد',
-      'يناسب جميع مقاسات الأكواب ٨، ١٢، و١٦ أونصة',
-      'نقش غائر أنيق لشعار الكافيه',
-      'قابل للتحلل العضوي الكامل'
-    ],
-    impact: 'Saves 350 liters of water per 1,000 sleeves',
-    impactAr: 'توفير ٣٥٠ لتراً من الماء لكل ١٠٠٠ كم',
     image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80',
-    badge: 'Eco Hospitality'
+    description: 'Heat-insulating sleeves designed for specialty roasteries and boutique cafes. Zero chlorine bleaching with authentic warm earthy tone.',
+    descriptionAr: 'أكمام عازلة لحرارة القهوة مصممة لكافيهات ومحامص القهوة المختصة. خالية من الكلور وتتميز بلون ترابي طبيعي أنيق.',
+    badge: 'For Cafes',
+    badgeAr: 'للمقاهي والمحامص'
   },
   {
     id: 'apparel-hangtags-cord',
     name: 'Artisanal Apparel Hangtags with Cord',
     nameAr: 'كروت ملابس فاخرة مع خيط قطني خام',
-    category: 'b2b',
+    category: 'Branding',
+    categoryAr: 'ملصقات وبطاقات',
     price: 4.80,
     currency: 'EGP',
     minOrder: 500,
     fiber: 'Palm Fronds & Rice Straw Fibers',
     fiberAr: 'جريد النخيل وقش الأرز الطبيعي',
     gsm: '380 GSM Heavyweight',
-    texture: 'Rough Organic Paper Grain',
-    textureAr: 'ملمس ألياف طبيعية خشنة معتقة',
-    description: 'Heavyweight organic hangtags designed for conscious fashion houses. Accented with natural Egyptian raw unbleached cotton cords and optional antique brass eyelets.',
-    descriptionAr: 'بطاقات ملابس عضوية ثقيلة الوزن لبراندات الأزياء المستدامة. مرفقة بخيوط قطن خام غير مبيض مع حلقات نحاسية معتقة حسب الطلب.',
-    features: [
-      'Tactile organic fibers visible on surface',
-      'Pre-threaded with unbleached organic Egyptian cotton',
-      'Ideal for letterpress and blind embossing',
-      'Zero synthetic polymer coatings'
-    ],
-    featuresAr: [
-      'ألياف عضوية مرئية تعكس أصالة المنتج',
-      'مجهزة بخيط قطني مصري طبيعي غير معالج',
-      'مثالية للطباعة القديمة بالحفر الغائر',
-      'خالية تماماً من البوليمرات الصناعية'
-    ],
-    impact: 'Made from upcycled Egyptian date palm pruning waste',
-    impactAr: 'مصنوعة من نواتج تقليم نخيل التمر المصري',
     image: 'https://images.unsplash.com/photo-1582533561751-ef6f6ab93a2e?auto=format&fit=crop&w=800&q=80',
-    badge: 'Ethical Fashion'
+    description: 'Heavyweight organic hangtags designed for conscious fashion houses. Pre-threaded with raw unbleached Egyptian cotton cord.',
+    descriptionAr: 'بطاقات ملابس عضوية ثقيلة لبراندات الأزياء المستدامة. مرفقة بخيوط قطن مصري خام غير معالج مع ملمس يدوي فريد.',
+    badge: 'Fashion',
+    badgeAr: 'للأزياء المستدامة'
   },
   {
     id: 'banana-fiber-journal',
     name: 'Hand-Bound Banana Fiber Journal',
     nameAr: 'دفتر يوميات مجلد يدوياً بألياف الموز',
-    category: 'consumer',
+    category: 'Stationery',
+    categoryAr: 'مطبوعات وهدايا',
     price: 290.00,
     currency: 'EGP',
     minOrder: 1,
     fiber: 'Banana Trunk Silk Paper + Recycled Board',
-    fiberAr: 'ورق حريري من جذوع الموز + كرتون معاد تدويره',
+    fiberAr: 'ورق حريري من جذوع الموز + كرتون مقوى',
     gsm: '120 GSM Inner / 400 GSM Cover',
-    texture: 'Smooth Hand-Pressed Linen-like',
-    textureAr: 'ورق ناعم مضغوط يدوياً ملائم للحبر',
-    description: 'Artisan journal hand-bound using traditional Coptic stitch binding with Egyptian linen thread. Crafted in collaboration with Bedouin women craftswomen in Green Sharm initiative.',
-    descriptionAr: 'دفتر يوميات مصنوع ومحاك يدوياً بتقنية التجليد القبطي القديم باستخدام خيوط الكتان المصري. تم تنفيذه بالتعاون مع حرفيات البدو في مبادرة شرم الخضراء.',
-    features: [
-      '120 acid-free blank fountain pen friendly pages',
-      'Lay-flat 180° binding for seamless writing & sketching',
-      'Embossed Revive seal with botanical bookmark',
-      'Direct social empowerment revenue to female artisans'
-    ],
-    featuresAr: [
-      '١٢٠ صفحة خالية من الأحماض ومناسبة لأقلام الحبر',
-      'يفتح بزاوية ١٨٠ درجة مفرودة لسهولة الكتابة والرسم',
-      'ختم ريفايف الغائر مع شريط فاصل نباتي',
-      'عائد بيع مباشر لتمكين الحرفيات في سيناء'
-    ],
-    impact: 'Provides 3 hours of fair-wage artisan employment',
-    impactAr: 'يوفر ٣ ساعات عمل بأجر عادل للحرفيات',
     image: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80',
-    badge: 'Artisan Made'
-  },
-  {
-    id: 'deckle-letterhead-set',
-    name: 'Deckle-Edge Letterhead & Envelope Set',
-    nameAr: 'طقم مراسلات ملكي بحواف ممزقة ومظاريف',
-    category: 'consumer',
-    price: 240.00,
-    currency: 'EGP',
-    minOrder: 1,
-    fiber: 'Nile Delta Rice Straw & Pure Cotton',
-    fiberAr: 'قش الأرز ودشت القطن الفاخر',
-    gsm: '160 GSM Sheets / 200 GSM Envelopes',
-    texture: 'Feathered Deckle Edge',
-    textureAr: 'حواف ريشية غير منتظمة مسبوكة يدوياً',
-    description: 'A collector’s stationery pack with 10 deckle-edge A5 stationery sheets and 10 matching peel-and-seal envelopes. Each sheet is formed individually in a water vat mold.',
-    descriptionAr: 'طقم مراسلات فاخر يحتوي على ١٠ أوراق مقاس A5 بحواف ريشية معتقة مع ١٠ مظاريف مطابقة. تصب كل ورقة بشكل فردي في قالب مائي بالطريقة التراثية.',
-    features: [
-      'Unique feathered deckle edges on all 4 sides',
-      'Luxurious paper tooth compatible with calligraphy',
-      'Envelopes feature hand-embossed earth seal',
-      'Packaged in an eco-friendly craft folder'
-    ],
-    featuresAr: [
-      'حواف ريشية مميزة على جميع الجوانب الأربعة',
-      'ملمس راقٍ يتفاعل بروعة مع أقلام الخط العربي والرسم',
-      'مظاريف مختومة بختم الأرض البارز',
-      'مغلفة في حافظة كرافت يدوية فاخرة'
-    ],
-    impact: 'Saves 45 liters of clean water vs standard stationery',
-    impactAr: 'يوفر ٤٥ لتراً من المياه العذبة مقارنة بالورق العادي',
-    image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=800&q=80',
-    badge: 'Handmade'
-  },
-  {
-    id: 'wildflower-postcard-pack',
-    name: 'Seed-Embedded Greeting Postcard Pack',
-    nameAr: 'مجموعة بطاقات تهنئة قابلة للزراعة (٥ كروت)',
-    category: 'consumer',
-    price: 180.00,
-    currency: 'EGP',
-    minOrder: 1,
-    fiber: 'Recycled Fiber with Egyptian Wildflowers',
-    fiberAr: 'ألياف نباتية مع بذور شقائق النعمان واللافندر',
-    gsm: '300 GSM',
-    texture: 'Petal & Seed Inclusions',
-    textureAr: 'بتلات زهور مجففة وبذور مغروسة',
-    description: 'Pack of 5 artistic cards featuring natural pressed petals and live seeds. Send your wishes to loved ones who can water the card and watch living flowers bloom.',
-    descriptionAr: 'مجموعة من ٥ بطاقات فنية تحتوي على بتلات طبيعية مضغوطة وبذور حية. أرسل أمنياتك لأحبائك ليقوموا بزراعتها ورؤية الزهور تنمو أمام أعينهم.',
-    features: [
-      '5 assorted botanical greeting designs',
-      'Includes instructions on how to plant and sprout',
-      'Biodegradable non-toxic printing inks',
-      'Includes 5 banana fiber handcrafted envelopes'
-    ],
-    featuresAr: [
-      '٥ تصميمات نباتية متنوعة للتهنئة',
-      'إرشادات بسيطة للزراعة والرعاية على الظهر',
-      'أحبار نباتية آمنة بيئياً تماماً',
-      'يشمل ٥ مظاريف مصنوعة يدوياً من ورق الموز'
-    ],
-    impact: 'Plants 50+ pollinators flowers across Egyptian balconies',
-    impactAr: 'زراعة أكثر من ٥٠ زهرة تجذب الفراشات والنحل',
-    image: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80',
-    badge: 'Blooms into Flowers'
-  },
-  {
-    id: 'plantable-wedding-suite',
-    name: 'Plantable Seed Wedding Invitation Suite',
-    nameAr: 'طقم دعوات زفاف فاخر قابل للزراعة',
-    category: 'events',
-    price: 45.00,
-    currency: 'EGP',
-    minOrder: 50,
-    fiber: 'Pure Cotton Linters & Wildflower Seeds',
-    fiberAr: 'خلاصة القطن المصري وبذور الزهور العطرية',
-    gsm: '320 GSM',
-    texture: 'Deckle Edge Botanical',
-    textureAr: 'حواف ريفية ممزقة مع بتلات الورد الطبيعية',
-    description: 'An unforgettable luxury wedding suite. Includes the main announcement, detail card, and return envelope with embedded wildflower seeds so guests grow a garden in honor of your union.',
-    descriptionAr: 'دعوة زفاف ملكية لا تُنسى. تشمل كرت الدعوة الأساسي، كرت التفاصيل، ومظروفاً مطعماً ببذور الزهور العطرية، ليزرع ضيوفكم حديقة تنبض بالحياة احتفالاً بزفافكم.',
-    features: [
-      'Deckle edges with real dried bougainvillea petals',
-      'Custom gold leaf foil calligraphy stamping',
-      'Matching RSVP cards with planting guide',
-      'Tied with raw hand-spun silk ribbon'
-    ],
-    featuresAr: [
-      'حواف ريفية مع بتلات زهور الجهنمية المجففة',
-      'طباعة الخط العربي ببصمة الذهب الفاخرة',
-      'كروت تأكيد حضور مرفقة بدليل الزراعة',
-      'مربوطة بشريط حرير طبيعي مغزول يدوياً'
-    ],
-    impact: 'Replaces chemical bleached paper with zero plastic',
-    impactAr: 'بديل راقٍ لورق الكيماويات والبلاستيك',
-    image: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80',
-    badge: 'Wedding Suite'
-  },
-  {
-    id: 'summit-eco-badge-lanyard',
-    name: 'Summit & Conference Eco-Badge & Lanyard',
-    nameAr: 'شارات مؤتمرات مستدامة مع أربطة قطنية عضوية',
-    category: 'events',
-    price: 18.50,
-    currency: 'EGP',
-    minOrder: 250,
-    fiber: 'Rigid Agricultural Waste Composite',
-    fiberAr: 'مركب ألياف زراعية صلب مقاوم للتمزق',
-    gsm: '400 GSM Rigid Sheet',
-    texture: 'Smooth Earthy Finish',
-    textureAr: 'ملمس ناعم عالي المتانة قابل للطباعة',
-    description: 'The official sustainable badge choice for climate summits and enterprise conferences. Replaces single-use PVC plastic sleeves with sturdy plantable or compostable card.',
-    descriptionAr: 'الخيار المستدام المعتمد لقمم المناخ والمؤتمرات الكبرى. يستبدل أكياس البلاستيك الرديئة ببطاقات صلبة قابلة للزراعة أو التحلل العضوي الكامل.',
-    features: [
-      'High tensile strength prevents tearing without plastic',
-      'Includes raw jute or organic cotton neck lanyard',
-      'Dual-sided full color digital or letterpress print',
-      'Direct QR code scanning compatible'
-    ],
-    featuresAr: [
-      'متانة فائقة تمنع التمزق بدون أي غلاف بلاستيكي',
-      'يشمل رباط عنق من الجوت الطبيعي أو القطن العضوي',
-      'طباعة ملونة واضحة على الوجهين أو حفر أنيق',
-      'متوافق تماماً مع مسح رموز الـ QR'
-    ],
-    impact: 'Eliminates 15 grams of single-use PVC plastic per attendee',
-    impactAr: 'منع ١٥ جراماً من بلاستيك PVC لكل مشارك',
-    image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80',
-    badge: 'Event Solution'
-  },
-  {
-    id: 'deckle-restaurant-menu',
-    name: 'Tactile Deckle-Edge Restaurant Menu',
-    nameAr: 'قوائم طعام فاخرة للمطاعم والفنادق البيئية',
-    category: 'events',
-    price: 75.00,
-    currency: 'EGP',
-    minOrder: 20,
-    fiber: 'Heavy Banana Fiber & Palm Frond Blend',
-    fiberAr: 'خليط ألياف الموز وجريد النخيل المعالج',
-    gsm: '350 GSM Heavy Board',
-    texture: 'Artisanal Deckle Edge Board',
-    textureAr: 'كرتون يدوي متين بحواف فنية مميزة',
-    description: 'Created for farm-to-table dining establishments and boutique hotels in Zamalek, Maadi, and El Gouna. Conveys culinary craft before the first bite is tasted.',
-    descriptionAr: 'صُممت للمطاعم الفاخرة والفنادق البيئية في الزمالك، المعادي، والجونة. تنقل لضيوفك روح الضيافة الطبيعية والأناقة العضوية قبل تذوق الطعام.',
-    features: [
-      'Spill-resistant natural beeswax coating optional',
-      'Brass Chicago screw binding or clipboard mount',
-      'Custom debossed restaurant emblem',
-      'Replaceable inner sheets for seasonal menu changes'
-    ],
-    featuresAr: [
-      'خيار طلاء شمع العسل الطبيعي لمقاومة السوائل',
-      'تثبيت بمسامير نحاسية أنيقة أو ألواح خشبية',
-      'نقش شعار المطعم بالحفر الغائر الراقي',
-      'صفحات داخلية قابلة للاستبدال بتغير المواسم'
-    ],
-    impact: 'Crafted from local Egyptian agro-residues',
-    impactAr: 'مصنوعة محلياً من مخلفات الحقول المصرية',
-    image: 'https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80',
-    badge: 'Hospitality'
-  },
-  {
-    id: 'botanical-swatch-kit',
-    name: 'Revive Material Swatch & Spec Kit',
-    nameAr: 'حقيبة عينات خامات وأوراق ريفايف الشاملة',
-    category: 'b2b',
-    price: 150.00,
-    currency: 'EGP',
-    minOrder: 1,
-    fiber: 'All 6 Signature Egyptian Fibers',
-    fiberAr: 'جميع الخامات الستة المصنوعة في مصر',
-    gsm: '120 to 450 GSM Range',
-    texture: 'Complete Tactile Swatches',
-    textureAr: 'عينات ملموسة لجميع الأوزان والتشطيبات',
-    description: 'An essential toolkit for creative directors, brand designers, and procurement managers. Includes 12 physical paper samples with deboss, hot-foil, and screenprint finishes.',
-    descriptionAr: 'أداة لا غنى عنها للمصممين ومديري المشتريات والبراندات. تتضمن ١٢ عينة ملموسة لمختلف أوزان وتشطيبات الورق مع نماذج الطباعة والنقش.',
-    features: [
-      'Samples of Rice Straw, Banana Fiber, Sugarcane, Cotton & Seed Paper',
-      'Includes weight swatches: 120, 180, 250, 320, and 450 GSM',
-      'Print finish samples: Foil, Letterpress, Deboss, Silkscreen',
-      'Cost fully credited toward your first wholesale order'
-    ],
-    featuresAr: [
-      'عينات من قش الأرز، شجر الموز، قصب السكر، والورق القابل للزراعة',
-      'تدرجات الأوزان: ١٢٠، ١٨٠، ٢٥٠، ٣٢٠، و ٤٥٠ جرام',
-      'نماذج التشطيب: البصمة الذهبية، الحفر الغائر، والطباعة الحريرية',
-      'يُخصم ثمن الحقيبة بالكامل من أول طلب جملة لك'
-    ],
-    impact: 'Inspires circular design choices for Egyptian enterprises',
-    impactAr: 'تحفيز خيارات التصميم المستدام للشركات المصرية',
-    image: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=800&q=80',
-    badge: 'For Designers'
+    description: 'Artisan journal hand-bound using traditional Coptic stitch binding with Egyptian linen thread. Crafted in collaboration with Bedouin women in Sinai.',
+    descriptionAr: 'دفتر يوميات مصنوع ومحاك يدوياً بتقنية التجليد القبطي بخيوط الكتان المصري بالتعاون مع حرفيات البدو في سيناء.',
+    badge: 'Artisan Crafted',
+    badgeAr: 'صناعة يدوية'
   }
 ];
+
+export const createWhatsAppOrderLink = (product, lang = 'en') => {
+  const phone = '201202386180';
+  const isArabic = lang === 'ar';
+  
+  const text = isArabic
+    ? `أهلاً ريفايف! 🌿 أود الاستفسار والطلب للمنتج التالي:\n\n` +
+      `• المنتج: ${product.nameAr}\n` +
+      `• الخامة: ${product.fiberAr} (${product.gsm})\n` +
+      `• أقل كمية: ${product.minOrder} قطعة\n` +
+      `• السعر التقديري: ${product.price} جنيه للقطعة\n\n` +
+      `برجاء إرسال تفاصيل التوصيل وعينات الطباعة أو الخصومات المتاحة.`
+    : `Hi Revive! 🌿 I would like to inquire about ordering:\n\n` +
+      `• Product: ${product.name}\n` +
+      `• Material: ${product.fiber} (${product.gsm})\n` +
+      `• Minimum Order: ${product.minOrder} units\n` +
+      `• Unit Price: EGP ${product.price.toFixed(2)}\n\n` +
+      `Please provide details on delivery time and custom branding options.`;
+
+  return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+};

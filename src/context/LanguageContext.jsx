@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
-import { TRANSLATIONS } from '../data/translations';
+import { CONTENT } from '../data/content';
 
 const LanguageContext = createContext();
 
@@ -18,7 +18,7 @@ export const LanguageProvider = ({ children }) => {
     setLang((prev) => (prev === 'en' ? 'ar' : 'en'));
   };
 
-  const t = TRANSLATIONS[lang] || TRANSLATIONS.en;
+  const t = CONTENT[lang] || CONTENT.en;
   const isRTL = lang === 'ar';
 
   return (
