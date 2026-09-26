@@ -1,9 +1,11 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Leaf, Globe, MessageSquare, Menu, X, Instagram } from 'lucide-react';
+import { useCart } from '../context/CartContext';
+import { Leaf, Globe, MessageSquare, Menu, X, Instagram, ShoppingBag } from 'lucide-react';
 
 export const Navbar = () => {
   const { lang, toggleLanguage, t, isRTL } = useLanguage();
+  const { totalCount, setIsCartOpen } = useCart();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const links = [
@@ -74,12 +76,30 @@ export const Navbar = () => {
               <span>{lang === 'en' ? 'عربي' : 'EN'}</span>
             </button>
 
+            {/* Cart Drawer Trigger Button */}
+            <button
+              onClick={() => setIsCartOpen(true)}
+              className="relative flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border text-xs font-semibold text-foreground/80 hover:bg-muted hover:text-primary transition-colors"
+              aria-label="View Shopping Basket"
+              title={isArabic ? 'سلة الطلبات' : 'View Basket'}
+            >
+              <ShoppingBag className="w-4 h-4 text-primary" />
+              <span className="hidden sm:inline font-medium">
+                {isArabic ? 'السلة' : 'Basket'}
+              </span>
+              {totalCount > 0 && (
+                <span className="bg-primary text-primary-foreground text-[10px] font-bold rounded-full min-w-[1.25rem] h-5 px-1 flex items-center justify-center shadow-sm">
+                  {totalCount > 99 ? '99+' : totalCount}
+                </span>
+              )}
+            </button>
+
             {/* Direct WhatsApp Action */}
             <a
               href="https://wa.me/201202386180?text=Hi%20Revive%2C%20I%20would%20like%20to%20inquire%20about%20your%20sustainable%20paper%20products."
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-primary-foreground text-xs font-bold hover:bg-primary-700 transition-colors shadow-sm active:scale-95"
+              className="hidden lg:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-primary-foreground text-xs font-bold hover:bg-primary-700 transition-colors shadow-sm active:scale-95"
             >
               <MessageSquare className="w-3.5 h-3.5 text-accent" />
               <span>{t.nav.whatsappCta}</span>
@@ -112,6 +132,18 @@ export const Navbar = () => {
             </a>
           ))}
           <div className="pt-2 flex flex-col gap-2">
+            <button
+              onClick={() => {
+                setMobileMenuOpen(false);
+                setIsCartOpen(true);
+              }}
+              className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl border border-primary/30 bg-primary/5 text-primary hover:bg-primary/10 text-xs font-bold transition-colors"
+            >
+              <ShoppingBag className="w-4 h-4 text-primary" />
+              <span>
+                {isArabic ? 'سلة الطلبات' : 'View Order Basket'} ({totalCount})
+              </span>
+            </button>
             <a
               href="https://www.instagram.com/revive_papers/"
               target="_blank"

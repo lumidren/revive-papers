@@ -1,14 +1,34 @@
 import React, { useState, useMemo } from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { useCart } from '../context/CartContext';
 import { PRODUCTS, createWhatsAppOrderLink, createBundleOrderLink } from '../data/products';
-import { MessageSquare, Leaf, Sparkles, Layers, Package, Maximize2, X } from 'lucide-react';
+import { MessageSquare, Leaf, Sparkles, Layers, Package, Maximize2, X, ShoppingBag, Plus, Minus, Check } from 'lucide-react';
 
 export const Products = () => {
   const { t, lang, isRTL } = useLanguage();
+  const { addToCart } = useCart();
   const isArabic = lang === 'ar';
 
   const [activeCategory, setActiveCategory] = useState('all');
   const [zoomProduct, setZoomProduct] = useState(null);
+  const [cardQuantities, setCardQuantities] = useState({});
+  const [addedItemNotice, setAddedItemNotice] = useState(null);
+
+  const getQty = (id) => cardQuantities[id] || 1;
+  const setQty = (id, val) => {
+    const parsed = Math.max(1, Math.min(99999, parseInt(val) || 1));
+    setCardQuantities((prev) => ({ ...prev, [id]: parsed }));
+  };
+
+  const handleAddToCart = (product, e) => {
+    if (e) e.stopPropagation();
+    const qty = getQty(product.id);
+    addToCart(product, qty);
+    setAddedItemNotice(product.id);
+    setTimeout(() => {
+      setAddedItemNotice(null);
+    }, 2000);
+  };
 
   const categories = [
     { id: 'all', label: t.products.filterAll },
@@ -134,7 +154,7 @@ export const Products = () => {
                     </p>
                   </div>
 
-                  {/* Price & Direct WhatsApp Order Action */}
+                  {/* Price, Quantity & Add to Cart Action */}
                   <div className="pt-3 border-t border-border/80 space-y-3">
                     <div className="flex items-baseline justify-between text-xs">
                       <div>
@@ -144,20 +164,111 @@ export const Products = () => {
                         </span>
                         <span className="text-[10px] text-muted-foreground"> / {isArabic ? 'قطعة' : 'unit'}</span>
                       </div>
-                      <span className="text-[11px] font-medium text-muted-foreground bg-muted px-2 py-0.5 rounded-md">
-                        {t.products.minOrderLabel} {product.minOrder.toLocaleString()}
+                      <span className="text-[10px] font-semibold text-primary/80 bg-primary/10 px-2 py-0.5 rounded-md">
+                        {product.minOrder === 1
+                          ? (isArabic ? 'متاح بالقطعة' : '1 pc retail')
+                          : (isArabic ? 'عينة (١) أو بالجملة' : '1 pc Sample / Bulk')}
                       </span>
                     </div>
 
-                    <a
-                      href={orderUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full py-2.5 px-4 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:bg-primary-700 transition-colors flex items-center justify-center gap-2 shadow-sm active:scale-95"
-                    >
-                      <MessageSquare className="w-3.5 h-3.5 text-accent" />
-                      <span>{t.products.orderBtn}</span>
-                    </a>
+                    {/* Quantity Stepper & Quick Presets */}
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex items-center bg-muted/80 rounded-xl p-1 border border-border">
+                        <button
+                          type="button"
+                          onClick={() => setQty(product.id, getQty(product.id) - 1)}
+                          className="w-7 h-7 rounded-lg flex items-center justify-center text-foreground hover:bg-background transition-colors"
+                          aria-label="Decrease quantity"
+                        >
+                          <Minus className="w-3.5 h-3.5" />
+                        </button>
+                        <input
+                          type="number"
+                          min="1"
+                          max="99999"
+                          value={getQty(product.id)}
+                          onChange={(e) => setQty(product.id, e.target.value)}
+                          className="w-12 text-center text-xs font-bold font-mono bg-transparent text-foreground focus:outline-none"
+                        />
+                        <button
+                          type="button"
+                          onClick={() => setQty(product.id, getQty(product.id) + 1)}
+                          className="w-7 h-7 rounded-lg flex items-center justify-center text-foreground hover:bg-background transition-colors"
+                          aria-label="Increase quantity"
+                        >
+                          <Plus className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
+
+                      <div className="flex items-center gap-1">
+                        <button
+                          type="button"
+                          onClick={() => setQty(product.id, 1)}
+                          className={`text-[10px] px-2 py-1 rounded-lg border transition-colors ${
+                            getQty(product.id) === 1
+                              ? 'border-primary bg-primary/10 text-primary font-bold'
+                              : 'border-border text-muted-foreground hover:bg-muted'
+                          }`}
+                          title="Sample / 1 pc"
+                        >
+                          {isArabic ? '١ عينة' : '1 Sample'}
+                        </button>
+                        {product.minOrder > 1 && (
+                          <button
+                            type="button"
+                            onClick={() => setQty(product.id, product.minOrder)}
+                            className={`text-[10px] px-2 py-1 rounded-lg border transition-colors ${
+                              getQty(product.id) === product.minOrder
+                                ? 'border-primary bg-primary/10 text-primary font-bold'
+                                : 'border-border text-muted-foreground hover:bg-muted'
+                            }`}
+                            title="Wholesale batch"
+                          >
+                            {product.minOrder} {isArabic ? 'جملة' : 'bulk'}
+                          </button>
+                        )}
+                      </div>
+                    </div>
+
+                    {/* Action Buttons: Add to Cart (Primary) & Direct WhatsApp (Secondary) */}
+                    <div className="grid grid-cols-5 gap-2">
+                      <button
+                        type="button"
+                        onClick={(e) => handleAddToCart(product, e)}
+                        className={`col-span-4 py-2.5 px-3 rounded-xl font-bold text-xs flex items-center justify-center gap-2 transition-all active:scale-95 shadow-sm ${
+                          addedItemNotice === product.id
+                            ? 'bg-emerald-600 text-white'
+                            : 'bg-primary text-primary-foreground hover:bg-primary-700'
+                        }`}
+                      >
+                        {addedItemNotice === product.id ? (
+                          <>
+                            <Check className="w-4 h-4" />
+                            <span>{isArabic ? 'تمت الإضافة للسلة!' : 'Added to Cart!'}</span>
+                          </>
+                        ) : (
+                          <>
+                            <ShoppingBag className="w-4 h-4 text-accent" />
+                            <span>
+                              {isArabic
+                                ? `أضف (${getQty(product.id)}) للسلة`
+                                : `Add (${getQty(product.id)}) to Cart`}
+                            </span>
+                          </>
+                        )}
+                      </button>
+
+                      <a
+                        href={orderUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="col-span-1 py-2.5 rounded-xl border border-border bg-card hover:bg-muted text-foreground flex items-center justify-center transition-colors"
+                        title={isArabic ? 'محادثة مباشرة للمنتج' : 'Quick WhatsApp inquiry'}
+                        aria-label="Quick WhatsApp inquiry"
+                      >
+                        <MessageSquare className="w-4 h-4 text-primary" />
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -230,15 +341,29 @@ export const Products = () => {
                 </p>
               </div>
 
-              <a
-                href={createWhatsAppOrderLink(zoomProduct, lang)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-6 py-2.5 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:bg-primary-700 transition-colors flex items-center justify-center gap-2 shadow-sm"
-              >
-                <MessageSquare className="w-4 h-4 text-accent" />
-                <span>{t.products.orderBtn}</span>
-              </a>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => {
+                    handleAddToCart(zoomProduct);
+                    setZoomProduct(null);
+                  }}
+                  className="px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:bg-primary-700 transition-colors flex items-center justify-center gap-2 shadow-sm"
+                >
+                  <ShoppingBag className="w-4 h-4 text-accent" />
+                  <span>{isArabic ? 'إضافة للسلة' : 'Add to Cart'}</span>
+                </button>
+
+                <a
+                  href={createWhatsAppOrderLink(zoomProduct, lang)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2.5 rounded-xl border border-border bg-card hover:bg-muted text-foreground flex items-center justify-center transition-colors"
+                  title={isArabic ? 'طلب مباشر عبر واتساب' : 'Direct WhatsApp'}
+                >
+                  <MessageSquare className="w-4 h-4 text-primary" />
+                </a>
+              </div>
             </div>
           </div>
         </div>

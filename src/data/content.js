@@ -65,7 +65,30 @@ export const CONTENT = {
       filterPackaging: 'Packaging & Bags',
       filterStationery: 'Stationery & Gifts',
       bundleCta: 'Need a custom packaging bundle for your brand? Request a Multi-Product Quote 🌿',
-      customInquiryBtn: 'Need custom sizes or branding? Ask on WhatsApp 🌿'
+      customInquiryBtn: 'Need custom sizes or branding? Ask on WhatsApp 🌿',
+      addToCartBtn: 'Add to Cart',
+      sampleAvailable: 'Sample (1 pc) or batch orders'
+    },
+    cart: {
+      title: 'Your Order Basket',
+      emptyTitle: 'Your basket is empty',
+      emptySubtitle: 'Add sustainable paper bags, gift boxes, or single sample units to get started.',
+      browseBtn: 'Explore Products',
+      sampleNotice: '💡 Need just 1 piece? You can order single units to inspect fiber texture before placing a wholesale run.',
+      itemsCount: 'items',
+      itemCountSingular: 'item',
+      qty: 'Qty',
+      unitPrice: 'Unit Price',
+      subtotal: 'Estimated Subtotal',
+      deliveryNotice: 'Final shipping and payment (InstaPay / Vodafone Cash / COD) will be confirmed directly on WhatsApp.',
+      customerInfoTitle: 'Delivery & Brand Details (Optional)',
+      namePlaceholder: 'Your Name or Brand / Cafe Name',
+      cityPlaceholder: 'City / Governorate (e.g. Cairo, Giza, Alex...)',
+      notesPlaceholder: 'Notes (e.g. logo debossing, special size or questions...)',
+      checkoutBtn: 'Complete Order on WhatsApp',
+      clearBtn: 'Clear Basket',
+      viewCart: 'View Basket',
+      currency: 'EGP'
     },
     impact: {
       eyebrow: 'Real Ecological Impact',
@@ -259,7 +282,30 @@ export const CONTENT = {
       filterPackaging: 'التغليف والحقائب',
       filterStationery: 'القرطاسية والهدايا',
       bundleCta: 'هل تحتاج باقة تغليف متكاملة لعلامتك؟ اطلب عرض سعر مخصص 🌿',
-      customInquiryBtn: 'هل تحتاج إلى مقاسات أو شعار مخصص؟ اسألنا على واتساب 🌿'
+      customInquiryBtn: 'هل تحتاج إلى مقاسات أو شعار مخصص؟ اسألنا على واتساب 🌿',
+      addToCartBtn: 'أضف إلى السلة',
+      sampleAvailable: 'طلب عينة مفردة (قطعة واحدة) أو كميات جملة'
+    },
+    cart: {
+      title: 'سلة طلباتك',
+      emptyTitle: 'سلتك فارغة حالياً',
+      emptySubtitle: 'أضف أكياس، علب هدايا، أو عينات مفردة للبدء في طلبك.',
+      browseBtn: 'تصفح المنتجات',
+      sampleNotice: '💡 هل تحتاج قطعة واحدة فقط؟ يمكنك طلب عينات مفردة لتجربة ومعاينة ملمس الألياف قبل طلب كمية الجملة.',
+      itemsCount: 'منتجات',
+      itemCountSingular: 'منتج',
+      qty: 'الكمية',
+      unitPrice: 'سعر القطعة',
+      subtotal: 'الإجمالي التقديري',
+      deliveryNotice: 'يتم تأكيد تفاصيل الشحن وطريقة الدفع (انستاباي / فودافون كاش / عند الاستلام) مباشرة عبر محادثة واتساب.',
+      customerInfoTitle: 'بيانات التوصيل والبراند (اختياري)',
+      namePlaceholder: 'اسمك أو اسم البراند / الكافيه',
+      cityPlaceholder: 'المدينة / المحافظة (مثال: القاهرة، الجيزة، الإسكندرية...)',
+      notesPlaceholder: 'ملاحظات (شعار مخصص، مقاس معين، أو أي استفسار...)',
+      checkoutBtn: 'تأكيد وإتمام الطلب عبر واتساب',
+      clearBtn: 'تفريغ السلة',
+      viewCart: 'عرض السلة',
+      currency: 'جنيه'
     },
     impact: {
       eyebrow: 'أثر بيئي حقيقي',

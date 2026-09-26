@@ -1,5 +1,6 @@
 import React from 'react';
 import { LanguageProvider } from './context/LanguageContext';
+import { CartProvider } from './context/CartContext';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { Story } from './components/Story';
@@ -11,6 +12,7 @@ import { FAQ } from './components/FAQ';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
+import { CartDrawer } from './components/CartDrawer';
 
 const AppContent = () => {
   return (
@@ -30,6 +32,7 @@ const AppContent = () => {
 
       <Footer />
       <FloatingWhatsApp />
+      <CartDrawer />
     </div>
   );
 };
@@ -37,7 +40,9 @@ const AppContent = () => {
 export default function App() {
   return (
     <LanguageProvider>
-      <AppContent />
+      <CartProvider>
+        <AppContent />
+      </CartProvider>
     </LanguageProvider>
   );
 }
