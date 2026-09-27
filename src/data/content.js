@@ -55,13 +55,27 @@ export const CONTENT = {
       ]
     },
     products: {
-      eyebrow: 'Our Collection',
-      title: 'Handcrafted Egyptian Agro-Paper Products',
-      description: 'Zero virgin wood. Made from 100% upcycled Egyptian agricultural waste for visionary brands.',
+      eyebrow: 'Artisanal & Sustainable Paper',
+      title: 'Upcycled Paper Goods & Packaging',
+      description: 'Zero virgin wood. Made from 100% upcycled Egyptian agricultural waste — thoughtfully curated for individuals and visionary brands.',
+      tabIndividual: 'Retail & Stationery',
+      tabIndividualSubtitle: 'Envelopes, Notebooks & Personal Gifts (From 1 Piece)',
+      tabEnterprise: 'Enterprise & Brands',
+      tabEnterpriseSubtitle: 'Custom Bags, Boxes, Sleeves & Hangtags for Companies',
+      tabAll: 'All Products',
+      
+      individualBadge: 'Single Items & Gift Sets • No Minimums',
+      individualTitle: 'Handcrafted Stationery & Paper Goods',
+      individualDesc: 'Artisanal banana fiber journals, deckle-edge letter sets, wildflower seed cards, and pocket sketchbooks. Hand-bound and crafted with care in Egypt.',
+
+      enterpriseBadge: 'Custom Logo Proofing • Wholesale Tiers • ESG Certificate',
+      enterpriseTitle: 'Bespoke Brand Packaging Solutions',
+      enterpriseDesc: 'Luxury shopping bags, rigid magnetic gift boxes, cafe cup sleeves, and apparel hangtags tailored to elevate your brand presence with zero waste.',
+
       minOrderLabel: 'Min. Order',
       dimensionsLabel: 'Dimensions',
       orderBtn: 'Order on WhatsApp',
-      filterAll: 'All Products',
+      filterAll: 'All Categories',
       filterPackaging: 'Packaging & Bags',
       filterStationery: 'Stationery & Gifts',
       bundleCta: 'Need a custom packaging bundle for your brand? Request a Multi-Product Quote 🌿',
@@ -272,13 +286,27 @@ export const CONTENT = {
       ]
     },
     products: {
-      eyebrow: 'مجموعتنا المختارة',
-      title: 'منتجات ورقية وتغليف مصنوعة يدوياً في مصر',
-      description: 'صفر قطع أشجار. منتجات مصنوعة ١٠٠٪ من نواتج الحقول المصرية ومصممة للعلامات التجارية الرائدة.',
+      eyebrow: 'منتجات ورقية وتغليف مستدام',
+      title: 'ورقيات وتغليف مصنوع يدوياً من المخلفات الزراعية في مصر',
+      description: 'صفر قطع أشجار. منتجات مصنوعة ١٠٠٪ من نواتج الحقول المصرية ومصممة بعناية للأفراد والعلامات التجارية الرائدة.',
+      tabIndividual: 'القرطاسية والأفراد',
+      tabIndividualSubtitle: 'أظرف، دفاتر، كروت بذور وهدايا (متاح بالقطعة الواحدة)',
+      tabEnterprise: 'الشركات والبراندات',
+      tabEnterpriseSubtitle: 'أكياس، علب هدايا، أكمام قهوة وكروت ملابس للشركات',
+      tabAll: 'جميع المنتجات',
+
+      individualBadge: 'متاح بالقطعة ومجموعات هدايا • بدون حد أدنى للكمية',
+      individualTitle: 'قرطاسية ومستلزمات ورقية مصنوعة يدوياً',
+      individualDesc: 'دفاتر مجلدة يدوياً بألياف الموز، أظرف بحواف ريفية مميزة، كروت بذور تنبت أزهاراً وسكتش بوك للجيب. مصنوعة بحرفية في سيناء والقاهرة.',
+
+      enterpriseBadge: 'معاينة مجانية للشعار • أسعار جملة • شهادة أثر بيئي',
+      enterpriseTitle: 'حلول تغليف متكاملة ومخصصة للعلامات التجارية',
+      enterpriseDesc: 'أكياس تسوق فاخرة من قش الأرز، علب هدايا مغناطيسية، أكمام أكواب القهوة، وكروت ملابس مجهزة بالحفر الغائر أو طباعة شعار علامتك.',
+
       minOrderLabel: 'أقل كمية:',
       dimensionsLabel: 'المقاس:',
       orderBtn: 'طلب عبر واتساب',
-      filterAll: 'جميع المنتجات',
+      filterAll: 'جميع الأقسام',
       filterPackaging: 'التغليف والحقائب',
       filterStationery: 'القرطاسية والهدايا',
       bundleCta: 'هل تحتاج باقة تغليف متكاملة لعلامتك؟ اطلب عرض سعر مخصص 🌿',
