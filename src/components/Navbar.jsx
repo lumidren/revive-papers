@@ -7,6 +7,7 @@ export const Navbar = () => {
   const { lang, toggleLanguage, t, isRTL } = useLanguage();
   const { totalCount, setIsCartOpen } = useCart();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const isArabic = lang === 'ar';
 
   const links = [
     { href: '#about', label: t.nav.about },
