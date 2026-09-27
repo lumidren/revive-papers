@@ -1,17 +1,12 @@
 @echo off
-setlocal enabledelayedexpansion
 title Revive Papers - Local Server
 cd /d "%~dp0"
 
-:: If inside outer wrapper directory, navigate to nested project if needed
-if not exist "package.json" (
-    if exist "revive-papers-main\package.json" (
-        cd /d "%~dp0revive-papers-main"
-    )
-)
+:: If inside wrapper folder, move into project directory
+if not exist "package.json" if exist "revive-papers-main\package.json" cd /d "%~dp0revive-papers-main"
 
 echo ========================================================
-echo       Revive Papers - Handcrafted Paper & Packaging
+echo       Revive Papers - Handcrafted Paper and Packaging
 echo ========================================================
 echo.
 
@@ -20,9 +15,7 @@ where node >nul 2>nul
 if %errorlevel% neq 0 (
     echo [ERROR] Node.js is not installed or not in system PATH!
     echo.
-    echo To view the website:
-    echo 1. Download and install Node.js from: https://nodejs.org/
-    echo 2. Once installed, double-click start.bat again.
+    echo Please install Node.js from https://nodejs.org/ to run the site.
     echo.
     pause
     exit /b
@@ -30,29 +23,18 @@ if %errorlevel% neq 0 (
 
 :: 2. Check dependencies
 if not exist "node_modules\" (
-    echo [1/2] Installing required packages (first-time only)...
+    echo [1/2] Installing required packages...
     call npm.cmd install
-    if %errorlevel% neq 0 (
-        echo [ERROR] Failed to install packages. Please check your internet connection.
-        pause
-        exit /b
-    )
     echo.
 )
 
 :: 3. Launch Vite Server
-echo [2/2] Launching Revive Papers...
+echo [2/2] Launching Revive Papers local server...
 echo The website will automatically open in your default browser once ready.
-echo (Press Ctrl + C in this window to stop the server)
+echo To stop the server, press Ctrl + C in this window.
 echo.
 
 :: Run Vite with auto-open
 call npm.cmd run dev -- --open
-
-if %errorlevel% neq 0 (
-    echo.
-    echo Trying production preview server...
-    call npm.cmd run preview -- --open
-)
 
 pause
