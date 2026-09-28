@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useCart } from '../context/CartContext';
 import { useLanguage } from '../context/LanguageContext';
-import { X, Trash2, Plus, Minus, ShoppingBag, MessageSquare, ArrowRight, ArrowLeft, Sparkles, CheckCircle2 } from 'lucide-react';
+import { X, Trash2, Plus, Minus, ShoppingBag, MessageSquare, ArrowRight, ArrowLeft, Sparkles, CheckCircle2, FileSpreadsheet } from 'lucide-react';
 
 export const CartDrawer = () => {
   const {
@@ -14,6 +14,7 @@ export const CartDrawer = () => {
     isCartOpen,
     setIsCartOpen,
     formatWhatsAppOrder,
+    setIsAdminOpen,
   } = useCart();
 
   const { t, lang, isRTL } = useLanguage();
@@ -103,13 +104,27 @@ export const CartDrawer = () => {
               </div>
             </div>
 
-            <button
-              onClick={() => setIsCartOpen(false)}
-              className="p-2 rounded-full text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
-              aria-label="Close cart"
-            >
-              <X className="w-5 h-5" />
-            </button>
+            <div className="flex items-center gap-1">
+              <button
+                onClick={() => {
+                  setIsCartOpen(false);
+                  setIsAdminOpen(true);
+                }}
+                className="p-2 rounded-xl text-primary hover:bg-primary/10 transition-colors"
+                title={isArabic ? 'لوحة تحكم وتصدير الطلبات (إكسل)' : 'Orders Spreadsheet & Analytics (Admin)'}
+                aria-label="Admin Orders Spreadsheet"
+              >
+                <FileSpreadsheet className="w-5 h-5" />
+              </button>
+
+              <button
+                onClick={() => setIsCartOpen(false)}
+                className="p-2 rounded-full text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+                aria-label="Close cart"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
           </div>
 
           {/* Drawer Content */}
