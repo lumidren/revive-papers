@@ -13,7 +13,6 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { CartDrawer } from './components/CartDrawer';
-import { AdminOrderModal } from './components/AdminOrderModal';
 
 const AppContent = () => {
   return (
@@ -34,7 +33,6 @@ const AppContent = () => {
       <Footer />
       <FloatingWhatsApp />
       <CartDrawer />
-      <AdminOrderModal />
     </div>
   );
 };
