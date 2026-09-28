@@ -1,11 +1,9 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { useCart } from '../context/CartContext';
-import { Leaf, MessageSquare, Instagram, FileSpreadsheet } from 'lucide-react';
+import { Leaf, MessageSquare, Instagram } from 'lucide-react';
 
 export const Footer = () => {
   const { t, lang } = useLanguage();
-  const { setIsAdminOpen } = useCart();
 
   return (
     <footer className="bg-primary text-primary-foreground border-t border-primary-900 py-12">
@@ -53,17 +51,7 @@ export const Footer = () => {
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-primary-foreground/60">
           <p>© {new Date().getFullYear()} {t.footer.rights}</p>
-          <div className="flex items-center gap-4">
-            <button
-              onClick={() => setIsAdminOpen(true)}
-              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-primary-900/80 hover:bg-primary-800 text-accent/80 hover:text-accent transition-colors font-mono text-[11px] border border-primary-700/60"
-              title="Admin Orders Spreadsheet & Analytics"
-            >
-              <FileSpreadsheet className="w-3.5 h-3.5" />
-              <span>{lang === 'ar' ? 'إدارة وتحليل الطلبات (إكسل)' : 'Orders & Sheet Export (Admin)'}</span>
-            </button>
-            <p className="text-accent/80 font-medium">{t.footer.tagline}</p>
-          </div>
+          <p className="text-accent/80 font-medium">{t.footer.tagline}</p>
         </div>
 
       </div>

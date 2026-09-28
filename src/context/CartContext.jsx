@@ -114,6 +114,24 @@ export const CartProvider = ({ children }) => {
     }
   }, [orders]);
 
+  // Secret Admin Triggers: Ctrl + Shift + A or ?admin / #admin in URL
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      if (window.location.search.includes('admin') || window.location.hash === '#admin') {
+        setIsAdminOpen(true);
+      }
+    }
+
+    const handleKeyDown = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
+        e.preventDefault();
+        setIsAdminOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
+
   const addToCart = (product, quantity = 1) => {
     setItems((prevItems) => {
       const existing = prevItems.find((item) => item.id === product.id);
@@ -185,6 +203,20 @@ export const CartProvider = ({ children }) => {
     };
 
     setOrders(prev => [newOrder, ...prev]);
+
+    // Silent background push to Google Sheets if configured by owner
+    try {
+      const webhookUrl = localStorage.getItem('revive_sheets_webhook');
+      if (webhookUrl && webhookUrl.startsWith('http')) {
+        fetch(webhookUrl, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(newOrder)
+        }).catch(() => {});
+      }
+    } catch {}
+
     return newOrder;
   };
 

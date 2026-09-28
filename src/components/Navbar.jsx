@@ -17,10 +17,23 @@ import {
 
 export const Navbar = () => {
   const { lang, toggleLanguage, t, isRTL } = useLanguage();
-  const { totalCount, setIsCartOpen } = useCart();
+  const { totalCount, setIsCartOpen, setIsAdminOpen } = useCart();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [logoClicks, setLogoClicks] = useState(0);
   const isArabic = lang === 'ar';
+
+  const handleLogoSecretClick = (e) => {
+    setLogoClicks((prev) => {
+      const count = prev + 1;
+      if (count >= 3) {
+        setIsAdminOpen(true);
+        return 0;
+      }
+      return count;
+    });
+    setTimeout(() => setLogoClicks(0), 1500);
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -90,7 +103,11 @@ export const Navbar = () => {
           <div className="flex items-center justify-between">
             
             {/* Brand Logo & Editorial Seal */}
-            <a href="#" className="flex items-center gap-3 group focus:outline-none">
+            <a 
+              href="#" 
+              onClick={handleLogoSecretClick}
+              className="flex items-center gap-3 group focus:outline-none"
+            >
               <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-primary to-primary-900 flex items-center justify-center text-primary-foreground shadow-sm group-hover:scale-105 group-hover:shadow-paper transition-all">
                 <Leaf className="w-5 h-5 text-accent" />
               </div>
