@@ -6,6 +6,7 @@ import { Hero } from './components/Hero';
 import { Story } from './components/Story';
 import { Products } from './components/Products';
 import { Impact } from './components/Impact';
+import { CarbonCalculator } from './components/CarbonCalculator';
 import { CustomBranding } from './components/CustomBranding';
 import { Portfolio } from './components/Portfolio';
 import { FAQ } from './components/FAQ';
@@ -24,6 +25,7 @@ const AppContent = () => {
         <Story />
         <Products />
         <Impact />
+        <CarbonCalculator />
         <CustomBranding />
         <Portfolio />
         <FAQ />

@@ -13,6 +13,7 @@ export const CONTENT = {
       about: 'About',
       products: 'Products',
       impact: 'Impact',
+      calculator: 'ESG Calculator',
       custom: 'Custom Branding',
       portfolio: 'Portfolio',
       faq: 'FAQ',
@@ -132,6 +133,42 @@ export const CONTENT = {
       ],
       whatsappCertificateText: 'Need an Official ESG Sustainability Certificate for your company? Ask us on WhatsApp'
     },
+    calculator: {
+      eyebrow: 'Interactive ESG Tool',
+      title: 'ESG Impact Calculator',
+      subtitle: 'See the environmental impact of choosing Revive for your next order',
+      inputLabel: 'Enter your order volume',
+      units: 'units',
+      presetsLabel: 'Quick Presets:',
+      metrics: {
+        waste: {
+          title: 'Waste saved from burning',
+          unit: 'kg',
+          desc: 'Nile Delta agricultural residues diverted from open burning'
+        },
+        water: {
+          title: 'Water conserved',
+          unit: 'L',
+          desc: 'Freshwater saved vs. conventional chemical wood pulping'
+        },
+        co2: {
+          title: 'CO₂ emissions prevented',
+          unit: 'kg',
+          desc: 'Greenhouse gas emissions avoided, combating the Black Cloud'
+        },
+        trees: {
+          title: 'Forest Trees Spared',
+          unit: 'trees',
+          desc: 'Living mature trees protected from industrial logging'
+        }
+      },
+      reportBanner: {
+        badge: 'Audited ESG Documentation',
+        title: 'Need verifiable carbon reduction for your annual ESG filings?',
+        description: 'Every corporate order can include an authenticated ESG certificate detailing verified waste diverted, water conserved, and net carbon mitigated in Egypt.',
+        cta: 'Request an Official ESG Report with this order (Additional Fee)'
+      }
+    },
     custom: {
       eyebrow: 'Bespoke Branding',
       title: 'Your Brand on Handcrafted Texture',
@@ -244,6 +281,7 @@ export const CONTENT = {
       about: 'عن ريفايف',
       products: 'منتجاتنا',
       impact: 'الأثر البيئي',
+      calculator: 'حاسبة الكربون',
       custom: 'التخصيص والشعارات',
       portfolio: 'أعمالنا',
       faq: 'الأسئلة الشائعة',
@@ -362,6 +400,42 @@ export const CONTENT = {
         }
       ],
       whatsappCertificateText: 'هل تحتاج إلى شهادة استدامة بيئية رسمية (ESG) لشركتك؟ اسألنا على واتساب'
+    },
+    calculator: {
+      eyebrow: 'أداة الأثر البيئي التفاعلية',
+      title: 'حاسبة الأثر البيئي وبصمة الكربون',
+      subtitle: 'تعرف بدقة على الأثر البيئي الإيجابي لاختيارك ورق ريفايف المستدام لطلبيتك القادمة',
+      inputLabel: 'حدد حجم وكمية الطلب',
+      units: 'قطعة / وحدة',
+      presetsLabel: 'كميات جاهزة:',
+      metrics: {
+        waste: {
+          title: 'مخلفات زراعية حُميت من الحرق',
+          unit: 'كجم',
+          desc: 'قش أرز وسيقان موز تم إنقاذها من الحرق المكشوف في حقول الدلتا'
+        },
+        water: {
+          title: 'مياه نقية تم توفيرها',
+          unit: 'لتر',
+          desc: 'مياه عذبة تم الحفاظ عليها مقارنة بالمعالجة الكيميائية للورق الخشبي'
+        },
+        co2: {
+          title: 'انبعاثات كربونية (CO₂) تم منعها',
+          unit: 'كجم',
+          desc: 'غازات دفيئة تم تفادي انبعاثها، مما يحد مباشرة من السحابة السوداء'
+        },
+        trees: {
+          title: 'أشجار غابات تم إنقاذها',
+          unit: 'شجرة',
+          desc: 'أشجار طبيعية حية تم حمايتها بفضل الورق النباتي الدائري'
+        }
+      },
+      reportBanner: {
+        badge: 'توثيق رسمي موثوق للشركات',
+        title: 'هل تحتاج لأرقام موثقة لإدراجها في تقارير الاستدامة المؤسسية (ESG)؟',
+        description: 'نوفر شهادة معتمدة توثق أطنان المخلفات المنقذة والمياه المحفوظة وانبعاثات الكربون المتفاداة باسم علامتك التجارية.',
+        cta: 'طلب تقرير أثر بيئي رسمي (ESG Report) مع هذا الطلب (رسوم إضافية)'
+      }
     },
     custom: {
       eyebrow: 'تخصيص الهوية',

@@ -35,6 +35,7 @@ export const Navbar = () => {
     { href: '#about', label: t.nav.about },
     { href: '#custom', label: t.nav.custom },
     { href: '#impact', label: t.nav.impact },
+    { href: '#calculator', label: t.nav.calculator },
     { href: '#portfolio', label: t.nav.portfolio },
     { href: '#faq', label: t.nav.faq },
     { href: '#contact', label: t.nav.contact },
