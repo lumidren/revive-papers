@@ -1,5 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { responsiveImg } from '../utils/images';
 import { Globe2, Users, Sparkles, CheckCircle2 } from 'lucide-react';
 
 export const Story = () => {
@@ -62,7 +63,9 @@ export const Story = () => {
           <div className="lg:col-span-5 space-y-3">
             <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-paper border border-border bg-muted">
               <img
-                src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=800&q=80"
+                {...responsiveImg('https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=800&q=80', '(min-width: 1280px) 520px, (min-width: 1024px) 40vw, 100vw', [400, 640, 1040])}
+                width={1040}
+                height={780}
                 alt="Handcrafted Paper in Egypt"
                 className="w-full h-full object-cover"
                 loading="lazy"

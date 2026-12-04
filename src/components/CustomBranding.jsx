@@ -1,5 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { responsiveImg } from '../utils/images';
 import { Sparkles, MessageSquare, CheckCircle2 } from 'lucide-react';
 
 export const CustomBranding = () => {
@@ -39,7 +40,9 @@ export const CustomBranding = () => {
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-muted">
                 <img
-                  src={finish.image}
+                  {...responsiveImg(finish.image, '(min-width: 1280px) 400px, (min-width: 768px) 33vw, 100vw')}
+                  width={640}
+                  height={400}
                   alt={finish.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"

@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { responsiveImg } from '../utils/images';
 import { useCart } from '../context/CartContext';
 import { PRODUCTS, createWhatsAppOrderLink, createBundleOrderLink } from '../data/products';
 import { 
@@ -15,7 +16,6 @@ import {
   Minus, 
   Check,
   BookOpen,
-  Mail,
   Building2,
   FileCheck2,
   Printer,
@@ -283,7 +283,9 @@ export const Products = () => {
                   onClick={() => setZoomProduct(product)}
                 >
                   <img
-                    src={product.image}
+                    {...responsiveImg(product.image, '(min-width: 1280px) 400px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw')}
+                    width={640}
+                    height={480}
                     alt={displayName}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                     loading="lazy"
@@ -531,7 +533,9 @@ export const Products = () => {
 
             <div className="aspect-[4/3] rounded-2xl overflow-hidden bg-muted border border-border">
               <img
-                src={zoomProduct.image}
+                {...responsiveImg(zoomProduct.image, '(min-width: 720px) 624px, 92vw', [640, 960, 1280])}
+                width={1280}
+                height={960}
                 alt={isArabic ? zoomProduct.nameAr : zoomProduct.name}
                 className="w-full h-full object-cover"
               />

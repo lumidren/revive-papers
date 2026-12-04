@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useCart } from '../context/CartContext';
 import { useLanguage } from '../context/LanguageContext';
+import { sized } from '../utils/images';
 import { X, Trash2, Plus, Minus, ShoppingBag, MessageSquare, ArrowRight, ArrowLeft, Sparkles, CheckCircle2 } from 'lucide-react';
 
 export const CartDrawer = () => {
@@ -161,8 +162,11 @@ export const CartDrawer = () => {
                         {/* Thumbnail */}
                         <div className="w-16 h-16 rounded-xl overflow-hidden bg-muted shrink-0 border border-border/80">
                           <img
-                            src={item.image}
+                            src={sized(item.image, 128)}
                             alt={itemName}
+                            width={64}
+                            height={64}
+                            decoding="async"
                             className="w-full h-full object-cover"
                           />
                         </div>

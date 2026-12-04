@@ -1,5 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { responsiveImg } from '../utils/images';
 import { ArrowUpRight } from 'lucide-react';
 
 export const Portfolio = () => {
@@ -32,7 +33,9 @@ export const Portfolio = () => {
               <div>
                 <div className="relative aspect-[16/10] overflow-hidden bg-muted">
                   <img
-                    src={proj.image}
+                    {...responsiveImg(proj.image, '(min-width: 1280px) 400px, (min-width: 768px) 33vw, 100vw')}
+                    width={640}
+                    height={400}
                     alt={proj.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
