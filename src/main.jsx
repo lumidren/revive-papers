@@ -9,7 +9,7 @@ const renderApp = () => {
 
   const app = (
     <React.StrictMode>
-      <App />
+      <App page={rootElement.dataset.page || 'home'} />
     </React.StrictMode>
   );
 

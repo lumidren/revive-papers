@@ -14,22 +14,29 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { CartDrawer } from './components/CartDrawer';
+import { ProductsPage } from './pages/ProductsPage';
 
-const AppContent = () => {
+const HomePage = () => (
+  <>
+    <Hero />
+    <Story />
+    <Products />
+    <Impact />
+    <CarbonCalculator />
+    <CustomBranding />
+    <Portfolio />
+    <FAQ />
+    <Contact />
+  </>
+);
+
+const AppContent = ({ page }) => {
   return (
     <div className="min-h-screen flex flex-col bg-paper-texture">
-      <Navbar />
-      
+      <Navbar page={page} />
+
       <main className="flex-1">
-        <Hero />
-        <Story />
-        <Products />
-        <Impact />
-        <CarbonCalculator />
-        <CustomBranding />
-        <Portfolio />
-        <FAQ />
-        <Contact />
+        {page === 'products' ? <ProductsPage /> : <HomePage />}
       </main>
 
       <Footer />
@@ -39,11 +46,12 @@ const AppContent = () => {
   );
 };
 
-export default function App() {
+// page: 'home' (index.html) or 'products' (products.html)
+export default function App({ page = 'home' }) {
   return (
     <LanguageProvider>
       <CartProvider>
-        <AppContent />
+        <AppContent page={page} />
       </CartProvider>
     </LanguageProvider>
   );

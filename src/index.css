@@ -150,3 +150,11 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #1b451e;
 }
+
+/* Swipeable rows (e.g. category chips on phones) without a visible scrollbar */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
