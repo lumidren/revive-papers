@@ -30,7 +30,7 @@ export const CONTENT = {
       stats: [
         { value: '100%', label: 'Bio-Circular' },
         { value: 'Zero', label: 'Chemical Bleach' },
-        { value: '40M+', label: 'Tons Waste Rescued' },
+        { value: '40M+', label: 'Tons Burned Yearly in Egypt' },
         { value: '5-7 Days', label: 'Delivery in Egypt' }
       ]
     },
@@ -112,8 +112,8 @@ export const CONTENT = {
       metrics: [
         {
           value: '40M+ Tons',
-          title: 'Residues Diverted',
-          desc: 'Prevented from open burning in Delta fields'
+          title: 'Burned Yearly in Egypt',
+          desc: 'Delta crop residue that Revive turns into paper instead of smoke'
         },
         {
           value: '70% Less',
@@ -298,7 +298,7 @@ export const CONTENT = {
       stats: [
         { value: '١٠٠٪', label: 'دائري وحيوي' },
         { value: 'صفر', label: 'مبيضات كلورية' },
-        { value: '+٤٠ مليون', label: 'طن مخلفات ننقذها' },
+        { value: '+٤٠ مليون', label: 'طن تُحرق سنوياً في مصر' },
         { value: '٥-٧ أيام', label: 'توصيل داخل مصر' }
       ]
     },
@@ -380,8 +380,8 @@ export const CONTENT = {
       metrics: [
         {
           value: '+٤٠ مليون طن',
-          title: 'مخلفات تم إنقاذها',
-          desc: 'حمايتها من الحرق المكشوف في حقول الدلتا'
+          title: 'تُحرق سنوياً في مصر',
+          desc: 'مخلفات حقول الدلتا التي تحولها ريفايف إلى ورق بدلاً من دخان'
         },
         {
           value: '٧٠٪ وفر',
