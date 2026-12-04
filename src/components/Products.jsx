@@ -295,9 +295,11 @@ export const Products = () => {
                       <Sparkles className="w-3 h-3 text-accent" />
                       {displayBadge}
                     </span>
-                    <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold bg-background/90 text-foreground shadow-sm">
-                      {product.gsm}
-                    </span>
+                    {product.gsm && (
+                      <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold bg-background/90 text-foreground shadow-sm">
+                        {product.gsm}
+                      </span>
+                    )}
                   </div>
 
                   {/* Target pill */}
@@ -332,10 +334,12 @@ export const Products = () => {
                       {displayName}
                     </h3>
 
-                    <div className="inline-flex items-center gap-1.5 text-[11px] font-mono text-muted-foreground bg-muted/80 px-2.5 py-1 rounded-lg border border-border/60">
-                      <Layers className="w-3 h-3 text-primary shrink-0" />
-                      <span>{displayDimensions}</span>
-                    </div>
+                    {displayDimensions && (
+                      <div className="inline-flex items-center gap-1.5 text-[11px] font-mono text-muted-foreground bg-muted/80 px-2.5 py-1 rounded-lg border border-border/60">
+                        <Layers className="w-3 h-3 text-primary shrink-0" />
+                        <span>{displayDimensions}</span>
+                      </div>
+                    )}
 
                     <p className="text-xs text-muted-foreground mt-1 line-clamp-3 leading-relaxed">
                       {displayDesc}
@@ -344,7 +348,7 @@ export const Products = () => {
                     {/* Feature tags if present */}
                     {product.features && (
                       <div className="flex flex-wrap gap-1 pt-1">
-                        {product.features.map((feat, idx) => (
+                        {((isArabic && product.featuresAr) || product.features).map((feat, idx) => (
                           <span key={idx} className="text-[10px] font-medium px-2 py-0.5 rounded-md bg-muted/60 text-foreground/80 border border-border/40">
                             {feat}
                           </span>
@@ -547,7 +551,7 @@ export const Products = () => {
                   {isArabic ? zoomProduct.nameAr : zoomProduct.name}
                 </h4>
                 <p className="text-xs text-muted-foreground font-mono">
-                  {isArabic ? zoomProduct.dimensionsAr : zoomProduct.dimensions} • {zoomProduct.gsm}
+                  {[isArabic ? zoomProduct.dimensionsAr : zoomProduct.dimensions, zoomProduct.gsm].filter(Boolean).join(' • ')}
                 </p>
                 <p className="text-[11px] text-primary font-semibold mt-1">
                   {isArabic ? zoomProduct.fiberAr : zoomProduct.fiber}

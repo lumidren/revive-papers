@@ -151,7 +151,7 @@ export const CartProvider = ({ children }) => {
     items.forEach((item, index) => {
       const name = isArabic ? item.nameAr : item.name;
       const subtotal = (item.price * item.quantity).toFixed(2);
-      text += `${index + 1}. ${name} (${item.gsm})\n`;
+      text += `${index + 1}. ${name}${item.gsm ? ` (${item.gsm})` : ''}\n`;
       text += `   ${isArabic ? 'الكمية' : 'Qty'}: ${item.quantity.toLocaleString()} × EGP ${item.price.toFixed(2)} = EGP ${subtotal}\n`;
     });
 

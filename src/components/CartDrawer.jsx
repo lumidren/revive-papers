@@ -177,7 +177,7 @@ export const CartDrawer = () => {
                             {itemName}
                           </h4>
                           <p className="text-[11px] text-muted-foreground font-mono">
-                            {itemDimensions} • {item.gsm}
+                            {[itemDimensions, item.gsm].filter(Boolean).join(' • ')}
                           </p>
                           <div className="text-xs font-bold text-primary font-mono">
                             {item.currency} {item.price.toFixed(2)}{' '}
