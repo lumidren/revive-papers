@@ -36,6 +36,20 @@
   }
 }
 
+/* Respect visitors who ask their OS for less motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 /* Tactile Paper Textures */
 .bg-paper-texture {
   background-color: #fbf9f5;
