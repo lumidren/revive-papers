@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { useCart } from '../context/CartContext';
 import { 
@@ -26,7 +26,7 @@ export const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('');
-  const [scrollProgress, setScrollProgress] = useState(0);
+  const progressRef = useRef(null);
   const isArabic = lang === 'ar';
 
   const links = useMemo(() => [
@@ -40,40 +40,51 @@ export const Navbar = () => {
     { href: '#contact', label: t.nav.contact, icon: Phone },
   ], [t, isArabic]);
 
-  // Track scroll state, active section (ScrollSpy), and progress percentage
+  // Track scroll state, active section (ScrollSpy), and progress.
+  // Work runs at most once per frame. The progress bar is moved directly on the
+  // DOM, so React only re-renders when isScrolled or the active section changes.
   useEffect(() => {
-    const handleScroll = () => {
+    const sectionIds = ['products', 'about', 'custom', 'impact', 'calculator', 'portfolio', 'faq', 'contact'];
+    let frame = 0;
+
+    const update = () => {
+      frame = 0;
       const scrollY = window.scrollY;
       setIsScrolled(scrollY > 20);
 
-      // Calculate scroll progress percentage
       const totalDocHeight = document.documentElement.scrollHeight - window.innerHeight;
-      if (totalDocHeight > 0) {
-        const progress = Math.min(100, Math.max(0, (scrollY / totalDocHeight) * 100));
-        setScrollProgress(progress);
+      if (progressRef.current) {
+        const progress = totalDocHeight > 0 ? Math.min(1, Math.max(0, scrollY / totalDocHeight)) : 0;
+        progressRef.current.style.transform = `scaleX(${progress})`;
       }
 
-      // Determine active section using element offsets
-      const sectionIds = ['products', 'about', 'custom', 'impact', 'calculator', 'portfolio', 'faq', 'contact'];
       const scrollPosition = scrollY + 160;
-
-      for (let i = sectionIds.length - 1; i >= 0; i--) {
-        const element = document.getElementById(sectionIds[i]);
-        if (element && element.offsetTop <= scrollPosition) {
-          setActiveSection(`#${sectionIds[i]}`);
-          return;
+      // Pick the lowest section whose top has passed, whatever order the ids are listed in.
+      let active = '';
+      let bestTop = -1;
+      for (const id of sectionIds) {
+        const element = document.getElementById(id);
+        if (element && element.offsetTop <= scrollPosition && element.offsetTop > bestTop) {
+          bestTop = element.offsetTop;
+          active = `#${id}`;
         }
       }
+      if (active || scrollY < 100) setActiveSection(active);
+    };
 
-      if (scrollY < 100) {
-        setActiveSection('');
-      }
+    const handleScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update);
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll(); // Initial run
+    window.addEventListener('resize', handleScroll, { passive: true });
+    update(); // Initial run
 
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      if (frame) cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('resize', handleScroll);
+    };
   }, []);
 
   // Prevent background body scroll when mobile menu is open
@@ -314,9 +325,10 @@ export const Navbar = () => {
 
         {/* 3. Subtle Luxury Scroll Progress Bar */}
         <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-border/30 overflow-hidden pointer-events-none">
-          <div 
-            className="h-full bg-gradient-to-r from-primary-700 via-primary-500 to-accent-400 transition-all duration-100 ease-out"
-            style={{ width: `${scrollProgress}%` }}
+          <div
+            ref={progressRef}
+            className="h-full w-full origin-left bg-gradient-to-r from-primary-700 via-primary-500 to-accent-400 will-change-transform"
+            style={{ transform: 'scaleX(0)' }}
           />
         </div>
       </header>
