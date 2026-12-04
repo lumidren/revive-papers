@@ -2,8 +2,8 @@
 // instead of always downloading the 800px original.
 const isUnsplash = (url) => typeof url === 'string' && url.startsWith('https://images.unsplash.com/');
 
-// Our own photos live in public/products as name-480.webp and name-960.webp.
-// Data files refer to them as 'products/name-{w}.webp'.
+// Our own photos live in public/images/products as name-480.webp and name-960.webp.
+// Data files refer to them as 'images/products/name-{w}.webp'.
 const LOCAL_WIDTHS = [480, 960];
 const isLocalSet = (url) => typeof url === 'string' && url.includes('{w}');
 const pickLocal = (url, width) =>
