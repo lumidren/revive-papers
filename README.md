@@ -171,13 +171,16 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 ### Building for Production
 
 ```bash
-# Compile and package into dist/index.html
+# Hosted build: dist/index.html + cacheable dist/assets/*.js and *.css
 npm run build
+
+# Offline build: one self-contained dist/index.html
+npm run build:single
 ```
 
-The resulting `dist/index.html` is a **fully self-contained, standalone file** that can be:
-- Deployed directly to any static web server (GitHub Pages, Netlify, Vercel, S3).
-- Sent as an email attachment or opened double-clicked directly from a USB drive with zero web server dependencies!
+`npm run build` is what GitHub Pages deploys. The JS and CSS ship as separate, hashed files, so returning visitors get them from cache.
+
+`npm run build:single` inlines everything into a **standalone `dist/index.html`** that can be sent as an email attachment or double-clicked from a USB drive with zero web server dependencies.
 
 ---
 
