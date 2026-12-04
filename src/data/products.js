@@ -3,6 +3,27 @@ export const PRODUCTS = [
   // 1. RETAIL / INDIVIDUAL CLIENTS (STATIONERY, NOTEBOOKS, ENVELOPES)
   // ==========================================
   {
+    id: 'calligraphy-fa-innaka',
+    target: 'individual',
+    name: 'Framed Calligraphy — فإنك بأعيننا',
+    nameAr: 'لوحة خط عربي «فإنك بأعيننا»',
+    category: 'art',
+    categoryName: 'Calligraphy Art',
+    categoryNameAr: 'لوحات خط عربي',
+    price: 600.00,
+    currency: 'EGP',
+    minOrder: 1,
+    fiber: 'Rice Straw Paper',
+    fiberAr: 'ورق قش الأرز',
+    image: 'products/calligraphy-fa-innaka-{w}.webp',
+    description: 'Hand-written Arabic calligraphy by an Egyptian woman calligrapher, on our handmade rice straw paper, in a wooden frame.',
+    descriptionAr: 'خط عربي مكتوب باليد بريشة خطاطة مصرية على ورق قش الأرز المصنوع يدوياً، في إطار خشبي.',
+    badge: 'Hand-Lettered',
+    badgeAr: 'مكتوبة باليد',
+    features: ['Handwritten', 'Wooden Frame'],
+    featuresAr: ['مكتوبة باليد', 'إطار خشبي']
+  },
+  {
     id: 'banana-fiber-journal',
     target: 'individual',
     name: 'Hand-Bound Banana Fiber Journal',
@@ -292,14 +313,14 @@ export const createWhatsAppOrderLink = (product, lang = 'en') => {
     const text = isArabic
       ? `أهلاً ريفايف! 🌿 أود طلب المنتج التالي للاستخدام الشخصي / هدية:\n\n` +
         `• المنتج: ${product.nameAr}\n` +
-        `• المقاس: ${product.dimensionsAr}\n` +
-        `• الخامة: ${product.fiberAr} (${product.gsm})\n` +
+        (product.dimensionsAr ? `• المقاس: ${product.dimensionsAr}\n` : '') +
+        `• الخامة: ${product.fiberAr}${product.gsm ? ` (${product.gsm})` : ''}\n` +
         `• السعر: ${product.price} جنيه\n\n` +
         `برجاء تأكيد تكلفة التوصيل وطرق السداد المتاحة (انستاباي / فودافون كاش).`
-      : `Hi Revive! 🌿 I would like to order this handcrafted stationery item:\n\n` +
+      : `Hi Revive! 🌿 I would like to order this handcrafted item:\n\n` +
         `• Product: ${product.name}\n` +
-        `• Dimensions: ${product.dimensions}\n` +
-        `• Material: ${product.fiber} (${product.gsm})\n` +
+        (product.dimensions ? `• Dimensions: ${product.dimensions}\n` : '') +
+        `• Material: ${product.fiber}${product.gsm ? ` (${product.gsm})` : ''}\n` +
         `• Price: EGP ${product.price.toFixed(2)}\n\n` +
         `Please confirm delivery to my address and available payment methods (InstaPay / Cash).`;
 
