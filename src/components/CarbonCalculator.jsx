@@ -10,9 +10,7 @@ import {
   FileCheck2, 
   Plus, 
   Minus,
-  CheckCircle2,
-  ExternalLink,
-  Info
+  CheckCircle2
 } from 'lucide-react';
 
 export const CarbonCalculator = () => {
