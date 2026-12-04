@@ -1,7 +1,8 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { useCart } from '../context/CartContext';
-import { 
+import { PRODUCTS_PAGE_HREF, HOME_HREF } from '../utils/links';
+import {
   Leaf, 
   Globe, 
   MessageSquare, 
@@ -20,7 +21,7 @@ import {
   FolderOpen
 } from 'lucide-react';
 
-export const Navbar = () => {
+export const Navbar = ({ page = 'home' }) => {
   const { lang, toggleLanguage, t, isRTL } = useLanguage();
   const { totalCount, setIsCartOpen } = useCart();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -29,16 +30,19 @@ export const Navbar = () => {
   const progressRef = useRef(null);
   const isArabic = lang === 'ar';
 
+  // "Products" opens the products page; the rest are home-page sections, which
+  // need the home page's address when we're on the products page.
+  const sectionHref = (id) => (page === 'home' ? `#${id}` : `${HOME_HREF}#${id}`);
   const links = useMemo(() => [
-    { href: '#products', label: t.nav.products, icon: Package },
-    { href: '#about', label: t.nav.about, icon: Leaf },
-    { href: '#custom', label: t.nav.custom, icon: Sparkles },
-    { href: '#impact', label: t.nav.impact, icon: Layers },
-    { href: '#calculator', label: t.nav.calculator, icon: Calculator, badge: isArabic ? 'جديد' : 'New' },
-    { href: '#portfolio', label: t.nav.portfolio, icon: FolderOpen },
-    { href: '#faq', label: t.nav.faq, icon: HelpCircle },
-    { href: '#contact', label: t.nav.contact, icon: Phone },
-  ], [t, isArabic]);
+    { id: 'products', href: PRODUCTS_PAGE_HREF, label: t.nav.products, icon: Package },
+    { id: 'about', href: sectionHref('about'), label: t.nav.about, icon: Leaf },
+    { id: 'custom', href: sectionHref('custom'), label: t.nav.custom, icon: Sparkles },
+    { id: 'impact', href: sectionHref('impact'), label: t.nav.impact, icon: Layers },
+    { id: 'calculator', href: sectionHref('calculator'), label: t.nav.calculator, icon: Calculator, badge: isArabic ? 'جديد' : 'New' },
+    { id: 'portfolio', href: sectionHref('portfolio'), label: t.nav.portfolio, icon: FolderOpen },
+    { id: 'faq', href: sectionHref('faq'), label: t.nav.faq, icon: HelpCircle },
+    { id: 'contact', href: sectionHref('contact'), label: t.nav.contact, icon: Phone },
+  ], [t, isArabic, page]);
 
   // Track scroll state, active section (ScrollSpy), and progress.
   // Work runs at most once per frame. The progress bar is moved directly on the
@@ -110,10 +114,12 @@ export const Navbar = () => {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [mobileMenuOpen]);
 
-  // Smooth scroll handler with header offset
+  // Smooth scroll handler with header offset. Links to another page
+  // (products.html, ./#about) are left to the browser.
   const handleNavClick = (e, href) => {
-    e.preventDefault();
     setMobileMenuOpen(false);
+    if (href && !href.startsWith('#')) return;
+    e.preventDefault();
 
     if (href === '#' || !href) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -187,8 +193,8 @@ export const Navbar = () => {
             
             {/* Brand Logo & Editorial Seal */}
             <a 
-              href="#" 
-              onClick={(e) => handleNavClick(e, '#')}
+              href={page === 'home' ? '#' : HOME_HREF}
+              onClick={(e) => handleNavClick(e, page === 'home' ? '#' : HOME_HREF)}
               className="flex items-center gap-2.5 sm:gap-3 group focus:outline-none shrink-0"
               aria-label="Revive Papers Home"
             >
@@ -216,7 +222,7 @@ export const Navbar = () => {
               className="hidden lg:flex items-center gap-0.5 xl:gap-1 bg-muted/50 p-1.5 rounded-full border border-border/60 backdrop-blur-md shadow-inner"
             >
               {links.map((link) => {
-                const isActive = activeSection === link.href;
+                const isActive = activeSection === `#${link.id}` || (page === 'products' && link.id === 'products');
                 return (
                   <a
                     key={link.href}
@@ -382,7 +388,7 @@ export const Navbar = () => {
             <nav className="space-y-1" aria-label="Mobile Menu Links">
               {links.map((link) => {
                 const IconComponent = link.icon;
-                const isActive = activeSection === link.href;
+                const isActive = activeSection === `#${link.id}` || (page === 'products' && link.id === 'products');
                 return (
                   <a
                     key={link.href}
