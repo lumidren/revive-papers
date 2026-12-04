@@ -196,7 +196,9 @@ export const Products = () => {
             >
               {activeSection === 'all' 
                 ? (isArabic ? 'العودة للتقسيم (أفراد / شركات)' : 'Return to Segmented View')
-                : (isArabic ? 'أو استعرض جميع المنتجات معاً (١٢ منتج)' : 'Or browse all 12 products together')}
+                : (isArabic
+                  ? `أو استعرض جميع المنتجات معاً (${PRODUCTS.length.toLocaleString('ar-EG')} منتج)`
+                  : `Or browse all ${PRODUCTS.length} products together`)}
             </button>
           </div>
         </div>
