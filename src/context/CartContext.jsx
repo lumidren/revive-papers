@@ -1,21 +1,30 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext, useState, useEffect, useRef } from 'react';
 import { CONFIG } from '../config';
 
 const CartContext = createContext();
 
 export const CartProvider = ({ children }) => {
-  const [items, setItems] = useState(() => {
-    try {
-      const saved = localStorage.getItem('revive_cart');
-      return saved ? JSON.parse(saved) : [];
-    } catch {
-      return [];
-    }
-  });
+  // Start empty to match the prerendered HTML, then restore the saved basket.
+  const [items, setItems] = useState([]);
+  const restored = useRef(false);
 
   const [isCartOpen, setIsCartOpen] = useState(false);
 
   useEffect(() => {
+    try {
+      const saved = localStorage.getItem('revive_cart');
+      if (saved) setItems(JSON.parse(saved));
+    } catch {
+      // storage blocked or corrupt: start with an empty basket
+    }
+  }, []);
+
+  useEffect(() => {
+    // Skip the first run so the empty starting basket never overwrites the saved one.
+    if (!restored.current) {
+      restored.current = true;
+      return;
+    }
     try {
       localStorage.setItem('revive_cart', JSON.stringify(items));
     } catch (e) {
