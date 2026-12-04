@@ -5,12 +5,19 @@ import './index.css';
 
 const renderApp = () => {
   const rootElement = document.getElementById('root');
-  if (rootElement) {
-    ReactDOM.createRoot(rootElement).render(
-      <React.StrictMode>
-        <App />
-      </React.StrictMode>
-    );
+  if (!rootElement) return;
+
+  const app = (
+    <React.StrictMode>
+      <App />
+    </React.StrictMode>
+  );
+
+  // The hosted build ships prerendered markup: attach to it instead of redrawing.
+  if (rootElement.hasChildNodes()) {
+    ReactDOM.hydrateRoot(rootElement, app);
+  } else {
+    ReactDOM.createRoot(rootElement).render(app);
   }
 };
 
