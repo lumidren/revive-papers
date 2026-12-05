@@ -166,6 +166,30 @@ export const PRODUCTS = [
   // 2. ENTERPRISE & BRAND PACKAGING (COMMERCIAL B2B BATCHES)
   // ==========================================
   {
+    id: 'hotel-custom-bundle',
+    target: 'enterprise',
+    name: 'Custom Hotel Paper Bundle',
+    nameAr: 'باقة ورق مخصصة للفنادق',
+    category: 'hospitality',
+    categoryName: 'Hotels & Hospitality',
+    categoryNameAr: 'فنادق وضيافة',
+    price: null,
+    currency: 'EGP',
+    fiber: "Made from the hotel's own waste",
+    fiberAr: 'من مخلفات الفندق نفسه',
+    image: 'images/products/hotel-bundle-{w}.webp',
+    gallery: [
+      'images/products/hotel-bundle-2-{w}.webp',
+      'images/products/hotel-bundle-3-{w}.webp'
+    ],
+    description: "We turn a hotel's own waste into the paper it already uses: welcome cards, door hangers, tags, menus, notebooks and envelopes, all in its branding.",
+    descriptionAr: 'نحوّل مخلفات الفندق إلى الورق الذي يستخدمه بالفعل: كروت ترحيب، علّاقات أبواب، تاجات، منيوهات، نوت بوك وأظرف، كلها بهوية الفندق.',
+    badge: 'Made to Order',
+    badgeAr: 'حسب الطلب',
+    features: ['Your Waste, Your Paper', 'Full Branding'],
+    featuresAr: ['من مخلفاتك', 'بهويتك كاملة']
+  },
+  {
     id: 'wildflower-seed-business-cards',
     target: 'enterprise',
     name: 'Seed Business Cards',
