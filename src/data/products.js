@@ -339,13 +339,13 @@ export const createWhatsAppOrderLink = (product, lang = 'en') => {
   
   if (product.target === 'individual') {
     const text = isArabic
-      ? `أهلاً ريفايف! 🌿 أود طلب المنتج التالي للاستخدام الشخصي / هدية:\n\n` +
+      ? `أهلاً ريفايف، أود طلب المنتج التالي للاستخدام الشخصي / هدية:\n\n` +
         `• المنتج: ${product.nameAr}\n` +
         (product.dimensionsAr ? `• المقاس: ${product.dimensionsAr}\n` : '') +
         `• الخامة: ${product.fiberAr}${product.gsm ? ` (${product.gsm})` : ''}\n` +
         `• السعر: ${product.price} جنيه\n\n` +
         `برجاء تأكيد تكلفة التوصيل وطرق السداد المتاحة (انستاباي / فودافون كاش).`
-      : `Hi Revive! 🌿 I would like to order this handcrafted item:\n\n` +
+      : `Hi Revive, I would like to order this item:\n\n` +
         `• Product: ${product.name}\n` +
         (product.dimensions ? `• Dimensions: ${product.dimensions}\n` : '') +
         `• Material: ${product.fiber}${product.gsm ? ` (${product.gsm})` : ''}\n` +
@@ -357,7 +357,7 @@ export const createWhatsAppOrderLink = (product, lang = 'en') => {
 
   // Enterprise product
   const text = isArabic
-    ? `أهلاً ريفايف! 🏢 أود الاستفسار وطلب عرض سعر مخصص لعلامتي التجارية للمنتج التالي:\n\n` +
+    ? `أهلاً ريفايف، أود الاستفسار وطلب عرض سعر مخصص لعلامتي التجارية للمنتج التالي:\n\n` +
       `• المنتج: ${product.nameAr}\n` +
       (product.dimensionsAr ? `• المقاس المطلوب: ${product.dimensionsAr}\n` : '') +
       `• الخامة: ${product.fiberAr}${product.gsm ? ` (${product.gsm})` : ''}\n` +
@@ -365,7 +365,7 @@ export const createWhatsAppOrderLink = (product, lang = 'en') => {
       (product.price != null ? `• السعر التقديري للقطعة: ${product.price} جنيه\n` : '') +
       `\n` +
       `أود مناقشة نموذج الشعار وطرق الطباعة / الحفر الغائر وخصومات الكميات الكبيرة.`
-    : `Hi Revive! 🏢 I would like to request an Enterprise packaging quote for my brand:\n\n` +
+    : `Hi Revive, I would like a quote for my brand:\n\n` +
       `• Product: ${product.name}\n` +
       (product.dimensions ? `• Dimensions: ${product.dimensions}\n` : '') +
       `• Material: ${product.fiber}${product.gsm ? ` (${product.gsm})` : ''}\n` +
@@ -382,8 +382,8 @@ export const createBundleOrderLink = (lang = 'en') => {
   const isArabic = lang === 'ar';
 
   const text = isArabic
-    ? `أهلاً ريفايف! 🌿 أود طلب باقة تغليف متكاملة / عرض سعر مخصص لعلامتي التجارية (عدة منتجات معاً مثل أكياس + كروت + علب).\n\nبرجاء التواصل لمناقشة الكميات ونموذج الشعار.`
-    : `Hi Revive! 🌿 I would like to request a custom multi-product packaging bundle quote for my brand (e.g. bags + cards + boxes).\n\nPlease let me know the available package pricing.`;
+    ? `أهلاً ريفايف، أود طلب باقة تغليف متكاملة / عرض سعر مخصص لعلامتي التجارية (عدة منتجات معاً مثل أكياس + كروت + علب).\n\nبرجاء التواصل لمناقشة الكميات ونموذج الشعار.`
+    : `Hi Revive, I would like to request a custom multi-product packaging bundle quote for my brand (e.g. bags + cards + boxes).\n\nPlease let me know the available package pricing.`;
 
   return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
 };

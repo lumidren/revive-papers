@@ -128,8 +128,8 @@ export const CartProvider = ({ children }) => {
 
     // 3. Format WhatsApp Text with Trackable Order ID
     let text = isArabic
-      ? `🌿 *طلب جديد من موقع ريفايف للأوراق والتغليف*\n`
-      : `🌿 *New Order from Revive Papers Website*\n`;
+      ? `*طلب جديد من موقع ريفايف*\n`
+      : `*New order from the Revive website*\n`;
 
     text += `*Order Ref / رقم الطلب:* #${orderId}\n\n`;
 
