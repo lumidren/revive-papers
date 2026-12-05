@@ -60,11 +60,7 @@ export const CONTENT = {
       tabIndividual: 'Retail',
       tabIndividualSubtitle: 'Notebooks, envelopes, cards and gifts. From 1 piece.',
       tabEnterprise: 'For Brands',
-      tabEnterpriseSubtitle: 'Bags, boxes, cup sleeves, hang tags and cards with your logo.',
-      individualTitle: 'Stationery and gifts',
-      individualDesc: 'Hand-bound notebooks, letter sets, seed cards and sketchbooks. No minimum order.',
-      enterpriseTitle: 'Packaging for brands',
-      enterpriseDesc: 'Shopping bags, gift boxes, cup sleeves and hang tags, debossed or printed with your logo.'
+      tabEnterpriseSubtitle: 'Bags, boxes, cup sleeves, hang tags and cards with your logo.'
     },
     cart: {
       title: 'Your Basket',
@@ -301,11 +297,7 @@ export const CONTENT = {
       tabIndividual: 'للأفراد',
       tabIndividualSubtitle: 'دفاتر وأظرف وكروت وهدايا. من قطعة واحدة.',
       tabEnterprise: 'للشركات',
-      tabEnterpriseSubtitle: 'أكياس وعلب وأكمام أكواب وكروت ملابس بشعارك.',
-      individualTitle: 'قرطاسية وهدايا',
-      individualDesc: 'دفاتر مجلدة يدوياً وأظرف وكروت بذور وسكتش بوك. بدون حد أدنى للطلب.',
-      enterpriseTitle: 'تغليف للشركات',
-      enterpriseDesc: 'أكياس تسوق وعلب هدايا وأكمام أكواب وكروت ملابس، بالحفر الغائر أو الطباعة بشعارك.'
+      tabEnterpriseSubtitle: 'أكياس وعلب وأكمام أكواب وكروت ملابس بشعارك.'
     },
     cart: {
       title: 'سلة الطلبات',
