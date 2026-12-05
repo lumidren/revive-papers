@@ -3,7 +3,6 @@ export const CONTENT = {
     brand: {
       name: 'Revive',
       tagline: 'From the Earth to the Earth',
-      subtag: 'Sustainable Handcrafted Paper & Packaging — Egypt',
       phone: '+20 120 238 6180',
       whatsappUrl: 'https://wa.me/201202386180',
       instagramUrl: 'https://www.instagram.com/revive_papers/',
@@ -13,265 +12,238 @@ export const CONTENT = {
       about: 'About',
       products: 'Products',
       impact: 'Impact',
-      calculator: 'ESG Calculator',
+      calculator: 'Impact Calculator',
       custom: 'Custom Branding',
-      portfolio: 'Portfolio',
+      portfolio: 'Our Work',
       faq: 'FAQ',
       contact: 'Contact',
-      whatsappCta: 'Order via WhatsApp'
+      whatsappCta: 'Order on WhatsApp'
     },
     hero: {
-      badge: '100% Egyptian Agricultural Waste Paper',
       titleLine1: 'From the Earth',
       titleLine2: 'to the Earth.',
-      description: "We upcycle Egypt's agricultural waste into premium, handcrafted paper and bespoke packaging — transforming crop residues into sustainable luxury that leaves zero trace.",
+      description: "Handmade paper and packaging from Egypt's agricultural waste. Rice straw, banana stems and sugarcane, not trees.",
       ctaPrimary: 'View Products',
       ctaSecondary: 'Chat on WhatsApp',
       stats: [
-        { value: '100%', label: 'Bio-Circular' },
-        { value: 'Zero', label: 'Chemical Bleach' },
-        { value: '40M+', label: 'Tons Burned Yearly in Egypt' },
-        { value: '5-7 Days', label: 'Delivery in Egypt' }
+        { value: '0', label: 'Trees cut' },
+        { value: '40M+ tons', label: 'Crop waste burned in Egypt yearly' },
+        { value: '1 piece', label: 'Minimum for retail orders' },
+        { value: '2–7 days', label: 'Delivery across Egypt' }
       ]
     },
     story: {
-      eyebrow: 'Our Purpose',
-      title: 'Turning Agricultural Residues into Sustainable Luxury',
-      lead: "Egypt burns over 40 million tons of agricultural residues yearly, creating the seasonal 'Black Cloud'. Revive transforms this crisis into circular craft.",
-      p1: 'Instead of burning, we collect Nile Delta rice straw, Sinai banana tree trunks, and sugarcane bagasse. Through traditional, chlorine-free mechanical pulping, we craft tactile, heavy-duty paper.',
-      p2: 'In partnership with the Green Sharm initiative in South Sinai, our papermaking empowers Bedouin craftswomen and local presses with fair-wage artisan employment.',
+      eyebrow: 'About',
+      title: 'Paper made from what farms burn',
+      lead: "Egypt burns over 40 million tons of crop waste every year, which feeds the seasonal 'black cloud'. We turn some of it into paper instead.",
+      p1: 'We collect rice straw from the Nile Delta, banana stems from Sinai and sugarcane bagasse, and pulp them mechanically without chlorine. The result is a thick paper with a visible fibre.',
+      p2: 'With the Green Sharm initiative in South Sinai, the paper is made by Bedouin women and local workshops, paid fair wages.',
       pillars: [
         {
-          title: 'Planet (Zero Burning)',
-          desc: 'Rescuing crop residues from open field fires, preserving clean air across Egyptian cities.'
+          title: 'Less burning',
+          desc: 'Crop waste goes into paper, not into field fires.'
         },
         {
-          title: 'People (Social Empowerment)',
-          desc: 'Training female breadwinners and Bedouin artisans in ancient water-vat papermaking.'
+          title: 'Fair work',
+          desc: 'Paid training and jobs for women who support their families.'
         },
         {
-          title: 'Craft (Premium Customization)',
-          desc: 'Natural golden fiber textures, deckle edges, and bespoke letterpress debossing.'
+          title: 'Craft',
+          desc: 'Deckle edges, natural fibre texture and debossed logos.'
         }
       ]
     },
     products: {
-      eyebrow: 'Artisanal & Sustainable Paper',
-      title: 'Upcycled Paper Goods & Packaging',
-      description: 'Zero virgin wood. Made from 100% upcycled Egyptian agricultural waste — thoughtfully curated for individuals and visionary brands.',
-      tabIndividual: 'Retail & Stationery',
-      tabIndividualSubtitle: 'Envelopes, Notebooks & Personal Gifts (From 1 Piece)',
-      tabEnterprise: 'Enterprise & Brands',
-      tabEnterpriseSubtitle: 'Custom Bags, Boxes, Sleeves & Hangtags for Companies',
-      tabAll: 'All Products',
-      
-      individualBadge: 'Single Items & Gift Sets • No Minimums',
-      individualTitle: 'Handcrafted Stationery & Paper Goods',
-      individualDesc: 'Artisanal banana fiber journals, deckle-edge letter sets, wildflower seed cards, and pocket sketchbooks. Hand-bound and crafted with care in Egypt.',
-
-      enterpriseBadge: 'Custom Logo Proofing • Wholesale Tiers • ESG Certificate',
-      enterpriseTitle: 'Bespoke Brand Packaging Solutions',
-      enterpriseDesc: 'Luxury shopping bags, rigid magnetic gift boxes, cafe cup sleeves, and apparel hangtags tailored to elevate your brand presence with zero waste.',
-
-      minOrderLabel: 'Min. Order',
-      dimensionsLabel: 'Dimensions',
-      orderBtn: 'Order on WhatsApp',
-      filterAll: 'All Categories',
-      filterPackaging: 'Packaging & Bags',
-      filterStationery: 'Stationery & Gifts',
-      bundleCta: 'Need a custom packaging bundle for your brand? Request a Multi-Product Quote 🌿',
-      customInquiryBtn: 'Need custom sizes or branding? Ask on WhatsApp 🌿',
-      addToCartBtn: 'Add to Cart',
-      sampleAvailable: 'Sample (1 pc) or batch orders'
+      eyebrow: 'Products',
+      title: 'Paper goods and packaging',
+      description: 'Everything is made from Egyptian agricultural waste. Buy a single piece, or order in bulk with your logo.',
+      tabIndividual: 'Retail',
+      tabIndividualSubtitle: 'Notebooks, envelopes, cards and gifts. From 1 piece.',
+      tabEnterprise: 'For Brands',
+      tabEnterpriseSubtitle: 'Bags, boxes, cup sleeves, hang tags and cards with your logo.',
+      individualTitle: 'Stationery and gifts',
+      individualDesc: 'Hand-bound notebooks, letter sets, seed cards and sketchbooks. No minimum order.',
+      enterpriseTitle: 'Packaging for brands',
+      enterpriseDesc: 'Shopping bags, gift boxes, cup sleeves and hang tags, debossed or printed with your logo.'
     },
     cart: {
-      title: 'Your Order Basket',
+      title: 'Your Basket',
       emptyTitle: 'Your basket is empty',
-      emptySubtitle: 'Add sustainable paper bags, gift boxes, or single sample units to get started.',
-      browseBtn: 'Explore Products',
-      sampleNotice: '💡 Need just 1 piece? You can order single units to inspect fiber texture before placing a wholesale run.',
+      emptySubtitle: 'Add a product to start an order.',
+      browseBtn: 'Browse Products',
+      sampleNotice: 'You can order a single piece to check the paper before a bulk order.',
       itemsCount: 'items',
       itemCountSingular: 'item',
-      qty: 'Qty',
-      unitPrice: 'Unit Price',
-      subtotal: 'Estimated Subtotal',
-      deliveryNotice: 'Final shipping and payment (InstaPay / Vodafone Cash / COD) will be confirmed directly on WhatsApp.',
-      customerInfoTitle: 'Delivery & Brand Details (Optional)',
-      namePlaceholder: 'Your Name or Brand / Cafe Name',
-      cityPlaceholder: 'City / Governorate (e.g. Cairo, Giza, Alex...)',
-      notesPlaceholder: 'Notes (e.g. logo debossing, special size or questions...)',
-      checkoutBtn: 'Complete Order on WhatsApp',
+      subtotal: 'Estimated subtotal',
+      deliveryNotice: 'Shipping and payment (InstaPay, Vodafone Cash or cash on delivery) are confirmed on WhatsApp.',
+      customerInfoTitle: 'Delivery details (optional)',
+      namePlaceholder: 'Your name or brand',
+      cityPlaceholder: 'City (e.g. Cairo, Giza, Alexandria)',
+      notesPlaceholder: 'Notes (logo, size, questions)',
+      checkoutBtn: 'Send Order on WhatsApp',
       clearBtn: 'Clear Basket',
-      viewCart: 'View Basket',
       currency: 'EGP'
     },
     impact: {
-      eyebrow: 'Real Ecological Impact',
-      title: 'Measurable Environmental Savings',
-      description: 'Choosing Revive over imported bleached wood paper directly eliminates pollution in Egypt.',
+      eyebrow: 'Impact',
+      title: 'What changes when you switch',
+      description: 'Compared with imported, bleached wood-pulp paper.',
       metrics: [
         {
-          value: '40M+ Tons',
-          title: 'Burned Yearly in Egypt',
-          desc: 'Delta crop residue that Revive turns into paper instead of smoke'
+          value: '40M+ tons',
+          title: 'Burned yearly in Egypt',
+          desc: 'Delta crop waste that can become paper instead of smoke'
         },
         {
-          value: '70% Less',
-          title: 'Water Conserved',
-          desc: 'Compared to conventional chemical bleaching'
+          value: '70% less',
+          title: 'Water used',
+          desc: 'Compared with chemical bleaching'
         },
         {
-          value: 'Zero',
-          title: 'Trees Logged',
-          desc: '100% agricultural waste and cotton rag linters'
+          value: '0',
+          title: 'Trees cut',
+          desc: 'Agricultural waste and cotton linters only'
         },
         {
           value: '100%',
           title: 'Compostable',
-          desc: 'Returns completely to the soil with zero toxic trace'
+          desc: 'Breaks down in soil'
         }
       ],
-      whatsappCertificateText: 'Need an Official ESG Sustainability Certificate for your company? Ask us on WhatsApp'
+      whatsappCertificateText: 'Need impact figures for an ESG report?'
     },
     calculator: {
-      eyebrow: 'Interactive ESG Tool',
-      title: 'ESG Impact Calculator',
-      subtitle: 'See the environmental impact of choosing Revive for your next order',
-      inputLabel: 'Enter your order volume',
-      units: 'units',
-      presetsLabel: 'Quick Presets:',
+      eyebrow: 'Calculator',
+      title: 'Impact of your order',
+      subtitle: 'Enter a quantity to see a rough estimate.',
+      inputLabel: 'Order quantity',
+      units: 'pcs',
+      presetsLabel: 'Quick picks:',
       metrics: {
         waste: {
-          title: 'Waste saved from burning',
+          title: 'Crop waste not burned',
           unit: 'kg',
-          desc: 'Nile Delta agricultural residues diverted from open burning'
+          desc: 'Rice straw and stems kept out of field fires'
         },
         water: {
-          title: 'Water conserved',
+          title: 'Water saved',
           unit: 'L',
-          desc: 'Freshwater saved vs. conventional chemical wood pulping'
+          desc: 'Compared with chemical wood pulping'
         },
         co2: {
-          title: 'CO₂ emissions prevented',
+          title: 'CO₂ avoided',
           unit: 'kg',
-          desc: 'Greenhouse gas emissions avoided, combating the Black Cloud'
+          desc: 'From not burning the crop waste'
         },
         trees: {
-          title: 'Forest Trees Spared',
+          title: 'Trees spared',
           unit: 'trees',
-          desc: 'Living mature trees protected from industrial logging'
+          desc: 'No wood pulp is used'
         }
       },
       reportBanner: {
-        badge: 'Audited ESG Documentation',
-        title: 'Need verifiable carbon reduction for your annual ESG filings?',
-        description: 'Every corporate order can include an authenticated ESG certificate detailing verified waste diverted, water conserved, and net carbon mitigated in Egypt.',
-        cta: 'Request an Official ESG Report with this order (Additional Fee)'
+        description: 'These are estimates based on average figures per piece. Ask us if you need them for an ESG report.',
+        cta: 'Send these numbers on WhatsApp'
       }
     },
     custom: {
-      eyebrow: 'Bespoke Branding',
-      title: 'Your Brand on Handcrafted Texture',
-      description: 'Make an unforgettable impression. We customize our packaging with tactile artisan finishes.',
+      eyebrow: 'Custom Branding',
+      title: 'Your logo on our paper',
+      description: 'Three finishes, available on every product.',
       finishes: [
         {
-          title: 'Blind Letterpress Deboss',
-          desc: 'Deep carved impressions without ink, highlighting the natural fiber grain of Egyptian raw paper.',
-          image: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=600&q=80',
-          badge: 'Tactile Shadow'
+          title: 'Blind deboss',
+          desc: 'Your logo pressed into the paper without ink.',
+          image: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=600&q=80'
         },
         {
-          title: 'Metallic Gold Hot Foil',
-          desc: 'Radiant gold stamping that creates striking luxury contrast against raw organic kraft paper.',
-          image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80',
-          badge: 'Lustrous Sheen'
+          title: 'Gold foil',
+          desc: 'Gold stamping on the natural paper colour.',
+          image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80'
         },
         {
-          title: 'Botanical Soy-Based Inks',
-          desc: '100% non-toxic vegetable inks that allow the paper to safely decompose back into nature.',
-          image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=600&q=80',
-          badge: 'Eco Friendly'
+          title: 'Soy-based ink',
+          desc: 'Plant-based ink, so the paper can still be composted.',
+          image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=600&q=80'
         }
       ],
       ctaTitle: 'Want to see your logo on our paper?',
-      ctaSubtitle: 'Send your logo or design to our WhatsApp and we will prepare a quick digital proof preview for you.',
+      ctaSubtitle: 'Send your logo on WhatsApp and we will send back a free digital proof.',
       ctaBtn: 'Send Logo on WhatsApp'
     },
     portfolio: {
-      eyebrow: 'Client Highlights',
-      title: 'Trusted by Visionary Egyptian Brands',
-      description: 'See how boutique hotels, specialty cafes, and ethical fashion brands embrace Revive.',
+      eyebrow: 'Our Work',
+      title: 'Recent orders',
+      description: 'A few recent pieces, photographed in our workshop.',
       projects: [
         {
-          name: 'El Gouna Eco-Luxury Resort',
+          name: 'Hotel bundle',
           category: 'Hospitality',
-          desc: 'Banana fiber guest room amenities, keycard sleeves, and deckle-edge spa menus.',
-          image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80'
+          desc: "Welcome cards, door hangers, bookmarks and notebooks made from the hotel's own waste, to replace the paper it used before.",
+          image: 'images/products/hotel-bundle-{w}.webp'
         },
         {
-          name: 'Nile Roast Co. — Zamalek',
-          category: 'Specialty Coffee',
-          desc: 'Thermal debossed cup sleeves and coffee bean bags made from Delta rice straw.',
-          image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80'
+          name: 'Seed business cards',
+          category: 'Brand stationery',
+          desc: 'Business cards for a brand, on paper with seeds in it.',
+          image: 'images/products/seed-business-cards-{w}.webp'
         },
         {
-          name: 'Kemet Sustainable Fashion',
-          category: 'Ethical Fashion',
-          desc: 'Plantable seed apparel hangtags with unbleached organic Egyptian cotton cord.',
-          image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80'
+          name: 'Calligraphy on rice straw paper',
+          category: 'Art',
+          desc: 'Arabic calligraphy by a calligrapher, on our rice straw paper.',
+          image: 'images/products/calligraphy-fa-innaka-{w}.webp'
         }
-      ]
+      ],
+      inquire: 'Ask for something similar',
+      inquireMessage: 'Hi Revive, I saw your {name} and would like something similar.'
     },
     faq: {
-      eyebrow: 'Frequently Asked Questions',
-      title: 'Everything You Need to Know',
-      description: 'Quick answers about production, delivery in Egypt, payment options, and custom proofs.',
+      eyebrow: 'FAQ',
+      title: 'Common questions',
+      description: 'Delivery, payment, samples and custom orders.',
       items: [
         {
-          q: 'What are your turnaround times for orders in Egypt?',
-          a: 'For plain/standard stock products, delivery takes 2–3 business days. For custom printed or debossed packaging with your brand logo, production and dispatch take 5–7 business days nationwide.'
+          q: 'How long does delivery take in Egypt?',
+          a: 'Stock products arrive in 2–3 working days. Custom printed or debossed orders take 5–7 working days, anywhere in Egypt.'
         },
         {
-          q: 'Where do you deliver and what are shipping costs?',
-          a: 'We ship across all Egyptian governorates (Greater Cairo, Giza, Alexandria, Delta, Red Sea, South Sinai, and Upper Egypt) via trusted courier. Delivery fees range from 45 to 85 EGP depending on city and package volume.'
+          q: 'Where do you deliver, and how much is shipping?',
+          a: 'We ship to every governorate (Greater Cairo, Alexandria, the Delta, the Red Sea, South Sinai and Upper Egypt) by courier. Shipping is 45–85 EGP depending on the city and the size of the parcel.'
         },
         {
-          q: 'What payment methods do you accept?',
-          a: 'We accept InstaPay, Vodafone Cash, Bank Transfer (CIB / NBE), and Deposit + Cash on Delivery (COD) for confirmed bulk production runs.'
+          q: 'How can I pay?',
+          a: 'InstaPay, Vodafone Cash, bank transfer (CIB / NBE), or a deposit plus cash on delivery for confirmed bulk orders.'
         },
         {
-          q: 'Can I see a sample or digital proof before mass production?',
-          a: 'Yes! Send us your logo vector (AI, PDF, or high-res PNG) on WhatsApp and we will send you a free digital layout proof. You can also request a physical Material Swatch Kit to touch and feel all paper weights.'
+          q: 'Can I see a sample or proof first?',
+          a: 'Yes. Send your logo (AI, PDF or a high-res PNG) on WhatsApp and we will send a free digital proof. You can also ask for a swatch kit to feel the paper weights.'
         },
         {
-          q: 'Can I order custom dimensions or unique die-cut shapes?',
-          a: 'Absolutely. We produce custom die-lines and bespoke packaging dimensions for wholesale enterprise clients starting from 500 units.'
+          q: 'Can you make custom sizes or shapes?',
+          a: 'Yes, for bulk orders from 500 pieces.'
         }
       ]
     },
     contact: {
-      eyebrow: 'Get In Touch',
-      title: 'Order or Inquire Directly on WhatsApp',
-      description: 'We handle all quotes, custom sizes, proof approvals, and courier deliveries directly through WhatsApp for fastest response.',
-      phone: '+20 120 238 6180',
+      eyebrow: 'Contact',
+      title: 'Order or ask on WhatsApp',
+      description: 'Quotes, custom sizes, proofs and delivery are all handled on WhatsApp.',
       location: 'Cairo & South Sinai, Egypt',
-      hours: 'Sunday – Thursday: 9:00 AM – 6:00 PM (CLT)',
-      ctaBtn: 'Chat with Us on WhatsApp',
-      swatchNote: 'Free physical material swatch kits available for verified companies & designers.',
-      paymentsTitle: 'Accepted Payment Methods in Egypt:',
-      payments: ['InstaPay', 'Vodafone Cash', 'Bank Transfer', 'Cash on Delivery']
+      hours: 'Sunday – Thursday, 9:00 AM – 6:00 PM (Cairo time)',
+      ctaBtn: 'Chat on WhatsApp',
+      paymentsTitle: 'Payment:',
+      payments: ['InstaPay', 'Vodafone Cash', 'Bank transfer', 'Cash on delivery']
     },
     footer: {
-      rights: 'Revive Papers Egypt. From the Earth to the Earth. All rights reserved.',
-      tagline: '100% Upcycled Agricultural Waste Paper • Cairo, Egypt',
-      followUs: 'Follow our workshop on Instagram:'
+      rights: 'Revive Papers, Egypt. All rights reserved.',
+      tagline: 'Paper from agricultural waste, made in Egypt'
     }
   },
   ar: {
     brand: {
       name: 'ريفايف',
       tagline: 'من الأرض إلى الأرض',
-      subtag: 'ورق وتغليف مستدام مصنوع يدوياً من المخلفات الزراعية في مصر',
       phone: '+20 120 238 6180',
       whatsappUrl: 'https://wa.me/201202386180',
       instagramUrl: 'https://www.instagram.com/revive_papers/',
@@ -279,260 +251,234 @@ export const CONTENT = {
     },
     nav: {
       about: 'عن ريفايف',
-      products: 'منتجاتنا',
+      products: 'المنتجات',
       impact: 'الأثر البيئي',
-      calculator: 'حاسبة الكربون',
-      custom: 'التخصيص والشعارات',
+      calculator: 'حاسبة الأثر',
+      custom: 'الطباعة بشعارك',
       portfolio: 'أعمالنا',
       faq: 'الأسئلة الشائعة',
       contact: 'تواصل معنا',
       whatsappCta: 'اطلب عبر واتساب'
     },
     hero: {
-      badge: 'ورق مصري ١٠٠٪ من تدوير المخلفات الزراعية',
       titleLine1: 'من الأرض',
       titleLine2: 'إلى الأرض.',
-      description: 'نعيد تدوير المخلفات الزراعية في مصر إلى ورق وتغليف فاخر مصنوع يدوياً — نحول نواتج الحقول إلى فخامة مستدامة لا تترك أثراً سلبياً وتصنع أثراً بيئياً ملهماً.',
+      description: 'ورق وتغليف مصنوع يدوياً من المخلفات الزراعية في مصر. من قش الأرز وسيقان الموز وقصب السكر، وليس من الأشجار.',
       ctaPrimary: 'تصفح المنتجات',
-      ctaSecondary: 'محادثة عبر واتساب',
+      ctaSecondary: 'تحدث معنا على واتساب',
       stats: [
-        { value: '١٠٠٪', label: 'دائري وحيوي' },
-        { value: 'صفر', label: 'مبيضات كلورية' },
-        { value: '+٤٠ مليون', label: 'طن تُحرق سنوياً في مصر' },
-        { value: '٥-٧ أيام', label: 'توصيل داخل مصر' }
+        { value: '٠', label: 'أشجار مقطوعة' },
+        { value: '+٤٠ مليون طن', label: 'مخلفات زراعية تُحرق سنوياً في مصر' },
+        { value: 'قطعة واحدة', label: 'الحد الأدنى لطلبات الأفراد' },
+        { value: '٢–٧ أيام', label: 'توصيل لكل المحافظات' }
       ]
     },
     story: {
-      eyebrow: 'رسالتنا وهدفنا',
-      title: 'تحويل مخلفات الحقول إلى فخامة مصرية راقية',
-      lead: 'تحرق مصر أكثر من ٤٠ مليون طن من المخلفات الزراعية سنوياً متسببة في السحابة السوداء. ريفايف تحول هذه الأزمة إلى حرفة مستدامة ذات قيمة عالية.',
-      p1: 'بدلاً من الحرق، نجمع قش أرز دلتا النيل وجذوع شجر الموز ومصاص قصب السكر، ونعالجها ميكانيكياً بدون أي كيماويات لنصنع ورقاً متيناً ذا ملمس دافئ وأصيل.',
-      p2: 'بالشراكة مع مبادرة شرم الخضراء في جنوب سيناء، نوفر فرص عمل وتدريباً بأجور عادلة لسيدات المعيلات والحرفيات البدويات في فنون صناعة الورق التراثية.',
+      eyebrow: 'عن ريفايف',
+      title: 'ورق من مخلفات الحقول بدلاً من حرقها',
+      lead: 'تحرق مصر أكثر من ٤٠ مليون طن من المخلفات الزراعية كل سنة، وهي من أسباب السحابة السوداء. نحن نحول جزءاً منها إلى ورق.',
+      p1: 'نجمع قش الأرز من الدلتا وسيقان الموز من سيناء ومصاص القصب، ونحولها إلى عجينة ورق بطريقة ميكانيكية بدون كلور. والنتيجة ورق سميك تظهر فيه الألياف.',
+      p2: 'بالشراكة مع مبادرة شرم الخضراء في جنوب سيناء، تصنع الورق سيدات بدويات وورش محلية بأجور عادلة.',
       pillars: [
         {
-          title: 'الكوكب (منع الحرق)',
-          desc: 'إنقاذ قش الأرز من الحرق في الحقول والحفاظ على هواء نقي لمدن الدلتا والقاهرة.'
+          title: 'حرق أقل',
+          desc: 'المخلفات تتحول إلى ورق بدلاً من حرقها في الحقول.'
         },
         {
-          title: 'الإنسان (تمكين مجتمعي)',
-          desc: 'تدريب وتشغيل الحرفيات وسيدات المعيلات على صناعة الورق في أحواض الغمر التقليدية.'
+          title: 'عمل عادل',
+          desc: 'تدريب وفرص عمل بأجر للسيدات المعيلات.'
         },
         {
-          title: 'الحرفة (تشطيب فاخر)',
-          desc: 'ألياف طبيعية ذهبية ملموسة، حواف ريفية مميزة، ونقش حفر غائر لشعار علامتك.'
+          title: 'حرفة يدوية',
+          desc: 'حواف طبيعية وملمس ألياف ونقش غائر للشعار.'
         }
       ]
     },
     products: {
-      eyebrow: 'منتجات ورقية وتغليف مستدام',
-      title: 'ورقيات وتغليف مصنوع يدوياً من المخلفات الزراعية في مصر',
-      description: 'صفر قطع أشجار. منتجات مصنوعة ١٠٠٪ من نواتج الحقول المصرية ومصممة بعناية للأفراد والعلامات التجارية الرائدة.',
-      tabIndividual: 'القرطاسية والأفراد',
-      tabIndividualSubtitle: 'أظرف، دفاتر، كروت بذور وهدايا (متاح بالقطعة الواحدة)',
-      tabEnterprise: 'الشركات والبراندات',
-      tabEnterpriseSubtitle: 'أكياس، علب هدايا، أكمام قهوة وكروت ملابس للشركات',
-      tabAll: 'جميع المنتجات',
-
-      individualBadge: 'متاح بالقطعة ومجموعات هدايا • بدون حد أدنى للكمية',
-      individualTitle: 'قرطاسية ومستلزمات ورقية مصنوعة يدوياً',
-      individualDesc: 'دفاتر مجلدة يدوياً بألياف الموز، أظرف بحواف ريفية مميزة، كروت بذور تنبت أزهاراً وسكتش بوك للجيب. مصنوعة بحرفية في سيناء والقاهرة.',
-
-      enterpriseBadge: 'معاينة مجانية للشعار • أسعار جملة • شهادة أثر بيئي',
-      enterpriseTitle: 'حلول تغليف متكاملة ومخصصة للعلامات التجارية',
-      enterpriseDesc: 'أكياس تسوق فاخرة من قش الأرز، علب هدايا مغناطيسية، أكمام أكواب القهوة، وكروت ملابس مجهزة بالحفر الغائر أو طباعة شعار علامتك.',
-
-      minOrderLabel: 'أقل كمية:',
-      dimensionsLabel: 'المقاس:',
-      orderBtn: 'طلب عبر واتساب',
-      filterAll: 'جميع الأقسام',
-      filterPackaging: 'التغليف والحقائب',
-      filterStationery: 'القرطاسية والهدايا',
-      bundleCta: 'هل تحتاج باقة تغليف متكاملة لعلامتك؟ اطلب عرض سعر مخصص 🌿',
-      customInquiryBtn: 'هل تحتاج إلى مقاسات أو شعار مخصص؟ اسألنا على واتساب 🌿',
-      addToCartBtn: 'أضف إلى السلة',
-      sampleAvailable: 'طلب عينة مفردة (قطعة واحدة) أو كميات جملة'
+      eyebrow: 'المنتجات',
+      title: 'ورقيات وتغليف',
+      description: 'كل المنتجات مصنوعة من المخلفات الزراعية المصرية. اشترِ قطعة واحدة، أو اطلب كمية بشعارك.',
+      tabIndividual: 'للأفراد',
+      tabIndividualSubtitle: 'دفاتر وأظرف وكروت وهدايا. من قطعة واحدة.',
+      tabEnterprise: 'للشركات',
+      tabEnterpriseSubtitle: 'أكياس وعلب وأكمام أكواب وكروت ملابس بشعارك.',
+      individualTitle: 'قرطاسية وهدايا',
+      individualDesc: 'دفاتر مجلدة يدوياً وأظرف وكروت بذور وسكتش بوك. بدون حد أدنى للطلب.',
+      enterpriseTitle: 'تغليف للشركات',
+      enterpriseDesc: 'أكياس تسوق وعلب هدايا وأكمام أكواب وكروت ملابس، بالحفر الغائر أو الطباعة بشعارك.'
     },
     cart: {
-      title: 'سلة طلباتك',
-      emptyTitle: 'سلتك فارغة حالياً',
-      emptySubtitle: 'أضف أكياس، علب هدايا، أو عينات مفردة للبدء في طلبك.',
+      title: 'سلة الطلبات',
+      emptyTitle: 'السلة فارغة',
+      emptySubtitle: 'أضف منتجاً لتبدأ الطلب.',
       browseBtn: 'تصفح المنتجات',
-      sampleNotice: '💡 هل تحتاج قطعة واحدة فقط؟ يمكنك طلب عينات مفردة لتجربة ومعاينة ملمس الألياف قبل طلب كمية الجملة.',
+      sampleNotice: 'يمكنك طلب قطعة واحدة لتجربة الورق قبل طلب كمية.',
       itemsCount: 'منتجات',
       itemCountSingular: 'منتج',
-      qty: 'الكمية',
-      unitPrice: 'سعر القطعة',
       subtotal: 'الإجمالي التقديري',
-      deliveryNotice: 'يتم تأكيد تفاصيل الشحن وطريقة الدفع (انستاباي / فودافون كاش / عند الاستلام) مباشرة عبر محادثة واتساب.',
-      customerInfoTitle: 'بيانات التوصيل والبراند (اختياري)',
-      namePlaceholder: 'اسمك أو اسم البراند / الكافيه',
-      cityPlaceholder: 'المدينة / المحافظة (مثال: القاهرة، الجيزة، الإسكندرية...)',
-      notesPlaceholder: 'ملاحظات (شعار مخصص، مقاس معين، أو أي استفسار...)',
-      checkoutBtn: 'تأكيد وإتمام الطلب عبر واتساب',
+      deliveryNotice: 'يتم تأكيد الشحن وطريقة الدفع (انستاباي أو فودافون كاش أو عند الاستلام) على واتساب.',
+      customerInfoTitle: 'بيانات التوصيل (اختياري)',
+      namePlaceholder: 'اسمك أو اسم البراند',
+      cityPlaceholder: 'المدينة (مثال: القاهرة، الجيزة، الإسكندرية)',
+      notesPlaceholder: 'ملاحظات (شعار، مقاس، أسئلة)',
+      checkoutBtn: 'أرسل الطلب على واتساب',
       clearBtn: 'تفريغ السلة',
-      viewCart: 'عرض السلة',
       currency: 'جنيه'
     },
     impact: {
-      eyebrow: 'أثر بيئي حقيقي',
-      title: 'وفر بيئي ملموس وموثق بالأرقام',
-      description: 'اختيارك لورق ريفايف بدلاً من الورق المستورد يساهم مباشرة في حماية البيئة المصرية.',
+      eyebrow: 'الأثر البيئي',
+      title: 'ماذا يتغير عندما تختار ورقنا',
+      description: 'مقارنة بالورق المستورد المصنوع من لب الخشب المُبيّض.',
       metrics: [
         {
           value: '+٤٠ مليون طن',
           title: 'تُحرق سنوياً في مصر',
-          desc: 'مخلفات حقول الدلتا التي تحولها ريفايف إلى ورق بدلاً من دخان'
+          desc: 'مخلفات حقول الدلتا التي يمكن أن تصبح ورقاً بدلاً من دخان'
         },
         {
-          value: '٧٠٪ وفر',
-          title: 'مياه نظيفة تم توفيرها',
-          desc: 'مقارنة بطرق التبييض الكيميائي التقليدية'
+          value: '٧٠٪ أقل',
+          title: 'استهلاك مياه',
+          desc: 'مقارنة بالتبييض الكيميائي'
         },
         {
-          value: 'صفر',
-          title: 'أشجار تم قطعها',
-          desc: 'ألياف نباتية ١٠٠٪ من بقايا المحاصيل الزراعية'
+          value: '٠',
+          title: 'أشجار مقطوعة',
+          desc: 'مخلفات زراعية ولنتر قطن فقط'
         },
         {
           value: '١٠٠٪',
-          title: 'تحلل عضوي كامل',
-          desc: 'يعود للتربة كسماد طبيعي بدون أي بلاستيك'
+          title: 'قابل للتحلل',
+          desc: 'يتحلل في التربة'
         }
       ],
-      whatsappCertificateText: 'هل تحتاج إلى شهادة استدامة بيئية رسمية (ESG) لشركتك؟ اسألنا على واتساب'
+      whatsappCertificateText: 'تحتاج أرقام الأثر البيئي لتقرير ESG؟'
     },
     calculator: {
-      eyebrow: 'أداة الأثر البيئي التفاعلية',
-      title: 'حاسبة الأثر البيئي وبصمة الكربون',
-      subtitle: 'تعرف بدقة على الأثر البيئي الإيجابي لاختيارك ورق ريفايف المستدام لطلبيتك القادمة',
-      inputLabel: 'حدد حجم وكمية الطلب',
-      units: 'قطعة / وحدة',
-      presetsLabel: 'كميات جاهزة:',
+      eyebrow: 'الحاسبة',
+      title: 'الأثر البيئي لطلبك',
+      subtitle: 'أدخل الكمية لترى تقديراً تقريبياً.',
+      inputLabel: 'كمية الطلب',
+      units: 'قطعة',
+      presetsLabel: 'كميات سريعة:',
       metrics: {
         waste: {
-          title: 'مخلفات زراعية حُميت من الحرق',
+          title: 'مخلفات لم تُحرق',
           unit: 'كجم',
-          desc: 'قش أرز وسيقان موز تم إنقاذها من الحرق المكشوف في حقول الدلتا'
+          desc: 'قش أرز وسيقان بعيداً عن الحرق في الحقول'
         },
         water: {
-          title: 'مياه نقية تم توفيرها',
+          title: 'مياه تم توفيرها',
           unit: 'لتر',
-          desc: 'مياه عذبة تم الحفاظ عليها مقارنة بالمعالجة الكيميائية للورق الخشبي'
+          desc: 'مقارنة بتصنيع لب الخشب كيميائياً'
         },
         co2: {
-          title: 'انبعاثات كربونية (CO₂) تم منعها',
+          title: 'ثاني أكسيد الكربون الذي تم تجنبه',
           unit: 'كجم',
-          desc: 'غازات دفيئة تم تفادي انبعاثها، مما يحد مباشرة من السحابة السوداء'
+          desc: 'نتيجة عدم حرق المخلفات'
         },
         trees: {
-          title: 'أشجار غابات تم إنقاذها',
+          title: 'أشجار لم تُقطع',
           unit: 'شجرة',
-          desc: 'أشجار طبيعية حية تم حمايتها بفضل الورق النباتي الدائري'
+          desc: 'لا نستخدم لب الخشب'
         }
       },
       reportBanner: {
-        badge: 'توثيق رسمي موثوق للشركات',
-        title: 'هل تحتاج لأرقام موثقة لإدراجها في تقارير الاستدامة المؤسسية (ESG)؟',
-        description: 'نوفر شهادة معتمدة توثق أطنان المخلفات المنقذة والمياه المحفوظة وانبعاثات الكربون المتفاداة باسم علامتك التجارية.',
-        cta: 'طلب تقرير أثر بيئي رسمي (ESG Report) مع هذا الطلب (رسوم إضافية)'
+        description: 'هذه تقديرات مبنية على متوسط لكل قطعة. اسألنا إذا كنت تحتاجها لتقرير ESG.',
+        cta: 'أرسل هذه الأرقام على واتساب'
       }
     },
     custom: {
-      eyebrow: 'تخصيص الهوية',
-      title: 'شعار علامتك التجارية على ورقنا الطبيعي',
-      description: 'امنح عملاءك تجربة ملموسة لا تُنسى مع تشطيبات الطباعة والحفر اليدوية الفاخرة.',
+      eyebrow: 'الطباعة بشعارك',
+      title: 'شعارك على ورقنا',
+      description: 'ثلاث طرق للتشطيب، متاحة على كل المنتجات.',
       finishes: [
         {
-          title: 'الحفر الغائر (Blind Deboss)',
-          desc: 'نقش ميكانيكي عميق بدون حبر يبرز ملمس ألياف الورق الخام بأناقة بالغة.',
-          image: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=600&q=80',
-          badge: 'عمق وملمس طبيعي'
+          title: 'الحفر الغائر',
+          desc: 'شعارك محفور في الورق بدون حبر.',
+          image: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=600&q=80'
         },
         {
-          title: 'البصمة الذهبية (Gold Foil)',
-          desc: 'رقائق ذهبية تعكس الضوء ببريق مميز فوق لون الكرافت الدافئ.',
-          image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80',
-          badge: 'لمعان ذهبي فاخر'
+          title: 'البصمة الذهبية',
+          desc: 'طباعة ذهبية على لون الورق الطبيعي.',
+          image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80'
         },
         {
-          title: 'أحبار الصويا النباتية',
-          desc: 'أحبار نقية خالية من السموم تتيح للورق التحلل في التربة بأمان تام.',
-          image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=600&q=80',
-          badge: 'صديق للبيئة'
+          title: 'حبر الصويا',
+          desc: 'حبر نباتي، فيبقى الورق قابلاً للتحلل.',
+          image: 'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=600&q=80'
         }
       ],
-      ctaTitle: 'هل تريد رؤية شعارك على ورقنا؟',
-      ctaSubtitle: 'أرسل لنا شعارك أو فكرة تصميمك عبر واتساب وسنجهز لك معاينة رقمية مجاناً.',
-      ctaBtn: 'أرسل الشعار عبر واتساب'
+      ctaTitle: 'تريد أن ترى شعارك على ورقنا؟',
+      ctaSubtitle: 'أرسل شعارك على واتساب وسنرسل لك بروفة رقمية مجاناً.',
+      ctaBtn: 'أرسل الشعار على واتساب'
     },
     portfolio: {
-      eyebrow: 'شركاء النجاح',
-      title: 'علامات تجارية مصرية اختارت الاستدامة',
-      description: 'نفتخر بشراكتنا مع الفنادق البيئية الفاخرة ومحامص القهوة وبراندات الأزياء المستدامة.',
+      eyebrow: 'أعمالنا',
+      title: 'طلبات حديثة',
+      description: 'بعض أعمالنا الأخيرة، مصورة في الورشة.',
       projects: [
         {
-          name: 'منتجع الجونة البيئي الفاخر',
-          category: 'قطاع الضيافة',
-          desc: 'أغلفة كروت الغرف وقوائم السبا المصنوعة من ألياف شجر الموز.',
-          image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80'
+          name: 'باندل فندقي',
+          category: 'فنادق وضيافة',
+          desc: 'كروت ترحيب وعلاقات أبواب وفواصل كتب ودفاتر من مخلفات الفندق نفسه، بديلاً للورق الذي كان يستخدمه.',
+          image: 'images/products/hotel-bundle-{w}.webp'
         },
         {
-          name: 'محمصة نايل روست — الزمالك',
-          category: 'القهوة المختصة',
-          desc: 'أكمام أكواب حرارية بحفر غائر وأكياس بن مصنوعة من قش الأرز.',
-          image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80'
+          name: 'كروت أعمال بالبذور',
+          category: 'قرطاسية للشركات',
+          desc: 'كروت أعمال لبراند، على ورق فيه بذور.',
+          image: 'images/products/seed-business-cards-{w}.webp'
         },
         {
-          name: 'دار كيمت للأزياء المستدامة',
-          category: 'الموضة الراقية',
-          desc: 'بطاقات ملابس قابلة للزراعة مطعمة ببذور البابونج مع خيوط قطنية خام.',
-          image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80'
+          name: 'خط عربي على ورق قش الأرز',
+          category: 'فن',
+          desc: 'لوحة خط عربي من خطاطة، على ورق قش الأرز.',
+          image: 'images/products/calligraphy-fa-innaka-{w}.webp'
         }
-      ]
+      ],
+      inquire: 'اطلب شيئاً مشابهاً',
+      inquireMessage: 'أهلاً ريفايف، شاهدت {name} وأريد شيئاً مشابهاً.'
     },
     faq: {
-      eyebrow: 'الأسئلة الأكثر شيوعاً',
-      title: 'كل ما تود معرفته عن الطلب والتصنيع',
-      description: 'إجابات مباشرة حول مدة التنفيذ، التوصيل في مصر، طرق الدفع وعينات الطباعة.',
+      eyebrow: 'الأسئلة الشائعة',
+      title: 'أسئلة متكررة',
+      description: 'التوصيل والدفع والعينات والطلبات الخاصة.',
       items: [
         {
-          q: 'ما هي مدة تجهيز وشحن الطلبات داخل مصر؟',
-          a: 'للمنتجات الجاهزة بدون طباعة، يستغرق التوصيل من ٢ إلى ٣ أيام عمل. أما للطلبيات المخصصة والمطبوعة بشعارك الخاص، فتستغرق فترة التصنيع والتسليم من ٥ إلى ٧ أيام عمل لجميع المحافظات.'
+          q: 'كم يستغرق التوصيل داخل مصر؟',
+          a: 'المنتجات الجاهزة تصل خلال ٢–٣ أيام عمل. الطلبات المطبوعة أو المحفورة بشعارك تستغرق ٥–٧ أيام عمل لكل المحافظات.'
         },
         {
-          q: 'ما هي المحافظات المتاح لها التوصيل وتكلفة الشحن؟',
-          a: 'نوفر التوصيل لجميع محافظات جمهورية مصر العربية (القاهرة الكبرى، الجيزة، الإسكندرية، الدلتا، البحر الأحمر، جنوب سيناء، والصعيد) عبر شركات شحن سريعة. تتراوح مصاريف الشحن بين ٤٥ إلى ٨٥ جنيهاً حسب المدينة وحجم الشحنة.'
+          q: 'أين توصلون، وكم تكلفة الشحن؟',
+          a: 'نوصل لكل المحافظات (القاهرة الكبرى، الإسكندرية، الدلتا، البحر الأحمر، جنوب سيناء، والصعيد) عن طريق شركة شحن. الشحن من ٤٥ إلى ٨٥ جنيهاً حسب المدينة وحجم الشحنة.'
         },
         {
-          q: 'ما هي طرق الدفع المتاحة للطلبات؟',
-          a: 'نقبل الدفع عبر انستاباي (InstaPay)، فودافون كاش (Vodafone Cash)، التحويل البنكي المباشر (CIB / البنك الأهلي)، ودفع عربون مع سداد الباقي عند الاستلام للطلبيات المعتمدة.'
+          q: 'ما طرق الدفع؟',
+          a: 'انستاباي، فودافون كاش، تحويل بنكي (CIB / البنك الأهلي)، أو عربون والباقي عند الاستلام للطلبات الكبيرة المؤكدة.'
         },
         {
-          q: 'هل يمكنني رؤية عينة أو بروفة قبل بدء طباعة الكمية بالكامل؟',
-          a: 'نعم بالتأكيد! أرسل لنا ملف شعارك عبر واتساب (ملف فيكتور أو صورة عالية الدقة) وسنرسل لك بروفة رقمية مجاناً لتأكيد المقاسات والشكل قبل بدء الإنتاج.'
+          q: 'هل يمكنني رؤية عينة أو بروفة أولاً؟',
+          a: 'نعم. أرسل شعارك (AI أو PDF أو PNG عالي الدقة) على واتساب وسنرسل بروفة رقمية مجاناً. ويمكنك طلب عينات خامات لتلمس أوزان الورق.'
         },
         {
-          q: 'هل يمكن تنفيذ مقاسات وقوالب تقطيع خاصة بعلامتي؟',
-          a: 'نعم، نصمم قوالب تقطيع ومقاسات مخصصة بالكامل لطلبيات الجملة للشركات بدءاً من ٥٠٠ قطعة.'
+          q: 'هل تنفذون مقاسات أو أشكال خاصة؟',
+          a: 'نعم، لطلبات الجملة من ٥٠٠ قطعة.'
         }
       ]
     },
     contact: {
       eyebrow: 'تواصل معنا',
-      title: 'اطلب أو استفسر مباشرة عبر واتساب',
-      description: 'ندير جميع الطلبات وعروض الأسعار والبروفات والشحن عبر واتساب مباشرة لسرعة الخدمة وسهولة المتابعة.',
-      phone: '+20 120 238 6180',
-      location: 'القاهرة وجنوب سيناء، جمهورية مصر العربية',
-      hours: 'الأحد – الخميس: ٩:٠٠ ص – ٦:٠٠ م بتوقيت القاهرة',
-      ctaBtn: 'تحدث معنا مباشرة على واتساب',
-      swatchNote: 'نوفر حقائب عينات خامات ملموسة مجاناً للشركات والمصممين في مصر.',
-      paymentsTitle: 'طرق الدفع المعتمدة في مصر:',
-      payments: ['انستاباي InstaPay', 'فودافون كاش', 'تحويل بنكي', 'دفع عند الاستلام']
+      title: 'اطلب أو اسأل على واتساب',
+      description: 'عروض الأسعار والمقاسات الخاصة والبروفات والتوصيل كلها على واتساب.',
+      location: 'القاهرة وجنوب سيناء، مصر',
+      hours: 'الأحد – الخميس، ٩ ص – ٦ م بتوقيت القاهرة',
+      ctaBtn: 'تحدث معنا على واتساب',
+      paymentsTitle: 'الدفع:',
+      payments: ['انستاباي', 'فودافون كاش', 'تحويل بنكي', 'الدفع عند الاستلام']
     },
     footer: {
-      rights: 'ورق ريفايف مصر. من الأرض إلى الأرض. جميع الحقوق محفوظة.',
-      tagline: 'ورق وتغليف من المخلفات الزراعية ١٠٠٪ • القاهرة، مصر',
-      followUs: 'تابع ورشتنا وأحدث أعمالنا على انستجرام:'
+      rights: 'ريفايف للورق، مصر. جميع الحقوق محفوظة.',
+      tagline: 'ورق من المخلفات الزراعية، صُنع في مصر'
     }
   }
 };
