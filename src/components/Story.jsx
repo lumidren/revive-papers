@@ -1,16 +1,10 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { responsiveImg } from '../utils/images';
-import { Globe2, Users, PenTool, CheckCircle2 } from 'lucide-react';
 
 export const Story = () => {
-  const { t, lang, isRTL } = useLanguage();
-
-  const pillarIcons = [
-    <Globe2 className="w-5 h-5 text-primary" />,
-    <Users className="w-5 h-5 text-amber-800" />,
-    <PenTool className="w-5 h-5 text-accent-foreground" />
-  ];
+  const { t, lang } = useLanguage();
+  const isArabic = lang === 'ar';
 
   return (
     <section id="about" className="py-16 sm:py-20 bg-card border-y border-border/80 scroll-mt-20">
@@ -33,48 +27,32 @@ export const Story = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           
           {/* Text Description (7 cols) */}
-          <div className="lg:col-span-7 space-y-5 text-xs sm:text-sm text-foreground/80 leading-relaxed">
-            <p className="p-4 rounded-2xl bg-background border border-border">
-              {t.story.p1}
-            </p>
-            <p className="p-4 rounded-2xl bg-background border border-border">
-              {t.story.p2}
-            </p>
+          <div className="lg:col-span-7 space-y-5 text-sm sm:text-base text-foreground/80 leading-relaxed">
+            <p>{t.story.p1}</p>
+            <p>{t.story.p2}</p>
 
-            {/* 3 Pillars */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-              {t.story.pillars.map((pillar, i) => (
-                <div key={i} className="p-4 rounded-xl bg-background border border-border space-y-2">
-                  <div className="w-8 h-8 rounded-lg bg-muted flex items-center justify-center">
-                    {pillarIcons[i]}
-                  </div>
-                  <h4 className="font-serif text-xs font-bold text-foreground">
-                    {pillar.title}
-                  </h4>
-                  <p className="text-[11px] text-muted-foreground leading-snug">
-                    {pillar.desc}
-                  </p>
-                </div>
+            {/* Three points */}
+            <ul className="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-4 border-t border-border">
+              {t.story.pillars.map((pillar) => (
+                <li key={pillar.title} className="space-y-1">
+                  <h3 className="font-serif text-sm font-bold text-foreground">{pillar.title}</h3>
+                  <p className="text-xs text-muted-foreground leading-snug">{pillar.desc}</p>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
 
           {/* Photo Showcase (5 cols) */}
           <div className="lg:col-span-5 space-y-3">
-            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-paper border border-border bg-muted">
+            <div className="aspect-[4/3] rounded-2xl overflow-hidden border border-border bg-muted">
               <img
-                {...responsiveImg('https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=800&q=80', '(min-width: 1280px) 520px, (min-width: 1024px) 40vw, 100vw', [400, 640, 1040])}
-                width={1040}
-                height={780}
-                alt="Handcrafted Paper in Egypt"
+                {...responsiveImg('images/products/hotel-bundle-2-{w}.webp', '(min-width: 1280px) 520px, (min-width: 1024px) 40vw, 100vw')}
+                width={960}
+                height={720}
+                alt={isArabic ? 'منتجات ورق ريفايف على طاولة الورشة' : 'Revive paper products on the workshop table'}
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-              <div className="absolute bottom-4 inset-x-4 text-white text-xs space-y-0.5">
-                <span className="font-serif font-bold text-sm block">Green Sharm Initiative</span>
-                <span className="text-[11px] text-white/80">Empowering Bedouin women craftswomen in South Sinai</span>
-              </div>
             </div>
           </div>
 
