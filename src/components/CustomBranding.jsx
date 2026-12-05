@@ -1,16 +1,16 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { responsiveImg } from '../utils/images';
-import { MessageSquare, CheckCircle2 } from 'lucide-react';
+import { MessageSquare } from 'lucide-react';
 
 export const CustomBranding = () => {
-  const { t, lang, isRTL } = useLanguage();
+  const { t, lang } = useLanguage();
 
   const handleSendLogoWhatsApp = () => {
     const isArabic = lang === 'ar';
     const text = isArabic
-      ? `أهلاً ريفايف! 🎨 أود إرسال شعار شركتي لمعاينة شكله مطبوعاً أو محفوراً بالحفر الغائر على ورقكم المستدام.`
-      : `Hi Revive! 🎨 I would like to send our brand logo to preview how it looks debossed / printed on your handcrafted paper.`;
+      ? `أهلاً ريفايف، أود إرسال شعارنا للحصول على بروفة رقمية على ورقكم.`
+      : `Hi Revive, I would like to send our logo for a digital proof on your paper.`;
     window.open(`https://wa.me/201202386180?text=${encodeURIComponent(text)}`, '_blank');
   };
 
@@ -31,12 +31,12 @@ export const CustomBranding = () => {
           </p>
         </div>
 
-        {/* 3 Visual Finishes Cards with Real Photos */}
+        {/* Finishes */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {t.custom.finishes.map((finish, i) => (
             <div
               key={i}
-              className="bg-card rounded-3xl border border-border overflow-hidden shadow-paper hover:shadow-paper-lg transition-all flex flex-col justify-between group"
+              className="bg-card rounded-2xl border border-border overflow-hidden flex flex-col"
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-muted">
                 <img
@@ -44,33 +44,22 @@ export const CustomBranding = () => {
                   width={640}
                   height={400}
                   alt={finish.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover"
                   loading="lazy"
                 />
               </div>
 
-              <div className="p-6 space-y-2 flex-1 flex flex-col justify-between">
-                <div>
-                  <h3 className="font-serif text-lg font-bold text-foreground group-hover:text-primary transition-colors">
-                    {finish.title}
-                  </h3>
-                  <p className="text-xs text-muted-foreground leading-relaxed mt-1.5">
-                    {finish.desc}
-                  </p>
-                </div>
-
-                <div className="pt-3 border-t border-border/60 flex items-center gap-1.5 text-[11px] font-semibold text-primary">
-                  <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
-                  <span>{lang === 'ar' ? 'متاح للتنفيذ على جميع المنتجات' : 'Available across all product packaging'}</span>
-                </div>
+              <div className="p-5 space-y-1.5">
+                <h3 className="font-serif text-lg font-bold text-foreground">{finish.title}</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">{finish.desc}</p>
               </div>
             </div>
           ))}
         </div>
 
         {/* Send Logo WhatsApp Callout */}
-        <div className="p-8 sm:p-10 rounded-3xl bg-primary text-primary-foreground flex flex-col sm:flex-row items-center justify-between gap-6 shadow-paper">
-          <div className="space-y-2 text-center sm:text-left max-w-xl">
+        <div className="p-6 sm:p-8 rounded-2xl bg-primary text-primary-foreground flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div className="space-y-2 text-center sm:text-start max-w-xl">
             <h3 className="font-serif text-2xl sm:text-3xl font-bold">
               {t.custom.ctaTitle}
             </h3>
@@ -81,7 +70,7 @@ export const CustomBranding = () => {
 
           <button
             onClick={handleSendLogoWhatsApp}
-            className="px-8 py-3.5 rounded-full bg-accent text-accent-foreground font-bold text-xs sm:text-sm hover:bg-accent-200 transition-all shadow-paper flex items-center gap-2 shrink-0 active:scale-95"
+            className="px-8 py-3.5 rounded-full bg-accent text-accent-foreground font-bold text-xs sm:text-sm hover:bg-accent-200 transition-colors flex items-center gap-2 shrink-0"
           >
             <MessageSquare className="w-4 h-4 text-primary" />
             <span>{t.custom.ctaBtn}</span>
