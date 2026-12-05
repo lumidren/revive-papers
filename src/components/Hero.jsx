@@ -49,15 +49,14 @@ export const Hero = () => {
           </div>
 
           {/* Key facts */}
-          <dl className="pt-8 grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-6 border-t border-border/80 text-center">
+          <div className="pt-8 grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-6 border-t border-border/80 text-center">
             {t.hero.stats.map((stat) => (
               <div key={stat.label}>
-                <dt className="sr-only">{stat.label}</dt>
-                <dd className="font-serif text-xl sm:text-2xl font-bold text-foreground">{stat.value}</dd>
-                <dd className="text-xs text-muted-foreground mt-1 leading-snug">{stat.label}</dd>
+                <p className="font-serif text-xl sm:text-2xl font-bold text-foreground">{stat.value}</p>
+                <p className="text-xs text-muted-foreground mt-1 leading-snug">{stat.label}</p>
               </div>
             ))}
-          </dl>
+          </div>
 
         </div>
       </div>

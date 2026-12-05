@@ -139,17 +139,17 @@ export const CarbonCalculator = () => {
           </div>
 
           {/* Results */}
-          <dl className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-6 pt-6 border-t border-border" aria-live="polite">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-6 pt-6 border-t border-border" aria-live="polite">
             {results.map((r) => (
               <div key={r.key}>
-                <dd className="font-serif text-2xl font-bold text-foreground">
+                <p className="font-serif text-2xl font-bold text-foreground">
                   {r.value} <span className="text-sm font-sans font-semibold text-muted-foreground">{r.unit}</span>
-                </dd>
-                <dt className="text-sm font-semibold text-foreground mt-1">{r.title}</dt>
-                <dd className="text-xs text-muted-foreground mt-0.5 leading-snug">{r.desc}</dd>
+                </p>
+                <p className="text-sm font-semibold text-foreground mt-1">{r.title}</p>
+                <p className="text-xs text-muted-foreground mt-0.5 leading-snug">{r.desc}</p>
               </div>
             ))}
-          </dl>
+          </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-border">
             <p className="text-xs text-muted-foreground max-w-md text-center sm:text-start">

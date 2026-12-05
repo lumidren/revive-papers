@@ -26,15 +26,15 @@ export const Impact = () => {
           </p>
         </div>
 
-        <dl className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-8">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-8">
           {t.impact.metrics.map((metric) => (
             <div key={metric.title} className="border-t-2 border-primary/70 pt-4">
-              <dd className="font-serif text-2xl sm:text-3xl font-bold text-foreground">{metric.value}</dd>
-              <dt className="text-sm font-semibold text-foreground mt-1">{metric.title}</dt>
-              <dd className="text-xs text-muted-foreground mt-1 leading-snug">{metric.desc}</dd>
+              <p className="font-serif text-2xl sm:text-3xl font-bold text-foreground">{metric.value}</p>
+              <p className="text-sm font-semibold text-foreground mt-1">{metric.title}</p>
+              <p className="text-xs text-muted-foreground mt-1 leading-snug">{metric.desc}</p>
             </div>
           ))}
-        </dl>
+        </div>
 
         <p className="text-sm text-muted-foreground">
           {t.impact.whatsappCertificateText}{' '}
