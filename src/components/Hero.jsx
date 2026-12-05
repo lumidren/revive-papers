@@ -1,9 +1,10 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { ArrowRight, MessageSquare } from 'lucide-react';
+import { PRODUCTS_PAGE_HREF } from '../utils/links';
 
 export const Hero = () => {
-  const { t, lang, isRTL } = useLanguage();
+  const { t, isRTL } = useLanguage();
 
   return (
     <section className="relative pt-12 sm:pt-20 pb-16 overflow-hidden">
@@ -29,11 +30,11 @@ export const Hero = () => {
           {/* Action CTAs */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
             <a
-              href="#products"
-              className="w-full sm:w-auto px-8 py-4 rounded-full bg-primary text-primary-foreground font-bold text-sm sm:text-base hover:bg-primary-700 transition-all shadow-paper-lg flex items-center justify-center gap-2 group active:scale-95"
+              href={PRODUCTS_PAGE_HREF}
+              className="w-full sm:w-auto px-8 py-4 rounded-full bg-primary text-primary-foreground font-bold text-sm sm:text-base hover:bg-primary-700 transition-colors flex items-center justify-center gap-2"
             >
               <span>{t.hero.ctaPrimary}</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              <ArrowRight className="w-4 h-4 rtl:rotate-180" />
             </a>
 
             <a
@@ -47,19 +48,16 @@ export const Hero = () => {
             </a>
           </div>
 
-          {/* Quick Stats Ribbon */}
-          <div className="pt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 border-t border-border/80 text-center">
-            {t.hero.stats.map((stat, i) => (
-              <div key={i} className="p-3 bg-card/80 backdrop-blur-sm rounded-2xl border border-border/60">
-                <div className="font-mono text-xl sm:text-2xl font-extrabold text-primary">
-                  {stat.value}
-                </div>
-                <div className="text-[11px] font-semibold text-muted-foreground mt-0.5">
-                  {stat.label}
-                </div>
+          {/* Key facts */}
+          <dl className="pt-8 grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-6 border-t border-border/80 text-center">
+            {t.hero.stats.map((stat) => (
+              <div key={stat.label}>
+                <dt className="sr-only">{stat.label}</dt>
+                <dd className="font-serif text-xl sm:text-2xl font-bold text-foreground">{stat.value}</dd>
+                <dd className="text-xs text-muted-foreground mt-1 leading-snug">{stat.label}</dd>
               </div>
             ))}
-          </div>
+          </dl>
 
         </div>
       </div>
