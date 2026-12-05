@@ -166,6 +166,33 @@ export const PRODUCTS = [
   // 2. ENTERPRISE & BRAND PACKAGING (COMMERCIAL B2B BATCHES)
   // ==========================================
   {
+    id: 'wildflower-seed-business-cards',
+    target: 'enterprise',
+    name: 'Seed Business Cards',
+    nameAr: 'كروت أعمال بالبذور',
+    category: 'cards',
+    categoryName: 'Stationery & Gifts',
+    categoryNameAr: 'قرطاسية وهدايا',
+    price: 6.50,
+    currency: 'EGP',
+    minOrder: 200,
+    dimensions: '9 × 5 cm',
+    dimensionsAr: '٩ × ٥ سم',
+    fiber: 'Handmade Seed Paper',
+    fiberAr: 'ورق يدوي مطعّم بالبذور',
+    image: 'images/products/seed-business-cards-{w}.webp',
+    gallery: [
+      'images/products/seed-business-cards-2-{w}.webp',
+      'images/products/seed-business-cards-3-{w}.webp'
+    ],
+    description: 'Business cards on handmade paper with seeds inside, printed with your logo. Plant them after use and they grow.',
+    descriptionAr: 'كروت أعمال على ورق يدوي فيه بذور، مطبوعة بشعارك. تُزرع بعد الاستخدام وتنبت.',
+    badge: 'Plantable',
+    badgeAr: 'قابلة للزراعة',
+    features: ['Seeds Inside', 'Your Logo Printed'],
+    featuresAr: ['بذور داخل الورق', 'مطبوعة بشعارك']
+  },
+  {
     id: 'rice-straw-tote-bag',
     target: 'enterprise',
     name: 'Raw Rice Straw Shopping Bag',
@@ -258,29 +285,6 @@ export const PRODUCTS = [
     features: ['Pre-Threaded Cotton Cord', 'Custom Shape Die-Cutting', 'Vegetable Ink Printing']
   },
   {
-    id: 'wildflower-seed-business-cards',
-    target: 'enterprise',
-    name: 'Plantable Seed Business Cards (Corporate Batch)',
-    nameAr: 'كروت أعمال قابلة للزراعة ببذور الزهور (للشركات والرواد)',
-    category: 'cards',
-    categoryName: 'Stationery & Gifts',
-    categoryNameAr: 'قرطاسية وهدايا',
-    price: 6.50,
-    currency: 'EGP',
-    minOrder: 200,
-    dimensions: '9 × 5 cm (Standard)',
-    dimensionsAr: '٩ × ٥ سم (المقاس القياسي)',
-    fiber: 'Recycled Cotton + Chamomile & Wild Basil Seeds',
-    fiberAr: 'قطن مصري معاد تدويره + بذور بابونج وريحان',
-    gsm: '320 GSM',
-    image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80',
-    description: 'Handcrafted business cards embedded with non-invasive Egyptian seeds. Clients can plant the card in soil after use to grow herbs, creating an unforgettable brand memory.',
-    descriptionAr: 'كروت شخصية مصنوعة يدوياً ومطعمة ببذور البابونج والريحان. عندما يزرعها عميلك في أصيص، تنبت أعشاباً وزهوراً خضراء بدلاً من التخلص منها.',
-    badge: 'Plantable Corporate',
-    badgeAr: 'كروت تنبت بعد زراعتها',
-    features: ['High Germination Seeds', 'Custom Front/Back Printing', 'Memorable Icebreaker']
-  },
-  {
     id: 'eco-shipping-mailers',
     target: 'enterprise',
     name: 'Artisan Upcycled Paper Mailers & Tissue Wrap',
@@ -331,17 +335,19 @@ export const createWhatsAppOrderLink = (product, lang = 'en') => {
   const text = isArabic
     ? `أهلاً ريفايف! 🏢 أود الاستفسار وطلب عرض سعر مخصص لعلامتي التجارية للمنتج التالي:\n\n` +
       `• المنتج: ${product.nameAr}\n` +
-      `• المقاس المطلوب: ${product.dimensionsAr}\n` +
-      `• الخامة: ${product.fiberAr} (${product.gsm})\n` +
-      `• أقل كمية تصنيع: ${product.minOrder} قطعة\n` +
-      `• السعر التقديري للقطعة: ${product.price} جنيه\n\n` +
+      (product.dimensionsAr ? `• المقاس المطلوب: ${product.dimensionsAr}\n` : '') +
+      `• الخامة: ${product.fiberAr}${product.gsm ? ` (${product.gsm})` : ''}\n` +
+      (product.minOrder ? `• أقل كمية تصنيع: ${product.minOrder} قطعة\n` : '') +
+      (product.price != null ? `• السعر التقديري للقطعة: ${product.price} جنيه\n` : '') +
+      `\n` +
       `أود مناقشة نموذج الشعار وطرق الطباعة / الحفر الغائر وخصومات الكميات الكبيرة.`
     : `Hi Revive! 🏢 I would like to request an Enterprise packaging quote for my brand:\n\n` +
       `• Product: ${product.name}\n` +
-      `• Dimensions: ${product.dimensions}\n` +
-      `• Material: ${product.fiber} (${product.gsm})\n` +
-      `• Minimum Run: ${product.minOrder} units\n` +
-      `• Unit Price: EGP ${product.price.toFixed(2)}\n\n` +
+      (product.dimensions ? `• Dimensions: ${product.dimensions}\n` : '') +
+      `• Material: ${product.fiber}${product.gsm ? ` (${product.gsm})` : ''}\n` +
+      (product.minOrder ? `• Minimum Run: ${product.minOrder} units\n` : '') +
+      (product.price != null ? `• Unit Price: EGP ${product.price.toFixed(2)}\n` : '') +
+      `\n` +
       `I would like to discuss logo debossing/printing options, production lead time, and volume tiered discounts.`;
 
   return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
