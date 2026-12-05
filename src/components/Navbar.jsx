@@ -12,7 +12,7 @@ import {
   ShoppingBag, 
   ChevronRight, 
   ChevronLeft,
-  Sparkles,
+  PenTool,
   Phone,
   Calculator,
   Package,
@@ -36,9 +36,9 @@ export const Navbar = ({ page = 'home' }) => {
   const links = useMemo(() => [
     { id: 'products', href: PRODUCTS_PAGE_HREF, label: t.nav.products, icon: Package },
     { id: 'about', href: sectionHref('about'), label: t.nav.about, icon: Leaf },
-    { id: 'custom', href: sectionHref('custom'), label: t.nav.custom, icon: Sparkles },
+    { id: 'custom', href: sectionHref('custom'), label: t.nav.custom, icon: PenTool },
     { id: 'impact', href: sectionHref('impact'), label: t.nav.impact, icon: Layers },
-    { id: 'calculator', href: sectionHref('calculator'), label: t.nav.calculator, icon: Calculator, badge: isArabic ? 'جديد' : 'New' },
+    { id: 'calculator', href: sectionHref('calculator'), label: t.nav.calculator, icon: Calculator },
     { id: 'portfolio', href: sectionHref('portfolio'), label: t.nav.portfolio, icon: FolderOpen },
     { id: 'faq', href: sectionHref('faq'), label: t.nav.faq, icon: HelpCircle },
     { id: 'contact', href: sectionHref('contact'), label: t.nav.contact, icon: Phone },
@@ -148,7 +148,6 @@ export const Navbar = ({ page = 'home' }) => {
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 truncate">
-            <span className="inline-flex items-center justify-center w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
             <span className="font-medium text-accent truncate">
               {isArabic 
                 ? 'ورق وتغليف يدوي فاخر مصري ١٠٠٪ من مخلفات الحقول الزراعية' 
@@ -206,9 +205,6 @@ export const Navbar = ({ page = 'home' }) => {
                   <span className="font-serif text-xl sm:text-2xl font-extrabold tracking-tight text-primary leading-none">
                     {t.brand.name}
                   </span>
-                  <span className="text-[8px] sm:text-[9px] font-mono uppercase tracking-widest px-1.5 py-0.5 rounded bg-primary/10 text-primary font-bold">
-                    Studio
-                  </span>
                 </div>
                 <span className="text-[9.5px] sm:text-[10.5px] text-muted-foreground font-sans tracking-wide mt-0.5 hidden xs:inline-block">
                   {t.brand.tagline}
@@ -235,15 +231,6 @@ export const Navbar = ({ page = 'home' }) => {
                     }`}
                   >
                     <span>{link.label}</span>
-                    {link.badge && (
-                      <span className={`text-[9px] font-mono uppercase px-1 rounded-full ${
-                        isActive
-                          ? 'bg-accent text-accent-foreground font-extrabold'
-                          : 'bg-emerald-600/15 text-emerald-800 font-bold'
-                      }`}>
-                        {link.badge}
-                      </span>
-                    )}
                   </a>
                 );
               })}
@@ -292,13 +279,9 @@ export const Navbar = ({ page = 'home' }) => {
                 <span className="hidden sm:inline font-bold">
                   {isArabic ? 'السلة' : 'Basket'}
                 </span>
-                {totalCount > 0 ? (
-                  <span className="bg-primary text-primary-foreground text-[10px] font-extrabold rounded-full min-w-[1.25rem] h-5 px-1 flex items-center justify-center shadow-xs animate-in zoom-in-75 duration-200">
+                {totalCount > 0 && (
+                  <span className="bg-primary text-primary-foreground text-[10px] font-bold rounded-full min-w-[1.25rem] h-5 px-1 flex items-center justify-center">
                     {totalCount > 99 ? '99+' : totalCount}
-                  </span>
-                ) : (
-                  <span className="text-[10px] font-mono text-muted-foreground/70">
-                    (0)
                   </span>
                 )}
               </button>
@@ -368,7 +351,7 @@ export const Navbar = ({ page = 'home' }) => {
                 className="flex items-center justify-center gap-2 py-2.5 rounded-xl border border-primary/30 bg-primary/10 text-primary text-xs font-bold transition-all active:scale-95"
               >
                 <ShoppingBag className="w-4 h-4 text-primary" />
-                <span>{isArabic ? 'سلة الطلبات' : 'Cart Basket'} ({totalCount})</span>
+                <span>{isArabic ? 'السلة' : 'Basket'}{totalCount > 0 ? ` (${totalCount})` : ''}</span>
               </button>
               
               <button
@@ -403,15 +386,6 @@ export const Navbar = ({ page = 'home' }) => {
                     <div className="flex items-center gap-2.5">
                       <IconComponent className={`w-4 h-4 ${isActive ? 'text-accent' : 'text-primary'}`} />
                       <span>{link.label}</span>
-                      {link.badge && (
-                        <span className={`text-[9px] font-mono px-1.5 py-0.5 rounded-full uppercase ${
-                          isActive 
-                            ? 'bg-accent text-accent-foreground font-bold'
-                            : 'bg-emerald-600/15 text-emerald-700 font-bold'
-                        }`}>
-                          {link.badge}
-                        </span>
-                      )}
                     </div>
 
                     {isRTL ? (
