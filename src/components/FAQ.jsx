@@ -61,13 +61,13 @@ export const FAQ = () => {
         </div>
 
         {/* Still have questions banner */}
-        <div className="p-6 rounded-2xl bg-secondary/30 border border-secondary flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <div className="p-6 rounded-2xl bg-secondary/30 border border-secondary flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-start">
           <div className="space-y-0.5">
             <h4 className="font-serif text-sm font-bold text-foreground">
-              {lang === 'ar' ? 'هل لديك استفسار آخر غير مذكور هنا؟' : 'Have a specific question not covered here?'}
+              {lang === 'ar' ? 'سؤالك غير موجود هنا؟' : 'Question not listed here?'}
             </h4>
             <p className="text-xs text-muted-foreground">
-              {lang === 'ar' ? 'فريقنا متاح للرد الفوري على استفساراتك عبر واتساب' : 'Our studio team replies promptly on WhatsApp.'}
+              {lang === 'ar' ? 'راسلنا على واتساب وسنرد عليك.' : 'Message us on WhatsApp and we will reply.'}
             </p>
           </div>
 
@@ -78,7 +78,7 @@ export const FAQ = () => {
             className="px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-xs font-bold hover:bg-primary-700 transition-colors flex items-center gap-1.5 shrink-0 shadow-sm"
           >
             <MessageSquare className="w-3.5 h-3.5 text-accent" />
-            <span>{lang === 'ar' ? 'اسألنا مباشرة على واتساب' : 'Ask Us on WhatsApp'}</span>
+            <span>{lang === 'ar' ? 'اسألنا على واتساب' : 'Ask on WhatsApp'}</span>
           </a>
         </div>
 
