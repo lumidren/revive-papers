@@ -197,7 +197,7 @@ export const Navbar = ({ page = 'home' }) => {
               className="flex items-center gap-2.5 sm:gap-3 group focus:outline-none shrink-0"
               aria-label="Revive Papers Home"
             >
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-br from-primary to-primary-900 flex items-center justify-center text-primary-foreground shadow-sm group-hover:scale-105 group-hover:shadow-paper transition-all">
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-primary flex items-center justify-center text-primary-foreground shadow-sm group-hover:scale-105 group-hover:shadow-paper transition-all">
                 <Leaf className="w-4 h-4 sm:w-5 sm:h-5 text-accent group-hover:rotate-6 transition-transform" />
               </div>
               <div className="flex flex-col">
@@ -316,7 +316,7 @@ export const Navbar = ({ page = 'home' }) => {
         <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-border/30 overflow-hidden pointer-events-none">
           <div
             ref={progressRef}
-            className="h-full w-full origin-left bg-gradient-to-r from-primary-700 via-primary-500 to-accent-400 will-change-transform"
+            className="h-full w-full origin-left bg-primary will-change-transform"
             style={{ transform: 'scaleX(0)' }}
           />
         </div>
