@@ -114,7 +114,6 @@ export const ProductsPage = () => {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="inline-flex p-1 rounded-full bg-muted/70 border border-border self-start" role="tablist">
               {TYPES.map((x) => {
-                const count = byType(x.id).length;
                 const active = type === x.id;
                 return (
                   <button
@@ -131,7 +130,6 @@ export const ProductsPage = () => {
                     }`}
                   >
                     {isArabic ? x.ar : x.en}
-                    <span className="ms-1.5 font-mono text-[10px] opacity-70">{num(count)}</span>
                   </button>
                 );
               })}
@@ -159,7 +157,6 @@ export const ProductsPage = () => {
             {categories.map((c) => (
               <button key={c.id} type="button" onClick={() => setCategory(c.id)} className={pill(activeCategory === c.id)}>
                 {isArabic ? c.ar : c.en}
-                <span className="ms-1.5 font-mono text-[10px] opacity-70">{num(c.count)}</span>
               </button>
             ))}
           </div>
