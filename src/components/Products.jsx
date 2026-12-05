@@ -5,9 +5,6 @@ import { PRODUCTS_PAGE_HREF, HAS_PRODUCTS_PAGE } from '../utils/links';
 import { ProductGrid } from './ProductGrid';
 import {
   MessageSquare,
-  Leaf,
-  Sparkles,
-  Check,
   BookOpen,
   Building2,
   Printer,
@@ -26,9 +23,6 @@ export const Products = () => {
     return PRODUCTS.filter((p) => p.target === activeSection);
   }, [activeSection]);
 
-  const individualCount = useMemo(() => PRODUCTS.filter(p => p.target === 'individual').length, []);
-  const enterpriseCount = useMemo(() => PRODUCTS.filter(p => p.target === 'enterprise').length, []);
-
   return (
     <section id="products" className="py-16 sm:py-24 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
@@ -36,10 +30,9 @@ export const Products = () => {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-2 border-b border-border/60">
           <div className="max-w-2xl space-y-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
-              <Leaf className="w-3.5 h-3.5" />
-              <span>{t.products.eyebrow}</span>
-            </div>
+            <span className="text-xs font-bold uppercase tracking-widest text-primary">
+              {t.products.eyebrow}
+            </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold text-foreground tracking-tight">
               {t.products.title}
             </h2>
@@ -96,24 +89,11 @@ export const Products = () => {
                     <span className="font-serif font-bold text-base sm:text-lg text-foreground">
                       {t.products.tabIndividual}
                     </span>
-                    <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-primary/10 text-primary font-bold">
-                      {individualCount} {isArabic ? 'منتجات' : 'items'}
-                    </span>
                   </div>
-                  {activeSection === 'individual' && (
-                    <span className="text-[11px] font-bold text-primary flex items-center gap-1">
-                      <Check className="w-3.5 h-3.5" />
-                      <span className="hidden sm:inline">{isArabic ? 'القسم النشط' : 'Active'}</span>
-                    </span>
-                  )}
                 </div>
                 <p className="text-xs text-muted-foreground leading-relaxed">
                   {t.products.tabIndividualSubtitle}
                 </p>
-                <div className="pt-1 flex flex-wrap items-center gap-1.5 text-[11px] font-medium text-emerald-800">
-                  <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                  <span>{isArabic ? 'بدون حد أدنى • متاح بالقطعة الواحدة' : 'No Minimums • Single Units & Small Packs'}</span>
-                </div>
               </div>
             </button>
 
@@ -139,24 +119,11 @@ export const Products = () => {
                     <span className="font-serif font-bold text-base sm:text-lg text-foreground">
                       {t.products.tabEnterprise}
                     </span>
-                    <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-primary/10 text-primary font-bold">
-                      {enterpriseCount} {isArabic ? 'منتجات' : 'items'}
-                    </span>
                   </div>
-                  {activeSection === 'enterprise' && (
-                    <span className="text-[11px] font-bold text-primary flex items-center gap-1">
-                      <Check className="w-3.5 h-3.5" />
-                      <span className="hidden sm:inline">{isArabic ? 'القسم النشط' : 'Active'}</span>
-                    </span>
-                  )}
                 </div>
                 <p className="text-xs text-muted-foreground leading-relaxed">
                   {t.products.tabEnterpriseSubtitle}
                 </p>
-                <div className="pt-1 flex flex-wrap items-center gap-1.5 text-[11px] font-medium text-emerald-800">
-                  <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                  <span>{isArabic ? 'طباعة الشعار • أسعار جملة للشركات' : 'Custom Branding • Volume Wholesale Tiers'}</span>
-                </div>
               </div>
             </button>
 
@@ -182,10 +149,6 @@ export const Products = () => {
         {activeSection === 'individual' && (
           <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-amber-950/5 via-primary/5 to-amber-950/5 border border-primary/20 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xs">
             <div className="space-y-2 max-w-2xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold">
-                <Sparkles className="w-3.5 h-3.5 text-primary" />
-                <span>{t.products.individualBadge}</span>
-              </div>
               <h3 className="font-serif text-2xl font-bold text-foreground">
                 {t.products.individualTitle}
               </h3>
@@ -211,10 +174,6 @@ export const Products = () => {
         {activeSection === 'enterprise' && (
           <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-primary/10 via-card to-primary/10 border-2 border-primary/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xs">
             <div className="space-y-2 max-w-2xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary text-primary-foreground text-xs font-bold shadow-xs">
-                <Building2 className="w-3.5 h-3.5 text-accent" />
-                <span>{t.products.enterpriseBadge}</span>
-              </div>
               <h3 className="font-serif text-2xl font-bold text-foreground">
                 {t.products.enterpriseTitle}
               </h3>
@@ -243,10 +202,6 @@ export const Products = () => {
         {/* BOTTOM CROSS-OVER PROMO BANNER */}
         <div className="p-8 sm:p-10 rounded-3xl bg-primary text-primary-foreground flex flex-col lg:flex-row items-center justify-between gap-8 shadow-paper">
           <div className="space-y-3 text-center lg:text-left max-w-2xl" style={{ textAlign: isArabic ? 'right' : 'left' }}>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent text-primary text-xs font-bold">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>{isArabic ? 'باقات متكاملة وطلبات خاصة' : 'Custom Bundles & Special Orders'}</span>
-            </div>
             <h3 className="font-serif text-2xl sm:text-3xl font-bold">
               {isArabic 
                 ? 'هل تحتاج حزمة مخصصة تجمع بين المنتجات الشخصية والتغليف التجاري؟' 

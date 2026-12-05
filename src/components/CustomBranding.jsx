@@ -1,7 +1,7 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { responsiveImg } from '../utils/images';
-import { Sparkles, MessageSquare, CheckCircle2 } from 'lucide-react';
+import { MessageSquare, CheckCircle2 } from 'lucide-react';
 
 export const CustomBranding = () => {
   const { t, lang, isRTL } = useLanguage();
@@ -47,12 +47,6 @@ export const CustomBranding = () => {
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />
-                <span className="absolute top-3 left-3 px-3 py-1 rounded-full text-[10px] font-bold bg-primary text-primary-foreground shadow-sm">
-                  {finish.badge}
-                </span>
-                <span className="absolute top-3 right-3 px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-background/90 text-foreground">
-                  0{i + 1}
-                </span>
               </div>
 
               <div className="p-6 space-y-2 flex-1 flex flex-col justify-between">
@@ -77,10 +71,6 @@ export const CustomBranding = () => {
         {/* Send Logo WhatsApp Callout */}
         <div className="p-8 sm:p-10 rounded-3xl bg-primary text-primary-foreground flex flex-col sm:flex-row items-center justify-between gap-6 shadow-paper">
           <div className="space-y-2 text-center sm:text-left max-w-xl">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent text-primary text-xs font-bold">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>{lang === 'ar' ? 'معاينة مجانية لشعارك' : 'Free Digital Proof'}</span>
-            </div>
             <h3 className="font-serif text-2xl sm:text-3xl font-bold">
               {t.custom.ctaTitle}
             </h3>

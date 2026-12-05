@@ -120,16 +120,7 @@ export const Contact = () => {
             </span>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            {t.contact.payments.map((pm, i) => (
-              <span
-                key={i}
-                className="px-3.5 py-1.5 rounded-full text-xs font-medium bg-muted text-foreground border border-border/80"
-              >
-                {pm}
-              </span>
-            ))}
-          </div>
+          <p className="text-sm text-foreground/80">{t.contact.payments.join(' · ')}</p>
         </div>
 
       </div>

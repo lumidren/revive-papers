@@ -1,24 +1,15 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Leaf, ArrowRight, MessageSquare, Sparkles } from 'lucide-react';
+import { ArrowRight, MessageSquare } from 'lucide-react';
 
 export const Hero = () => {
   const { t, lang, isRTL } = useLanguage();
 
   return (
     <section className="relative pt-12 sm:pt-20 pb-16 overflow-hidden">
-      {/* Background ambient accents */}
-      <div className="absolute top-0 right-1/4 w-80 h-80 bg-accent/20 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute top-1/3 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="max-w-3xl mx-auto text-center space-y-8">
-          
-          {/* Top Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-bold border border-primary/20 backdrop-blur-sm">
-            <Leaf className="w-4 h-4 text-primary" />
-            <span>{t.hero.badge}</span>
-          </div>
 
           {/* Headline with unskewed Arabic styling */}
           <div className="space-y-2">

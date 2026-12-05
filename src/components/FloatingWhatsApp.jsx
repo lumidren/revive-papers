@@ -18,7 +18,6 @@ export const FloatingWhatsApp = () => {
       >
         <div className="relative">
           <MessageSquare className="w-5 h-5 text-white" />
-          <span className="absolute -top-1 -right-1 w-2.5 h-2.5 bg-emerald-300 rounded-full animate-ping" />
         </div>
         <span className="text-xs font-bold font-sans">
           {label}

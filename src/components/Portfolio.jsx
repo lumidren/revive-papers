@@ -40,12 +40,10 @@ export const Portfolio = () => {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
-                  <span className="absolute top-3 left-3 px-3 py-1 rounded-full text-[10px] font-bold bg-background/90 text-foreground backdrop-blur-md">
-                    {proj.category}
-                  </span>
                 </div>
 
                 <div className="p-5 space-y-2">
+                  <p className="text-xs font-semibold text-primary">{proj.category}</p>
                   <h3 className="font-serif text-lg font-bold text-foreground group-hover:text-primary transition-colors">
                     {proj.name}
                   </h3>

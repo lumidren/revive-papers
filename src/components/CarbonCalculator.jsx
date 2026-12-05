@@ -4,8 +4,7 @@ import {
   Wind, 
   Droplets, 
   Leaf, 
-  TreePine, 
-  Sparkles, 
+  TreePine,  
   ArrowRight, 
   FileCheck2, 
   Plus, 
@@ -59,18 +58,14 @@ export const CarbonCalculator = () => {
 
   return (
     <section id="calculator" className="py-20 sm:py-24 bg-background relative overflow-hidden scroll-mt-20 border-b border-border/80">
-      {/* Subtle organic decorative background glows */}
-      <div className="absolute top-1/4 -left-20 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-accent/30 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
         <div className="max-w-3xl mx-auto text-center space-y-4 mb-12 sm:mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold tracking-wide">
-            <Sparkles className="w-3.5 h-3.5 text-primary" />
-            <span>{t.calculator.eyebrow}</span>
-          </div>
+          <span className="text-xs font-bold uppercase tracking-widest text-primary">
+            {t.calculator.eyebrow}
+          </span>
 
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-foreground tracking-tight">
             {t.calculator.title}

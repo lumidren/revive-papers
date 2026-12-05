@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { ChevronDown, HelpCircle, MessageSquare } from 'lucide-react';
+import { ChevronDown, MessageSquare } from 'lucide-react';
 
 export const FAQ = () => {
   const { t, lang, isRTL } = useLanguage();
@@ -16,10 +16,9 @@ export const FAQ = () => {
         
         {/* Header */}
         <div className="text-center space-y-2">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
-            <HelpCircle className="w-3.5 h-3.5" />
-            <span>{t.faq.eyebrow}</span>
-          </div>
+          <span className="text-xs font-bold uppercase tracking-widest text-primary">
+            {t.faq.eyebrow}
+          </span>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold text-foreground">
             {t.faq.title}
           </h2>

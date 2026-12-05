@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useCart } from '../context/CartContext';
 import { useLanguage } from '../context/LanguageContext';
 import { sized } from '../utils/images';
-import { X, Trash2, Plus, Minus, ShoppingBag, MessageSquare, ArrowRight, ArrowLeft, Sparkles, CheckCircle2 } from 'lucide-react';
+import { X, Trash2, Plus, Minus, ShoppingBag, MessageSquare, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react';
 
 export const CartDrawer = () => {
   const {
@@ -142,7 +142,6 @@ export const CartDrawer = () => {
               <>
                 {/* 1-piece / sample helpful banner */}
                 <div className="p-3 rounded-2xl bg-accent/20 border border-accent/40 text-xs text-foreground/90 flex items-start gap-2.5">
-                  <Sparkles className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                   <p className="leading-relaxed">
                     {t.cart.sampleNotice}
                   </p>

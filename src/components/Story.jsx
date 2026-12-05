@@ -1,7 +1,7 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { responsiveImg } from '../utils/images';
-import { Globe2, Users, Sparkles, CheckCircle2 } from 'lucide-react';
+import { Globe2, Users, PenTool, CheckCircle2 } from 'lucide-react';
 
 export const Story = () => {
   const { t, lang, isRTL } = useLanguage();
@@ -9,7 +9,7 @@ export const Story = () => {
   const pillarIcons = [
     <Globe2 className="w-5 h-5 text-primary" />,
     <Users className="w-5 h-5 text-amber-800" />,
-    <Sparkles className="w-5 h-5 text-accent-foreground" />
+    <PenTool className="w-5 h-5 text-accent-foreground" />
   ];
 
   return (
