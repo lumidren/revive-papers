@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { useCart } from '../context/CartContext';
-import { responsiveImg } from '../utils/images';
+import { responsiveImg, sized } from '../utils/images';
 import { createWhatsAppOrderLink } from '../data/products';
 import {
   MessageSquare,
@@ -13,7 +13,8 @@ import {
   ShoppingBag,
   Plus,
   Minus,
-  Check
+  Check,
+  Images
 } from 'lucide-react';
 
 // A product photo that falls back to a plain paper tile if the file is missing,
@@ -46,6 +47,12 @@ export const ProductGrid = ({ products }) => {
   const isArabic = lang === 'ar';
 
   const [zoomProduct, setZoomProduct] = useState(null);
+  const [zoomIndex, setZoomIndex] = useState(0);
+  const openZoom = (product) => {
+    setZoomIndex(0);
+    setZoomProduct(product);
+  };
+  const zoomPhotos = zoomProduct ? [zoomProduct.image, ...(zoomProduct.gallery || [])] : [];
   const [cardQuantities, setCardQuantities] = useState({});
   const [addedItemNotice, setAddedItemNotice] = useState(null);
 
@@ -82,6 +89,9 @@ export const ProductGrid = ({ products }) => {
       const orderUrl = createWhatsAppOrderLink(product, lang);
       const currentQty = getQty(product);
       const isIndividual = product.target === 'individual';
+      // Made-to-order items have no fixed price: they get a quote button instead of the basket.
+      const onRequest = product.price == null;
+      const photoCount = 1 + (product.gallery?.length || 0);
 
       return (
         <div
@@ -91,7 +101,7 @@ export const ProductGrid = ({ products }) => {
           {/* Image & Lightbox Trigger */}
           <div
             className="relative aspect-[4/3] bg-muted overflow-hidden cursor-pointer"
-            onClick={() => setZoomProduct(product)}
+            onClick={() => openZoom(product)}
           >
             <ProductImage
               {...responsiveImg(product.image, '(min-width: 1280px) 400px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw')}
@@ -123,6 +133,16 @@ export const ProductGrid = ({ products }) => {
                 {isIndividual ? (isArabic ? '🛍️ أفراد / بالتجزئة' : '🛍️ Retail / Personal') : (isArabic ? '🏢 كميات للشركات' : '🏢 Enterprise Batch')}
               </span>
             </div>
+
+            {/* More photos in the zoom view */}
+            {photoCount > 1 && (
+              <div className="absolute bottom-3 right-3 pointer-events-none">
+                <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-background/90 text-foreground shadow-xs flex items-center gap-1">
+                  <Images className="w-3 h-3 text-primary" />
+                  {isArabic ? `${photoCount.toLocaleString('ar-EG')} صور` : `${photoCount} photos`}
+                </span>
+              </div>
+            )}
 
             {/* Zoom Overlay */}
             <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
@@ -171,21 +191,41 @@ export const ProductGrid = ({ products }) => {
             {/* Pricing & Cart Controls */}
             <div className="pt-3 border-t border-border/80 space-y-3">
               <div className="flex items-baseline justify-between text-xs">
-                <div>
-                  <span className="text-muted-foreground">{product.currency}</span>{' '}
-                  <span className="text-xl font-bold text-primary font-mono">
-                    {product.price.toFixed(2)}
+                {onRequest ? (
+                  <span className="text-base font-bold text-primary">
+                    {isArabic ? 'السعر حسب الطلب' : 'Price on request'}
                   </span>
-                  <span className="text-[10px] text-muted-foreground"> / {isArabic ? 'قطعة أو باقة' : 'unit / set'}</span>
-                </div>
-                
+                ) : (
+                  <div>
+                    <span className="text-muted-foreground">{product.currency}</span>{' '}
+                    <span className="text-xl font-bold text-primary font-mono">
+                      {product.price.toFixed(2)}
+                    </span>
+                    <span className="text-[10px] text-muted-foreground"> / {isArabic ? 'قطعة أو باقة' : 'unit / set'}</span>
+                  </div>
+                )}
+
                 <span className="text-[10px] font-semibold text-primary/90 bg-primary/10 px-2 py-0.5 rounded-md">
-                  {isIndividual 
-                    ? (isArabic ? 'متاح بالقطعة' : '1 pc retail') 
-                    : (isArabic ? `أقل كمية: ${product.minOrder}` : `Min: ${product.minOrder} pcs`)}
+                  {isIndividual
+                    ? (isArabic ? 'متاح بالقطعة' : '1 pc retail')
+                    : product.minOrder
+                      ? (isArabic ? `أقل كمية: ${product.minOrder}` : `Min: ${product.minOrder} pcs`)
+                      : (isArabic ? 'تصميم خاص' : 'Made to order')}
                 </span>
               </div>
 
+              {onRequest ? (
+                <a
+                  href={orderUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full py-2.5 px-3 rounded-xl font-bold text-xs flex items-center justify-center gap-2 bg-primary text-primary-foreground hover:bg-primary-700 transition-all active:scale-95 shadow-sm"
+                >
+                  <MessageSquare className="w-4 h-4 text-accent" />
+                  <span>{isArabic ? 'اطلب عرض سعر على واتساب' : 'Get a quote on WhatsApp'}</span>
+                </a>
+              ) : (
+              <>
               {/* Quantity Stepper & Presets */}
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center bg-muted/80 rounded-xl p-1 border border-border">
@@ -286,6 +326,8 @@ export const ProductGrid = ({ products }) => {
                   <MessageSquare className="w-4 h-4 text-primary" />
                 </a>
               </div>
+              </>
+              )}
 
             </div>
           </div>
@@ -314,13 +356,33 @@ export const ProductGrid = ({ products }) => {
 
           <div className="aspect-[4/3] rounded-2xl overflow-hidden bg-muted border border-border">
             <ProductImage
-              {...responsiveImg(zoomProduct.image, '(min-width: 720px) 624px, 92vw', [640, 960, 1280])}
+              key={zoomPhotos[zoomIndex]}
+              {...responsiveImg(zoomPhotos[zoomIndex], '(min-width: 720px) 624px, 92vw', [640, 960, 1280])}
               width={1280}
               height={960}
               alt={isArabic ? zoomProduct.nameAr : zoomProduct.name}
               className="w-full h-full object-cover"
             />
           </div>
+
+          {zoomPhotos.length > 1 && (
+            <div className="flex gap-2 overflow-x-auto no-scrollbar">
+              {zoomPhotos.map((photo, i) => (
+                <button
+                  key={photo}
+                  type="button"
+                  onClick={() => setZoomIndex(i)}
+                  aria-label={isArabic ? `صورة ${i + 1}` : `Photo ${i + 1}`}
+                  aria-current={i === zoomIndex}
+                  className={`shrink-0 w-20 aspect-[4/3] rounded-lg overflow-hidden border-2 transition-colors ${
+                    i === zoomIndex ? 'border-primary' : 'border-transparent opacity-70 hover:opacity-100'
+                  }`}
+                >
+                  <ProductImage src={sized(photo, 160)} alt="" width={160} height={120} decoding="async" className="w-full h-full object-cover" />
+                </button>
+              ))}
+            </div>
+          )}
 
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
             <div>
@@ -336,17 +398,19 @@ export const ProductGrid = ({ products }) => {
             </div>
 
             <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={() => {
-                  handleAddToCart(zoomProduct);
-                  setZoomProduct(null);
-                }}
-                className="px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:bg-primary-700 transition-colors flex items-center justify-center gap-2 shadow-sm"
-              >
-                <ShoppingBag className="w-4 h-4 text-accent" />
-                <span>{isArabic ? 'إضافة للسلة' : 'Add to Cart'}</span>
-              </button>
+              {zoomProduct.price != null && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    handleAddToCart(zoomProduct);
+                    setZoomProduct(null);
+                  }}
+                  className="px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:bg-primary-700 transition-colors flex items-center justify-center gap-2 shadow-sm"
+                >
+                  <ShoppingBag className="w-4 h-4 text-accent" />
+                  <span>{isArabic ? 'إضافة للسلة' : 'Add to Cart'}</span>
+                </button>
+              )}
 
               <a
                 href={createWhatsAppOrderLink(zoomProduct, lang)}

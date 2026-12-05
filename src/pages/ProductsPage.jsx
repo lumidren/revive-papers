@@ -71,8 +71,11 @@ export const ProductsPage = () => {
 
   const visible = useMemo(() => {
     const list = byType(type).filter((p) => activeCategory === 'all' || catKey(p) === activeCategory);
-    if (sort === 'price-asc') return [...list].sort((a, b) => a.price - b.price);
-    if (sort === 'price-desc') return [...list].sort((a, b) => b.price - a.price);
+    // "Price on request" items have no price, so they go last either way.
+    const priced = (dir) => (a, b) =>
+      (a.price == null) - (b.price == null) || dir * ((a.price ?? 0) - (b.price ?? 0));
+    if (sort === 'price-asc') return [...list].sort(priced(1));
+    if (sort === 'price-desc') return [...list].sort(priced(-1));
     return list;
   }, [type, activeCategory, sort]);
 
