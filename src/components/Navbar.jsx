@@ -141,7 +141,7 @@ export const Navbar = ({ page = 'home' }) => {
 
   return (
     <>
-      {/* 1. Sleek Announcement Micro-Bar */}
+      {/* Announcement bar */}
       <aside 
         aria-label="Announcement"
         className="bg-primary-950 text-accent/90 text-[11px] sm:text-xs py-1.5 px-4 border-b border-primary-900/60 font-sans tracking-wide transition-colors relative z-50 select-none"
@@ -150,8 +150,8 @@ export const Navbar = ({ page = 'home' }) => {
           <div className="flex items-center gap-2 truncate">
             <span className="font-medium text-accent truncate">
               {isArabic 
-                ? 'ورق وتغليف يدوي فاخر مصري ١٠٠٪ من مخلفات الحقول الزراعية' 
-                : '100% Egyptian Agricultural Waste Paper & Bespoke Sustainable Packaging'}
+                ? 'ورق وتغليف يدوي من المخلفات الزراعية · توصيل لكل المحافظات' 
+                : 'Handmade paper from agricultural waste · Delivery across Egypt'}
             </span>
           </div>
 
@@ -162,7 +162,7 @@ export const Navbar = ({ page = 'home' }) => {
               rel="noopener noreferrer"
               className="hover:text-white flex items-center gap-1.5 transition-colors group"
             >
-              <Instagram className="w-3 h-3 text-pink-400 group-hover:scale-110 transition-transform" />
+              <Instagram className="w-3 h-3" />
               <span>@revive_papers</span>
             </a>
             <span className="text-primary-800">•</span>
@@ -172,14 +172,14 @@ export const Navbar = ({ page = 'home' }) => {
               rel="noopener noreferrer"
               className="hover:text-white flex items-center gap-1.5 transition-colors group"
             >
-              <Phone className="w-3 h-3 text-emerald-400 group-hover:scale-110 transition-transform" />
+              <Phone className="w-3 h-3" />
               <span dir="ltr">+20 120 238 6180</span>
             </a>
           </div>
         </div>
       </aside>
 
-      {/* 2. Main Luxury Sticky Navbar */}
+      {/* Sticky navbar */}
       <header 
         className={`sticky top-0 z-40 w-full transition-all duration-300 ${
           isScrolled 
@@ -312,7 +312,7 @@ export const Navbar = ({ page = 'home' }) => {
           </div>
         </div>
 
-        {/* 3. Subtle Luxury Scroll Progress Bar */}
+        {/* Scroll progress bar */}
         <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-border/30 overflow-hidden pointer-events-none">
           <div
             ref={progressRef}
@@ -398,7 +398,7 @@ export const Navbar = ({ page = 'home' }) => {
               })}
             </nav>
 
-            {/* Direct Studio Callout & Contact Buttons */}
+            {/* Contact buttons */}
             <div className="pt-3 border-t border-border/60 space-y-2">
               <a
                 href="https://wa.me/201202386180?text=Hello%20Revive%2C%20I%20would%20like%20to%20order%20or%20inquire."
@@ -416,7 +416,7 @@ export const Navbar = ({ page = 'home' }) => {
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl border border-border text-foreground hover:bg-muted text-xs font-bold transition-colors"
               >
-                <Instagram className="w-4 h-4 text-pink-600" />
+                <Instagram className="w-4 h-4 text-primary" />
                 <span>Instagram: @revive_papers</span>
               </a>
             </div>
