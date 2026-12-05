@@ -224,7 +224,7 @@ export const Navbar = ({ page = 'home' }) => {
                     key={link.href}
                     href={link.href}
                     onClick={(e) => handleNavClick(e, link.href)}
-                    className={`relative px-2.5 xl:px-3 py-1.5 rounded-full text-[11px] xl:text-xs font-semibold transition-all duration-200 flex items-center gap-1.5 ${
+                    className={`relative px-2.5 xl:px-3 py-1.5 rounded-full text-[11px] xl:text-xs font-semibold whitespace-nowrap transition-colors flex items-center gap-1.5 ${
                       isActive
                         ? 'bg-primary text-primary-foreground shadow-sm font-bold'
                         : 'text-foreground/75 hover:text-primary hover:bg-background/80'
@@ -244,7 +244,7 @@ export const Navbar = ({ page = 'home' }) => {
                 href="https://www.instagram.com/revive_papers/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hidden sm:flex p-2 rounded-xl border border-border/80 text-foreground/70 hover:text-pink-600 hover:border-pink-300 hover:bg-pink-50/50 transition-all items-center justify-center"
+                className="hidden sm:flex p-2 rounded-xl border border-border/80 text-foreground/70 hover:text-primary hover:bg-muted transition-colors items-center justify-center"
                 aria-label="Revive Papers on Instagram"
                 title="Instagram @revive_papers"
               >
